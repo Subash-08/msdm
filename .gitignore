@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.npm-cache/
+
+# Temporary Sites deployment checkouts
+.sites-deploy-*/
+.sites-checkout*/

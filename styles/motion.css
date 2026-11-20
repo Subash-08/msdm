@@ -1,0 +1,78 @@
+:root {
+  --motion-ease: cubic-bezier(.22, .65, .26, 1);
+  --motion-enter: 760ms;
+  --motion-ui: 180ms;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-motion-pending] { opacity: 0; }
+  [data-motion-pending]:focus-within,
+  [data-motion-pending]:target { opacity: 1; }
+}
+
+.is-revealed {
+  --motion-x: 0px;
+  --motion-y: 24px;
+  animation: msdm-reveal var(--motion-enter) var(--motion-ease) var(--motion-delay, 0ms) both;
+}
+
+.is-revealed[data-reveal="fade"], .mp-intro.is-revealed, .footer .is-revealed {
+  --motion-y: 0px;
+}
+.is-revealed[data-reveal="left"] { --motion-x: -20px; --motion-y: 0px; }
+.is-revealed[data-reveal="right"] { --motion-x: 20px; --motion-y: 0px; }
+
+@keyframes msdm-reveal {
+  from { opacity: 0; translate: var(--motion-x) var(--motion-y); }
+  to { opacity: 1; translate: 0 0; }
+}
+
+.is-revealed[data-reveal="text"] { --motion-y: clamp(19px, .65em, 44px); }
+.is-revealed[data-reveal="image"] { animation-name: msdm-image; }
+.is-revealed:focus-within { animation: none; }
+
+@keyframes msdm-image {
+  from { clip-path: inset(0 0 52%); opacity: .25; }
+  to { clip-path: inset(0); opacity: 1; }
+}
+
+@media (max-width: 760px) {
+  .is-revealed[data-reveal="left"], .is-revealed[data-reveal="right"] {
+    --motion-x: 0px;
+    --motion-y: 10px;
+  }
+}
+
+.home-service-card a span, .home-about-link span, .growth-button span, .nav-cta span {
+  display: inline-block;
+  transition: translate var(--motion-ui) var(--motion-ease);
+}
+
+.home-service-card a:is(:hover, :focus-visible) span,
+:is(.home-about-link, .growth-button, .nav-cta):is(:hover, :focus-visible) span {
+  translate: 3px -2px;
+}
+
+:is(.home-service-card a, .growth-button, .nav-cta):active { scale: .98; }
+
+@media (max-width: 700px) {
+  @supports (transition-behavior: allow-discrete) {
+    .floating-nav .mp-nav {
+      opacity: 0;
+      translate: 0 -6px;
+      transition: opacity var(--motion-ui) ease, translate var(--motion-ui) var(--motion-ease),
+                  display var(--motion-ui) allow-discrete;
+    }
+
+    .floating-nav .mp-nav.open { opacity: 1; translate: 0 0; }
+
+    @starting-style {
+      .floating-nav .mp-nav.open { opacity: 0; translate: 0 -6px; }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-revealed { animation: none; }
+  :is(.home-service-card a, .growth-button, .nav-cta):active { scale: none; }
+}
