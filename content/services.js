@@ -17,6 +17,14 @@ export const services = [
     deliverables: ['Audience, offer and budget planning', 'Meta campaigns and creative testing', 'Conversion tracking and lead review'],
   },
   {
+    slug: 'google-ads',
+    title: 'Google Ads Management',
+    navDescription: 'Paid search campaigns',
+    icon: '↗',
+    description: 'Reach people searching for the services you offer in the areas you serve.',
+    deliverables: ['Search campaign planning', 'Ad copy and landing-page review', 'Search terms and enquiry review'],
+  },
+  {
     slug: 'social-media-management',
     navDescription: 'Content planning & publishing',
     title: 'Social Media Management',

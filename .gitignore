@@ -6,3 +6,9 @@ out/
 # Temporary Sites deployment checkouts
 .sites-deploy-*/
 .sites-checkout*/
+
+.env*
+!.env.example
+
+# Local admin credentials
+/scripts/admin.local.mjs

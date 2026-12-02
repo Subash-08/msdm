@@ -9,7 +9,7 @@ export default function IndustryInsights() {
   const { active, setActive, id, tabList, handleKeys } = useTabs(industryInsights.length);
 
   return (
-    <section className="industry-insights" aria-labelledby={id + '-title'}>
+    <section id="industry-insights" className="industry-insights" aria-labelledby={id + '-title'}>
       <div className="home-story-width">
         <header className="industry-heading" data-stagger>
           <p data-reveal="text">Industry insights</p>

@@ -22,10 +22,13 @@ Choose one entrance per visual group. Use interaction feedback when it signals a
 | Existing component | Selected motion |
 | --- | --- |
 | Homepage hero | Existing timed text sequence, mild image entrance and mouse-only photo response |
-| Discovery call panel | Staggered heading and action, photo scale, and a short stagger across the three lower cards |
+| Service heroes | Sequenced heading and action, photo scale, and a short stagger across the three lower cards |
+| Service focus and process | Paired text and image reveals, with native process accordions |
+| Case studies and blog | Image-led cards, short filter transitions, and text reveals within project and article sections |
 | Who we are | Staggered text and a vertical crop reveal on the photo, followed by the location caption |
 | Industry insights | Staggered heading, card entrance, and a short text slide and image wipe when a tab changes |
 | Planning and results | Staggered text, a masked dashboard reveal, and side entrances for the two overlaid cards |
+| About page | Sequenced hero copy, paired section reveals, native principle accordions and keyboard-enabled process tabs |
 | Working process | One scroll entrance for the tab group and a short transition when changing steps |
 | Example briefs, articles, FAQ and discovery banner | Staggered text and card entrances. Article images reveal within their frames |
 | Services on homepage, service index, blog cards, industry cards and process steps | Fade up in DOM order. Use light hover feedback on clickable cards |

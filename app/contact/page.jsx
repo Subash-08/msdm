@@ -1,15 +1,9 @@
+import { pageMeta } from '../../lib/seo';
 import { FrequentlyAsked } from '../../components/home/closing-sections';
 import { company } from '../../content/company';
 import { services } from '../../content/services';
 
-export const metadata = {
-  "title": "Contact",
-  "description": "Request a free discovery call with MS Digital Media or contact the Chennai team on WhatsApp, by phone or by email.",
-  "openGraph": {
-    "title": "Contact",
-    "description": "Request a free discovery call with MS Digital Media or contact the Chennai team on WhatsApp, by phone or by email."
-  }
-};
+export const metadata = pageMeta({"path": "/contact/", "title": "Contact Our Chennai Digital Marketing Team", "description": "Request a free discovery call or contact MS Digital Media on WhatsApp, by phone or by email."});
 
 export default function Page() {
   return (

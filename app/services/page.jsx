@@ -1,11 +1,5 @@
-export const metadata = {
-  "title": "Services",
-  "description": "Explore six digital marketing services from MS Digital Media, from social advertising and SEO to web development and copy writing.",
-  "openGraph": {
-    "title": "Services",
-    "description": "Explore six digital marketing services from MS Digital Media, from social advertising and SEO to web development and copy writing."
-  }
-};
+import { pageMeta } from '../../lib/seo';
+export const metadata = pageMeta({"path": "/services/", "title": "Digital Marketing Services", "description": "Explore Google Ads, Meta ads, SEO, social media management, personal branding, web development and copywriting."});
 
 export default function Page() {
   return (

@@ -21,7 +21,7 @@ export default function HomeAbout() {
         </div>
         <figure className="home-about-figure" data-stagger>
           <div className="home-about-photo" data-reveal="image">
-            <img src="/insight-2.webp" alt="" width="640" height="480" loading="lazy" />
+            <img src="/insight-2.webp" alt="Two people reviewing campaign plans together" width="640" height="480" loading="lazy" />
           </div>
           <figcaption data-reveal="up">
             <img src="/msdm-icon.png" alt="" width="156" height="177" loading="lazy" />

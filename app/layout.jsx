@@ -1,3 +1,4 @@
+import { siteUrl, indexable } from '../lib/seo';
 import Navbar from '../components/layout/navbar';
 import Footer from '../components/layout/footer';
 import SiteInteractions from '../components/behavior/site-interactions';
@@ -13,10 +14,16 @@ import '../styles/motion.css';
 import '../styles/showcase.css';
 import '../styles/home-stories.css';
 import '../styles/closing-sections.css';
+import '../styles/service-hero.css';
+import '../styles/service-sections.css';
+import '../styles/about.css';
+import '../styles/stories.css';
 
 export const metadata = {
   title: { default: company.name, template: `%s | ${company.name}` },
-  icons: { icon: '/msdm-icon.png' },
+  metadataBase: new URL(siteUrl),
+  robots: { index: indexable, follow: true },
+  verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
 };
 
 export const viewport = { themeColor: '#191514' };

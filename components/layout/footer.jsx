@@ -1,13 +1,11 @@
 import { company } from '../../content/company';
 import { services } from '../../content/services';
-import { insights } from '../../content/insights';
 
 const navigation = [
-  ['Company', [['Home', '/'], ['About', '/about/'], ['Industries', '/industries/'], ['Contact', '/contact/']]],
+  ['Company', [['Home', '/'], ['About', '/about/'], ['Case studies', '/case-study/'], ['Contact', '/contact/']]],
   ['Services', services.map(({ slug, title }) => [title, `/services/${slug}/`])],
   ['Resources', [
     ['Blog', '/blog/'],
-    ['Local SEO checklist', insights[0].href],
     ['FAQs', '/#faq'],
     ['Privacy policy', 'https://www.msdm.in/privacy-policy'],
   ]],

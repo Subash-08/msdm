@@ -49,7 +49,7 @@ export default function Navbar() {
   }
 
   function pageLink(href, label) {
-    const current = pathname === href || (href === '/blog/' && pathname.startsWith(href));
+    const current = pathname === href || (['/blog/', '/case-study/'].includes(href) && pathname.startsWith(href));
     return <a key={href} href={href} aria-current={current ? 'page' : undefined}>{label}</a>;
   }
 
@@ -80,7 +80,7 @@ export default function Navbar() {
         </button>
         <nav className={mobileOpen ? 'mp-nav open' : 'mp-nav'} id="site-nav" aria-label="Main navigation">
           {pageLink('/about/', 'About')}
-          {pageLink('/industries/', 'Industries')}
+          {pageLink('/case-study/', 'Case studies')}
           <details
             ref={servicesMenu}
             className="mp-services"

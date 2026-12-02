@@ -15,3 +15,5 @@ Read [company context](docs/company-context.md) only when the request involves m
 | `public/` | Website images and brand assets |
 
 Add route-specific copy to its route. Add reusable facts to `content/` only once. Use the existing brand tokens and fonts. Edit this local project in `D:\AI\msdm`. Verify with `npm run build` and check desktop, mobile, keyboard and reduced motion when a browser is available.
+
+For SEO, AI search or content migrations, use [the MSDM SEO specialist role](docs/seo-agent.md) and record claims that still need confirmation.

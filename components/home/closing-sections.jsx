@@ -1,6 +1,6 @@
 import { company } from '../../content/company';
 import { faqs } from '../../content/faqs';
-import { insights } from '../../content/insights';
+import { publishedEntries } from '../../lib/public-content';
 
 const briefs = [
   ['Help customers find our venue and check availability.', 'Weddings & events', 'Local SEO and enquiry pages'],
@@ -35,13 +35,13 @@ export function ClientBriefs() {
   );
 }
 
-export function InsightCards() {
+function InsightCards({ insights }) {
   return (
     <div className="insight-grid" data-stagger>
-      {insights.map(({ href, category, title, image }) => (
+      {insights.map(({ href, category, title, image, alt, imageWidth, imageHeight }) => (
         <article className="insight-card" key={href} data-stagger>
           <div className="insight-image" data-reveal="image">
-            <img src={image} alt="" width="640" height="480" loading="lazy" decoding="async" />
+            <img src={image} alt={alt || ""} width={imageWidth || 640} height={imageHeight || 480} loading="lazy" decoding="async" />
           </div>
           <p className="insight-category" data-reveal="text">{category}</p>
           <h3 data-reveal="text">{title}</h3>
@@ -52,7 +52,9 @@ export function InsightCards() {
   );
 }
 
-export function LatestInsights() {
+export async function LatestInsights() {
+  const insights = (await publishedEntries('blog')).slice(0, 3);
+  if (!insights.length) return null;
   return (
     <section className="closing-wrap insights-section" aria-labelledby="insights-title">
       <header className="insights-heading">
@@ -62,12 +64,12 @@ export function LatestInsights() {
         </div>
         <p data-reveal="text">Straightforward guides to local search, paid campaigns and copy that answers your customers’ questions.</p>
       </header>
-      <InsightCards />
+      <InsightCards insights={insights} />
     </section>
   );
 }
 
-export function FrequentlyAsked() {
+export function FrequentlyAsked({ items = faqs, service }) {
   return (
     <section className="closing-wrap closing-faq" id="faq" aria-labelledby="faq-title">
       <div className="faq-intro" data-stagger>
@@ -78,14 +80,14 @@ export function FrequentlyAsked() {
           <span aria-hidden="true">↗</span>
           <h3>Have another question?</h3>
           <p>Tell us what you’re working on and we’ll talk through where to start.</p>
-          <a className="closing-button" href="/contact/#enquiry">{company.discoveryCta}</a>
+          <a className="closing-button" href={service ? `/contact/?service=${service}#enquiry` : "/contact/#enquiry"}>{company.discoveryCta}</a>
         </aside>
       </div>
       <div className="faq-list" data-stagger>
-        {faqs.map(([question, answer]) => (
+        {items.map(([question, answer]) => (
           <details data-reveal="up" name="msdm-faq" key={question}>
             <summary>{question}<span aria-hidden="true" /></summary>
-            <p>{answer}</p>
+            <p>{answer}{service === 'seo' && question.startsWith('Does SEO') && <span className="faq-sources"><a href="https://developers.google.com/search/docs/appearance/ai-features">Google guidance</a><a href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq">ChatGPT search guidance</a></span>}</p>
           </details>
         ))}
       </div>
@@ -93,7 +95,7 @@ export function FrequentlyAsked() {
   );
 }
 
-export function DiscoveryBanner() {
+export function DiscoveryBanner({ service }) {
   return (
     <section className="discovery-banner" aria-labelledby="discovery-title">
       <div className="closing-wrap">
@@ -102,7 +104,7 @@ export function DiscoveryBanner() {
           <h2 id="discovery-title" data-reveal="text">Get found.<br /><em>Turn attention</em> into enquiries.</h2>
           <p data-reveal="text">Tell us where you want to grow. We’ll help you choose a starting point across paid ads, SEO, content and your website.</p>
           <div className="discovery-actions" data-reveal="up">
-            <a className="closing-button" href="/contact/">{company.discoveryCta} <span aria-hidden="true">↗</span></a>
+            <a className="closing-button" href={service ? `/contact/?service=${service}` : "/contact/"}>{company.discoveryCta} <span aria-hidden="true">↗</span></a>
             <a className="closing-button alternate" href={company.whatsapp} target="_blank" rel="noopener">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
           </div>
         </div>

@@ -12,7 +12,7 @@
   width: min(1440px, 88%);
 }
 
-.nav-shell:has(+ main > .hero) {
+.nav-shell:has(+ main > :is(.hero, .service-hero, .about-hero)) {
   margin-block: 0 calc(-1 * var(--nav-size));
 }
 

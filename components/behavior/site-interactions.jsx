@@ -7,7 +7,7 @@ import { company } from '../../content/company';
 const previousHomeLinks = {
   '#studio': '/about/',
   '#services': '/services/',
-  '#industries': '/industries/',
+  '#industries': '/case-study/',
   '#process': '/about/#process',
   '#contact': '/contact/',
   '#performance-marketing': '/services/social-media-marketing/',
@@ -172,7 +172,7 @@ function mountInteractions() {
 
     function setGrowthPaused(value) {
       paused = value;
-      rotation.setAttribute('aria-label', paused ? 'Play featured services' : 'Pause featured services');
+      rotation.setAttribute('aria-label', paused ? 'Play service highlights' : 'Pause service highlights');
       rotation.textContent = paused ? '▶' : 'Ⅱ';
       scheduleGrowthRotation();
     }

@@ -1,18 +1,23 @@
-export const metadata = {
-  "title": "Social Media Management",
-  "description": "Keep your social channels active with a publishing plan your team can sustain.",
-  "openGraph": {
-    "title": "Social Media Management",
-    "description": "Keep your social channels active with a publishing plan your team can sustain."
-  }
-};
+import { pageMeta } from '../../../lib/seo';
+import ServiceSections from '../../../components/services/service-sections';
+import ServiceHero from '../../../components/services/service-hero';
+import { DiscoveryBanner, FrequentlyAsked } from '../../../components/home/closing-sections';
+import { serviceFaqs } from '../../../content/faqs';
+export const metadata = pageMeta({"path": "/services/social-media-management/", "title": "Social Media Management in Chennai", "description": "MS Digital Media plans, creates and publishes social media content for Chennai businesses, with posts and reels built around the services you want to promote.", "image": "/services/social-media-management.webp"});
 
+export const dynamic = 'force-dynamic';
 export default function Page() {
   return (
     <>
-<section className="mp-intro wrap">
-  <p className="mp-kicker"><a href="/services/">Services</a> / Content planning & publishing</p><h1>Social Media Management</h1><p className="mp-lead">Keep your social channels active with a publishing plan your team can sustain.</p><a className="pill mp-cta" href="/contact/?service=social-media-management">Book a Free Discovery Call <span aria-hidden="true">↗</span></a>
-</section><section className="wrap mp-body"><h2 className="mp-section-title">What we can work on</h2><div className="mp-grid"><article className="mp-card reveal"><h2>Content calendar</h2><p>Agree on themes, formats and publishing frequency for the channels your customers use.</p></article><article className="mp-card reveal"><h2>Creative and publishing</h2><p>Plan posts, reels and campaign visuals. Build in time for reviews and approvals before publishing.</p></article><article className="mp-card reveal"><h2>Performance review</h2><p>Review which topics and formats earn attention and useful enquiries, then adjust the next cycle.</p></article></div></section><section className="wrap mp-related"><h2>Explore more services</h2><div><a href="/services/social-media-marketing/">Social Media Marketing ↗</a><a href="/services/seo/">SEO ↗</a><a href="/services/personal-branding/">Personal Branding ↗</a><a href="/services/web-development/">Web Development ↗</a><a href="/services/copy-writing/">Copy Writing ↗</a></div></section>
+<ServiceHero slug="social-media-management" /><section className="wrap mp-body" id="service-details" aria-labelledby="service-scope">
+        <h2 id="service-scope" className="mp-section-title">What we manage</h2>
+        <div className="mp-grid">
+          <article className="mp-card reveal"><h3>Plan content around the services you want to grow</h3><p>We look at what’s on your profile today, the services you want to promote and the questions prospects ask before they buy. Then we agree on what to publish, which channels to focus on and how often to post.</p></article>
+          <article className="mp-card reveal"><h3>Create, review and publish</h3><p>We write captions and prepare posts, reels and other agreed creative for your review. We agree on what you’ll need to share, such as project photos or offer details, and who will approve the content before it goes live.</p></article>
+          <article className="mp-card reveal"><h3>Review what people respond to</h3><p>We look at which topics and formats get a response. When an enquiry can be traced to a post, we look at what prompted the question and use that to plan what to cover next.</p></article>
+        </div>
+      </section><ServiceSections slug="social-media-management" /><FrequentlyAsked items={serviceFaqs["social-media-management"]} service="social-media-management" /><section className="wrap mp-related"><h2>Explore more services</h2><div><a href="/services/social-media-marketing/">Social Media Marketing ↗</a><a href="/services/seo/">SEO ↗</a><a href="/services/personal-branding/">Personal Branding ↗</a><a href="/services/web-development/">Web Development ↗</a><a href="/services/copy-writing/">Copy Writing ↗</a></div></section>
+      <DiscoveryBanner service="social-media-management" />
     </>
   );
 }
