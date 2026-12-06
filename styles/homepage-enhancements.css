@@ -137,14 +137,14 @@
 .hp-fact dt { grid-area: label; color: #efddd4; font-size: clamp(.84rem, 1.1vw, 1.2rem); line-height: 1.35; }
 .hp-fact dd { grid-area: value; margin: 0; font: 780 clamp(2rem, 4.65vw, 5.5rem)/.9 var(--font-display); letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
 
-@media (min-width: 761px) and (prefers-reduced-motion: no-preference) {
+@media (prefers-reduced-motion: no-preference) {
   .hp-logo-motion .hp-logo-viewport { overflow: hidden; mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); padding-block: clamp(20px, 2.5vw, 48px); }
   .hp-logo-motion .hp-logo-control { display: flex; align-items: center; align-self: end; gap: 8px; width: fit-content; cursor: pointer; min-height: 44px; color: var(--muted); font-size: 13px; }
   .hp-logo-control input { appearance: auto; width: 16px; min-height: 16px; height: 16px; margin: 0; accent-color: var(--accent); }
   .hp-logo-motion .hp-logo-track { display: flex; width: max-content; animation: hp-logo-scroll 75s linear infinite; }
   .hp-logo-motion .hp-logos, .hp-logo-motion .hp-logos[aria-hidden=true] { display: flex; flex: 0 0 auto; gap: 0; }
   .hp-logo-motion .hp-logos li { width: clamp(156px, 12.1vw, 230px); }
-  .hp-logo-display:has(input:checked) .hp-logo-track, .hp-logo-viewport:hover .hp-logo-track { animation-play-state: paused; }
+  .hp-logo-display:has(input:checked) .hp-logo-track { animation-play-state: paused; }
 }
 @media (max-width: 960px) {
   .hp-fact-grid { width: min(88%, 740px); grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -178,4 +178,15 @@
 @media (max-width: 960px) {
  .hp-review-grid { grid-template-columns: 1fr; }
  .hp-review blockquote { max-width: 65ch; }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hp-logo-viewport:hover .hp-logo-track { animation-play-state: paused; }
+}
+
+@media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
+  .hp-logo-display.hp-logo-motion { width: 94%; }
+  .hp-logo-motion .hp-logos li { width: 184px; min-height: 148px; padding: 12px; flex-shrink: 0; }
+  .hp-logo-motion .hp-logos img { width: 144px; height: 120px; max-width: 100%; object-fit: contain; }
+  .hp-logo-motion .hp-logo-viewport { mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent); }
 }

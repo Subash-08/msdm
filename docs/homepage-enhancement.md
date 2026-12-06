@@ -6,7 +6,7 @@ The conditional lives in `app/page.jsx`. Shared sections and all linked routes k
 
 ## Publishing approved proof
 
-Add approved logos, measurement evidence, testimonials, team profiles and certifications in `content/homepage-proof.js`. Set `published: true` only after approval. Results require a numeric value, project, measurement period and public evidence link. Leave unsupported items out. The logo strip preserves the original proportions. Eight or more logos use a desktop marquee with a pause control; mobile and reduced-motion views show a static grid. The December 6 ZIP supplied the original artwork for the fifteen WebP files in public/clients.
+Add approved logos, measurement evidence, testimonials, team profiles and certifications in `content/homepage-proof.js`. Set `published: true` only after approval. Results require a numeric value, project, measurement period and public evidence link. Leave unsupported items out. The logo strip preserves the original proportions. Eight or more logos use a scrolling marquee with a pause control on desktop and mobile. Reduced-motion views show a static grid. The December 6 ZIP supplied the original artwork for the fifteen WebP files in public/clients.
 
 The dark band below the client logos shows the founding year, count of featured brands, active service count and geographic reach. Client results stay in their evidence-backed section.
 
