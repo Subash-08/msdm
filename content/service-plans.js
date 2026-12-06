@@ -188,43 +188,5 @@ export const servicePlans = {
     ],
     "checkpoint": "We agree on pages, content responsibilities, integrations, design reviews and handover before development begins.",
     "case": "consultancy-website"
-  },
-  "copy-writing": {
-    "heading": "The right words make the next step clearer.",
-    "intro": "Good copy starts with understanding the offer and the questions standing between a visitor and an enquiry.",
-    "focus": [
-      [
-        "Audience first",
-        "Write around the language customers use and the details they need to decide."
-      ],
-      [
-        "A clear message",
-        "Keep the offer, supporting evidence and action easy to understand."
-      ],
-      [
-        "A consistent voice",
-        "Adapt the message for each channel while keeping your brand recognisable."
-      ]
-    ],
-    "process": [
-      [
-        "Understand the brief",
-        "Collect information about your offer, audience, tone and the channels the copy needs to work in."
-      ],
-      [
-        "Shape the message",
-        "Agree on the main promise, supporting information and next step for each piece."
-      ],
-      [
-        "Draft and refine",
-        "Write the scoped copy and review your feedback on voice, clarity and business facts."
-      ],
-      [
-        "Prepare final copy",
-        "Deliver the approved text in an agreed format, with any placement or publishing notes in scope."
-      ]
-    ],
-    "checkpoint": "We agree on the pages or assets, source information, review rounds and final format before writing starts.",
-    "case": "consultancy-website"
   }
 };

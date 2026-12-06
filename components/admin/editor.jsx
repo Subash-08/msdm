@@ -31,7 +31,7 @@ export default function Editor({ kind, entry, services }) {
         {field('name', 'Business or project name', 120)}
         {field('scope', 'Scope', 160)}
         {field('goal', 'Objective', 160)}
-        <label>Related service<select name="service" defaultValue={entry.service || 'seo'}>{services.map(service => <option key={service.slug} value={service.slug}>{service.title}</option>)}</select></label>
+        <label>Related service<select name="service" defaultValue={entry.service && !services.some(({ slug }) => slug === entry.service) ? '' : entry.service || 'seo'} required><option value="" disabled>Choose a service</option>{services.map(service => <option key={service.slug} value={service.slug}>{service.title}</option>)}</select></label>
         {field('challenge', 'Challenge', 6000, { area: true })}
         {field('approach', 'Approach', 6000, { area: true })}
         {field('steps', 'Steps, one per line', 3000, { area: true, value: entry.steps?.join('\n') })}

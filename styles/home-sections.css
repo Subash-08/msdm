@@ -135,6 +135,7 @@
 }
 
 .home-service-card a {
+  padding-inline: 22px;
   display: flex;
   justify-content: center;
   align-items: center;

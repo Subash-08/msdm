@@ -34,13 +34,6 @@ export const serviceHeroes = {
     "start": "Plan the customer journey.",
     "action": "See what we build"
   },
-  "copy-writing": {
-    "opening": "Say it clearly.",
-    "heading": "Give people a reason to act.",
-    "description": "Website, ad and social copy built around the questions your customers ask and the next step you want them to take.",
-    "start": "Start with your message.",
-    "action": "Explore your copy brief"
-  },
   "google-ads": {
     "opening": "Show up in search.",
     "heading": "Reach people already looking.",

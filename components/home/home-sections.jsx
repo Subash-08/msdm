@@ -1,8 +1,17 @@
 import { services } from '../../content/services';
 
-export function HomeServices() {
+const serviceQuestions = {
+  seo: 'Will customers find you when they search?',
+  'social-media-marketing': 'Are your Meta ads reaching the right people?',
+  'google-ads': 'Are you paying for searches that fit your offer?',
+  'social-media-management': 'Can buyers tell what you offer from your profile?',
+  'personal-branding': 'Do referrals know why they should contact you?',
+  'web-development': 'Can mobile visitors find the next step?',
+};
+
+export function HomeServices({ enhanced = false }) {
   return (
-    <section className="home-services" id="home-services" aria-labelledby="home-services-title">
+    <section className={enhanced ? "home-services hp-services" : "home-services"} id="home-services" aria-labelledby="home-services-title">
       <div className="home-editorial-container">
         <header className="home-services-heading" data-stagger>
           <p className="home-section-label" data-reveal="text">Services</p>
@@ -14,6 +23,7 @@ export function HomeServices() {
               {featured && <span className="home-service-badge">Featured service</span>}
               <span className="home-service-icon" aria-hidden="true">{icon}</span>
               <h3>{title}</h3>
+              {enhanced && <p className="hp-service-question">{serviceQuestions[slug]}</p>}
               <p>{description}</p>
               <ul>
                 {deliverables.map(deliverable => <li key={deliverable}>{deliverable}</li>)}

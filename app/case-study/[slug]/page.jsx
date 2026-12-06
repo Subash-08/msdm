@@ -3,6 +3,7 @@ import { publishedEntries } from '../../../lib/public-content';
 import { entryMeta } from '../../../lib/seo';
 import { EntrySchema } from '../../../components/seo/structured-data';
 import { company } from '../../../content/company';
+import { services } from '../../../content/services';
 import CaseCard from '../../../components/case-study/case-card';
 
 export const dynamic = 'force-dynamic';
@@ -17,6 +18,9 @@ export default async function Page({ params }) {
   const caseStudies = await publishedEntries("case-study");
   const study = caseStudies.find(item => item.slug === slug);
   if (!study) notFound();
+  const contactHref = services.some(({ slug }) => slug === study.service)
+    ? '/contact/?service=' + study.service
+    : '/contact/';
   const nextStudy = caseStudies[(caseStudies.indexOf(study) + 1) % caseStudies.length];
   return (
     <article className="case-detail">
@@ -34,7 +38,7 @@ export default async function Page({ params }) {
           <section id="challenge" data-stagger><h2 data-reveal="text">The challenge</h2><p data-reveal="text">{study.challenge}</p></section>
           <section id="approach" data-stagger><h2 data-reveal="text">A focused starting point.</h2><p data-reveal="text">{study.approach}</p><ol className="case-steps">{study.steps.map(step => <li key={step} data-reveal="up">{step}</li>)}</ol></section>
           <section className="case-deliverables" id="deliverables" data-stagger><h2 data-reveal="text">{study.sample ? "What the plan includes" : "What we delivered"}</h2><ul>{study.deliverables.map(item => <li key={item} data-reveal="up"><span aria-hidden="true">✓</span>{item}</li>)}</ul></section>
-          <section id="review" data-stagger><h2 data-reveal="text">{study.sample ? "How we would measure it" : "Results"}</h2><p data-reveal="text">{study.review}</p>{study.sample && <p className="sample-note">Illustrative project and measurement plan.</p>}<a className="story-action" href={`/contact/?service=${study.service}`}>{company.discoveryCta}<span aria-hidden="true">↗</span></a></section>
+          <section id="review" data-stagger><h2 data-reveal="text">{study.sample ? "How we would measure it" : "Results"}</h2><p data-reveal="text">{study.review}</p>{study.sample && <p className="sample-note">Illustrative project and measurement plan.</p>}<a className="story-action" href={contactHref}>{company.discoveryCta}<span aria-hidden="true">↗</span></a></section>
         </div>
       </div>
       {nextStudy.slug !== study.slug && <section className="story-container case-next" aria-labelledby="next-study"><p id="next-study">Explore the next case study</p><CaseCard study={nextStudy} /></section>}

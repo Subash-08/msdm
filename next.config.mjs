@@ -4,7 +4,8 @@ const legacyServices = {
   '/SocialMediaManagement': '/services/social-media-management/',
   '/PersonalBranding': '/services/personal-branding/',
   '/WebDevelopement': '/services/web-development/',
-  '/CopyWriting': '/services/copy-writing/',
+  '/CopyWriting': '/services/',
+  '/services/copy-writing': '/services/',
 };
 
 export default {

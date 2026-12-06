@@ -12,7 +12,7 @@ const previousHomeLinks = {
   '#contact': '/contact/',
   '#performance-marketing': '/services/social-media-marketing/',
   '#search-visibility': '/services/seo/',
-  '#content-creation': '/services/copy-writing/',
+  '#content-creation': '/services/social-media-management/',
   '#branding': '/services/personal-branding/',
   '#creative-social': '/services/social-media-management/',
   '#web-design': '/services/web-development/'

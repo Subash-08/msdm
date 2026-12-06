@@ -48,12 +48,4 @@ export const services = [
     description: 'Give visitors a clear path from exploring your services to enquiring.',
     deliverables: ['Page structure and customer journeys', 'Responsive design and development', 'Mobile, contact and launch checks'],
   },
-  {
-    slug: 'copy-writing',
-    navDescription: 'Website, ad & social copy',
-    title: 'Copy Writing',
-    icon: '≡',
-    description: 'Turn customer questions into clear copy that gives people a next step.',
-    deliverables: ['Audience, offer and tone brief', 'Website, ad and social copy', 'Reviews for accuracy and clarity'],
-  },
 ];

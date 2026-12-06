@@ -36,8 +36,8 @@ export const industryInsights = [
     approach: 'Explain courses, eligibility and intake dates on clear landing pages and in search-friendly content.',
     measure: 'Look at course enquiries and application starts to see which information helps prospective students act.',
     image: '/studio-photo.webp',
-    service: 'copy-writing',
-    action: 'Explore copywriting',
+    service: 'web-development',
+    action: 'Explore website development',
   },
   {
     name: 'Weddings & events',
@@ -56,7 +56,7 @@ export const industryInsights = [
     approach: 'Use service pages and practical guides to answer the questions that come up before a sales conversation.',
     measure: 'Review discovery calls and qualified enquiries alongside the pages and campaigns that led to them.',
     image: '/insight-2.webp',
-    service: 'copy-writing',
-    action: 'Explore copywriting',
+    service: 'web-development',
+    action: 'Explore website development',
   },
 ];
