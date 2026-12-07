@@ -107,7 +107,7 @@ export async function FeaturedWork() {
   const entries = await publishedEntries('case-study');
   const ready = entries.filter(entry => entry.image && entry.title && entry.description);
   const actual = ready.filter(entry => entry.sample === false);
-  const featured = [...actual, ...ready.filter(entry => entry.sample === true)].slice(0, 2);
+  const featured = [...actual, ...ready.filter(entry => entry.sample === true)].slice(0, 1);
   if (!featured.length) return null;
   return <section className="hp-work hp-band" aria-labelledby="hp-work-title">
     <div className="hp-width">

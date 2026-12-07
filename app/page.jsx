@@ -29,9 +29,9 @@ export default function Page() {
       {enhanced ? <HomepageAbout /> : <HomeAbout />}
       <CompanyFacts />
       {enhanced && <PlatformExpertise />}
+      {enhanced && <PartnershipReasons showMascot={process.env.HOMEPAGE_MASCOT !== 'hidden'} />}
       <HomeServices enhanced={enhanced} />
       {enhanced && <VerifiedResults />}
-      {enhanced && <PartnershipReasons />}
       {enhanced && <WhyMsdm />}
       {enhanced && <><ServiceMap /><WorkflowSummary /></>}
       <IndustryInsights />
@@ -39,7 +39,7 @@ export default function Page() {
       {/* <WorkingProcess /> */}
       {enhanced && <FeaturedWork />}
       <ClientBriefs />
-      {enhanced && <ClientTestimonials />}
+      {/* {enhanced && <ClientTestimonials />} */}
       <LatestInsights />
       <FrequentlyAsked />
       {enhanced ? <HomepageDiscovery /> : <DiscoveryBanner />}

@@ -204,3 +204,6 @@
 
 .hp-platform-brand .marketing-platform-logo { width: 52px; height: 52px; flex-shrink: 0; }
 .hp-platform-brand .marketing-platform-meta { width: 136px; height: 60px; }
+
+/* Keep homepage section labels readable across screen sizes. */
+.hp-label, .hp-heading > p { font-size: clamp(1.05rem, 1.5vw, 1.25rem); line-height: 1.4; }

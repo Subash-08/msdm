@@ -31,3 +31,15 @@ ServiceReview in components/services/service-review.jsx adds a service-specific 
 The December 7 service-map update uses a faceted brand-red background and six dark service circles with line icons. The previous desktop three-column circle grid, alternating colours and service descriptions are retained with the faceted red background. Mobile uses two columns below the introduction. WorkflowSummary sits directly beneath the map and reuses content/workflow.js, which also supplies the original tabbed process component. Google Ads and Meta cards describe the existing advertising services; partner credentials need verification before being displayed.
 
 Official platform artwork is stored in public/platforms. Google Ads uses https://www.gstatic.com/images/branding/product/2x/ads_96dp.png. Meta uses the official newsroom asset at https://about.fb.com/wp-content/uploads/2023/09/Meta-logo-PNG-1.png. Original colours and proportions are retained. These platform logos identify the advertised services. Company partner status still needs verification.
+
+## 3D mascot preview
+
+The supplied mascot.glb is used in the right-hand panel of Why choose us, next to the four partnership cards. The local public/models/msdm-mascot.glb changes the original orange and red accent materials to the site brand red #BD261A. Geometry and the ivory/dark materials are preserved. The source in Downloads is unchanged.
+
+MascotViewer loads @google/model-viewer when its stage approaches the viewport. The asset has no embedded animation tracks. Motion uses bounded cursor-following across the partnership section and a gentle CSS float. The model stays front-facing, returns to its resting view when the pointer leaves, and supports limited drag or arrow-key movement. Pause mascot / Animate mascot and Reset mascot controls are available after loading. The section uses a shared charcoal background with ivory and coral cards so the model has no separate enclosing box. Automatic motion pauses off-screen and when the document is hidden, and respects reduced-motion preferences. The original MSDM mark is the loading and error fallback.
+
+Set HOMEPAGE_MASCOT=hidden and restart or redeploy to restore the static workspace image in the partnership panel. HOMEPAGE_DESIGN=classic hides the enhanced partnership section. Code lives in components/home/partnership-reasons.jsx, components/home/mascot-viewer.jsx and styles/mascot-section.css.
+
+Homepage case-study preview now shows one entry, retaining the link to all case studies. Homepage section labels use a responsive 17–20px size.
+
+The compact partnership section now uses service and discovery-call links beneath the 3D visual. Technical motion controls and continuous floating were removed; bounded cursor tracking and native keyboard/drag remain. Section padding, visual height and card copy were reduced.

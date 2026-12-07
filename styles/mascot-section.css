@@ -1,0 +1,25 @@
+.partnership-mascot { grid-area: visual; min-width: 0; align-self: stretch; display: flex; align-items: center; padding: 0; background: transparent; color: #f8f5ef; }
+.partnership-mascot .mascot-interactive { width: 100%; }
+.mascot-interactive { min-width: 0; }
+.mascot-stage { position: relative; height: clamp(320px,34vw,450px); isolation: isolate; }
+.mascot-halo { position: absolute; inset: 12% 0 8%; z-index: -1; border-radius: 50%; background: radial-gradient(ellipse,#a734264d,#ff9d8714 52%,transparent 72%); }
+.mascot-stage::after { content: ''; position: absolute; inset: auto 20% 6%; height: 22px; border-radius: 50%; background: #09050470; filter: blur(12px); z-index: -1; }
+.mascot-fallback { position: absolute; top: 50%; left: 50%; translate: -50% -50%; width: 64px; height: 64px; object-fit: contain; }
+.mascot-stage[data-loaded=true] .mascot-fallback { visibility: hidden; }
+.mascot-float, .mascot-float model-viewer { width: 100%; height: 100%; display: block; }
+.mascot-float { transform: translateY(0); }
+
+.mascot-float model-viewer { opacity: 0; background: transparent; --progress-bar-color: #ff9d87; --poster-color: transparent; }
+.mascot-stage[data-loaded=true] model-viewer { opacity: 1; }
+.mascot-controls { border-top: 1px solid #705448; padding-top: 16px; display: flex; gap: 12px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.mascot-controls p { font-size: 12px; color: #ddc9bf; margin: 0; line-height: 1.5; }
+.mascot-controls > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.mascot-controls a { min-height: 40px; border: 1px solid #705448; background: #241b17; color: #f8f5ef; border-radius: 99px; font-size: 12px; padding: 9px 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; line-height: 1.4; text-decoration: none; }
+.mascot-controls a:is(:hover,:focus-visible) { border-color: #ff9d87; background: #3c2821; }
+.mascot-controls a:focus-visible { outline: 2px solid #ff9d87; outline-offset: 3px; }
+
+#workflow-summary-title, #meet-the-mascot { scroll-margin-top: 120px; }
+
+@media(max-width:900px) { .mascot-stage { height: 360px; } }
+@media(max-width:520px) { .mascot-stage { height: 300px; } .mascot-controls { align-items: start; } }
+@media(prefers-reduced-motion:reduce) { .mascot-float { animation: none; } }
