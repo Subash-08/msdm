@@ -3,6 +3,13 @@ import { company } from '../../content/company';
 import { services } from '../../content/services';
 import '../../styles/service-map.css';
 
+// AEO and GEO are SEO capabilities, not separate service routes.
+const homepageServices = [
+  ...services,
+  { slug: 'aeo', title: 'AEO', navDescription: 'Answer engine optimisation', href: '/services/seo/' },
+  { slug: 'geo', title: 'GEO', navDescription: 'Generative engine optimisation', href: '/services/seo/' },
+];
+
 export function ServiceMap() {
   return <section className="service-map" aria-labelledby="service-map-title">
     <div className="service-map-inner">
@@ -11,8 +18,8 @@ export function ServiceMap() {
         <h2 id="service-map-title" data-reveal="text">Paid campaigns, search and content together under one plan.</h2>
         <a className="service-map-cta" href="/contact/" data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></a>
       </header>
-      <div className="service-map-links" data-stagger>{services.map(service =>
-        <a key={service.slug} href={'/services/' + service.slug + '/'} data-reveal="up">
+      <div className="service-map-links" data-stagger>{homepageServices.map((service, index) =>
+        <a className={[1, 3, 4, 6].includes(index) ? 'service-map-light' : undefined} key={service.slug} href={service.href || '/services/' + service.slug + '/'} data-reveal="up">
           <MarketingIcon className="service-map-icon" name={service.slug} />
           <strong>{service.title}</strong>
           <span className="service-map-caption">{service.navDescription}</span>
