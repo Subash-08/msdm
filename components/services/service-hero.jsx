@@ -12,7 +12,7 @@ export default function ServiceHero({ slug }) {
         <img className="growth-photo" src={copy.image || `/services/${slug}.webp`} alt="" width="1536" height="1024" fetchPriority="high" decoding="async" />
         <div className="growth-copy">
           <p className="service-breadcrumb"><a href="/services/">Services</a><span aria-hidden="true">/</span>{service.title}</p>
-          <h1 id="service-title" className="growth-title"><span>{copy.opening}</span><span>{copy.heading}</span></h1>
+          <h1 id="service-title" className="growth-title"><span>{copy.opening}</span>{' '}<span>{copy.heading}</span></h1>
           <div className="growth-actions">
             <a className="growth-button" href={`/contact/?service=${slug}`}>{company.discoveryCta} <span aria-hidden="true">↗</span></a>
             <p>{copy.description}</p>

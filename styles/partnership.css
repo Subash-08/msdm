@@ -1,0 +1,35 @@
+.partnership-section { background: #f8f5ef; padding-block: clamp(56px, 7vw, 110px); color: #191514; }
+.partnership-inner { width: min(90%, 1240px); margin-inline: auto; }
+.partnership-section > .partnership-inner { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); grid-template-areas: "heading visual" "cards visual"; gap: 28px clamp(28px,5vw,72px); align-items: start; }
+.partnership-heading { grid-area: heading; margin: 0; }
+.partnership-heading > p, .service-review-label { margin: 0 0 16px; font-size: 14px; font-weight: 750; color: #bd261a; }
+.partnership-heading h2 { font: 750 clamp(1.85rem, 3vw, 3rem)/1.03 var(--font-display); letter-spacing: -.055em; max-width: 1100px; margin: 0; text-wrap: balance; }
+.partnership-grid { grid-area: cards; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.partnership-card { padding: clamp(18px, 2vw, 28px); text-align: center; background: #191514; color: #f8f5ef; border: 1px solid #49352d; border-radius: 10px; height: 100%; }
+.partnership-card svg { display: block; width: 44px; height: 44px; margin: 0 auto 16px; color: #ff9d87; }
+.partnership-card h3 { font: 700 clamp(1.15rem, 1.65vw, 1.5rem)/1.08 var(--font-display); letter-spacing: -.04em; margin: 0 0 12px; }
+.partnership-card p { font-size: 14px; line-height: 1.6; color: #e6d8d0; margin: 0; max-width: 45ch; }
+.partnership-image { min-width: 0; max-width: 100%; grid-area: visual; align-self: stretch; min-height: 580px; position: relative; margin: 0; overflow: hidden; border-radius: 22px; background: #191514;  }
+.partnership-image > img { position: absolute; inset: 0; object-position: 80% center; width: 100%; height: 100%; object-fit: cover; display: block; }
+.partnership-image figcaption { position: absolute; inset: auto 20px 20px; display: flex; gap: 12px; align-items: center; width: fit-content; max-width: calc(100% - 40px); background: #f8f5ef; color: #191514; padding: 12px 18px; border-radius: 10px; font-size: 14px; font-weight: 700; }
+.partnership-image figcaption img { width: 26px; height: 30px; object-fit: contain; }
+.service-review { background: #f2ddd2; color: #191514; padding-block: clamp(56px,7vw,100px); }
+.service-review-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px,6vw,80px); align-items: center; }
+.service-review h2 { font: 700 clamp(2rem,3.8vw,3.8rem)/1.06 var(--font-display); letter-spacing: -.045em; margin: 0 0 24px; text-wrap: balance; }
+.service-review-copy > p:not(.service-review-label) { color: #675147; line-height: 1.65; font-size: 16px; max-width: 50ch; }
+.service-review-link { margin-top: 16px; padding: 14px 22px; min-height: 50px; display: inline-flex; gap: 22px; align-items: center; background: #191514; color: #f8f5ef; border-radius: 99px; font-size: 14px; font-weight: 750; }
+.service-review-link:is(:hover,:focus-visible) { background: #bd261a; }
+.service-review-board { padding: clamp(22px,3vw,40px); background: #fffdf9; border: 1px solid #dbc4b7; border-radius: 20px; }
+.service-review-board header { display: flex; align-items: center; justify-content: space-between; gap: 15px; font-weight: 750; font-size: 18px; margin-bottom: 18px; }
+.service-review-mark { color: #bd261a; font-size: 28px; }
+.service-review-board ol { margin: 0; padding: 0; list-style: none; }
+.service-review-board li { display: grid; grid-template-columns: 30px 1fr 20px; gap: 14px; align-items: center; padding-block: 20px; border-top: 1px solid #e4d7cf; }
+.service-review-board li > span { color: #bd261a; font-size: 13px; }
+.service-review-board li strong { font-size: clamp(16px,1.6vw,20px); line-height: 1.3; font-weight: 650; }
+.service-review-board > p { color: #675147; line-height: 1.6; font-size: 14px; border-top: 1px solid #e4d7cf; margin: 0; padding-top: 20px; }
+@media(max-width:900px) { .partnership-section > .partnership-inner { grid-template-columns: 1fr; grid-template-areas: "heading" "cards" "visual"; } .partnership-image { min-height: 400px; } }
+@media(max-width:760px) { .partnership-grid { gap: 14px; } .partnership-card { padding: 24px 20px; } .partnership-card h3 { font-size: 24px; } .partnership-card p { font-size: 15px; } .partnership-image { aspect-ratio: 1.4; min-height: 280px; } .service-review-layout { grid-template-columns: 1fr; } }
+@media(max-width:480px) { .partnership-grid { grid-template-columns: 1fr; } .partnership-card { padding: 28px; } .partnership-card svg { margin-bottom: 22px; } .partnership-heading h2 br { display: none; } .partnership-image figcaption { inset: auto 12px 12px; max-width: calc(100% - 24px); font-size: 12px; padding: 10px 12px; } }
+
+.google-ads-example .service-project-layout > * { min-width: 0; }
+.google-ads-example .service-project-layout > img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 18px; }

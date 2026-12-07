@@ -1,0 +1,14 @@
+.workflow-summary { background: #fffdf9; color: #191514; padding-block: clamp(50px,6vw,90px); }
+.workflow-summary-inner { width: min(90%,1240px); margin-inline: auto; }
+.workflow-summary header { text-align: center; margin-bottom: 34px; }
+.workflow-summary header > p { color: #bd261a; margin: 0 0 15px; font-size: 14px; font-weight: 750; }
+.workflow-summary h2 { font: 750 clamp(1.9rem,3.8vw,3.65rem)/1.08 var(--font-display); letter-spacing: -.045em; margin: 0; text-wrap: balance; }
+.workflow-summary-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; padding: 0; margin: 0; list-style: none; }
+.workflow-summary-grid li { display: flex; gap: 24px; align-items: start; padding: clamp(22px,3vw,36px); border: 1px solid #d2c3b9; border-radius: 12px; }
+.workflow-summary-grid svg { width: 64px; height: 64px; flex-shrink: 0; color: #bd261a; }
+.workflow-summary h3 { font: 700 clamp(1.4rem,2.2vw,2rem)/1.1 var(--font-display); letter-spacing: -.035em; margin: 0 0 12px; }
+.workflow-summary-grid p { font-size: 16px; line-height: 1.6; margin: 0; color: #67564c; }
+@media(max-width:760px) { .workflow-summary-grid { grid-template-columns: 1fr; gap: 14px; } .workflow-summary-grid li { padding: 24px 20px; gap: 18px; } .workflow-summary-grid svg { width: 48px; height: 48px; } }
+
+.marketing-platform-logo { width: 48px; height: 48px; object-fit: contain; display: block; }
+.marketing-platform-meta { width: 100px; height: 44px; padding: 4px; border-radius: 5px; background: #fffdf9; }

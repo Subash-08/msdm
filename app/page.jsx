@@ -1,3 +1,7 @@
+import PlatformExpertise from '../components/home/platform-expertise';
+import WorkflowSummary from '../components/home/workflow-summary';
+import PartnershipReasons from '../components/home/partnership-reasons';
+import { ServiceMap } from '../components/services/service-map';
 import { ClientLogos, ClientTestimonials, CompanyFacts, FeaturedWork, HomepageAbout, HomepageDiscovery, VerifiedResults, WhyMsdm } from '../components/home/homepage-enhancements';
 import '../styles/homepage-enhancements.css';
 import { OrganizationSchema } from '../components/seo/structured-data';
@@ -24,9 +28,12 @@ export default function Page() {
       {enhanced && <><ClientLogos /></>}
       {enhanced ? <HomepageAbout /> : <HomeAbout />}
       <CompanyFacts />
+      {enhanced && <PlatformExpertise />}
       <HomeServices enhanced={enhanced} />
       {enhanced && <VerifiedResults />}
+      {enhanced && <PartnershipReasons />}
       {enhanced && <WhyMsdm />}
+      {enhanced && <><ServiceMap /><WorkflowSummary /></>}
       <IndustryInsights />
       <MarketingOutcomes />
       {/* <WorkingProcess /> */}

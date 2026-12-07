@@ -1,3 +1,6 @@
+import { ServiceUseCases, ServicePreparation } from './service-guides';
+import ServiceReview from './service-review';
+import { ServiceScope } from './service-map';
 import { services } from '../../content/services';
 import { servicePlans } from '../../content/service-plans';
 import { publishedEntries } from '../../lib/public-content';
@@ -9,6 +12,7 @@ export default async function ServiceSections({ slug }) {
 
   return (
     <>
+      <ServiceUseCases slug={slug} />
       <section className="service-focus" aria-labelledby="service-focus-title">
         <div className="story-container service-focus-layout">
           <div className="service-focus-copy" data-stagger>
@@ -44,6 +48,10 @@ export default async function ServiceSections({ slug }) {
           ))}
         </div>
       </section>
+
+      <ServiceScope slug={slug} />
+      <ServiceReview slug={slug} />
+      <ServicePreparation slug={slug} />
 
       {study && <section className="service-project" aria-labelledby="service-project-title">
         <div className="story-container service-project-layout">

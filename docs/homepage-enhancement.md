@@ -6,7 +6,7 @@ The conditional lives in `app/page.jsx`. Shared sections and all linked routes k
 
 ## Publishing approved proof
 
-Add approved logos, measurement evidence, testimonials, team profiles and certifications in `content/homepage-proof.js`. Set `published: true` only after approval. Results require a numeric value, project, measurement period and public evidence link. Leave unsupported items out. The logo strip preserves the original proportions. Eight or more logos use a scrolling marquee with a pause control on desktop and mobile. Reduced-motion views show a static grid. The December 6 ZIP supplied the original artwork for the fifteen WebP files in public/clients.
+Add approved logos, measurement evidence, testimonials, team profiles and certifications in `content/homepage-proof.js`. Set `published: true` only after approval. Results require a numeric value, project, measurement period and public evidence link. Leave unsupported items out. The logo strip preserves the original proportions. Eight or more logos use a scrolling marquee on desktop and mobile. Hovering with a mouse pauses the logos. Reduced-motion views show a static grid. The December 6 ZIP supplied the original artwork for the fifteen WebP files in public/clients.
 
 The dark band below the client logos shows the founding year, count of featured brands, active service count and geographic reach. Client results stay in their evidence-backed section.
 
@@ -21,3 +21,13 @@ When verified client assets are available, consider adding the same approved tea
 The homepage case study section shows two features after the planning/results section. Each feature uses the existing project image, scope, goal, review and up to three deliverables. Samples show proposed measurement criteria. The view-more action opens the full case study index.
 
 When approved testimonials are empty, the requested sample testimonials from content/homepage-proof.js are displayed with an explicit fictional design-preview notice. Approved published quotes automatically replace the samples. Use real client names and quotes only after they are supplied.
+
+The December 7 additions use components/services/service-map.jsx and styles/service-map.css. The enhanced homepage includes a red service map. Each service detail page includes a project-scope image and checklist, and related-service links use the same rounded-link treatment. All service titles, summaries and deliverables come from content/services.js. The Google Ads scope reuses the existing SEO/search image. These sections use the motion handbook reveal hooks and disable their hover movement under reduced motion.
+
+The partnership section is implemented in components/home/partnership-reasons.jsx with styles/partnership.css. Desktop shows the heading and a two-by-two card grid beside a tall crop of the existing growth-workspace illustration. Smaller screens stack the visual below the cards. The four messages follow the supplied MSDM reference, with account ownership tied to the project agreement.
+
+ServiceReview in components/services/service-review.jsx adds a service-specific review panel across all six service pages. It reuses the existing process and checkpoint copy, and lists review priorities rather than client results. Google Ads retains its existing campaign review and budget wording. The existing Google Ads example image now scales to its mobile container.
+
+The December 7 service-map update uses a faceted brand-red background and six dark service circles with line icons. The previous desktop three-column circle grid, alternating colours and service descriptions are retained with the faceted red background. Mobile uses two columns below the introduction. WorkflowSummary sits directly beneath the map and reuses content/workflow.js, which also supplies the original tabbed process component. Google Ads and Meta cards describe the existing advertising services; partner credentials need verification before being displayed.
+
+Official platform artwork is stored in public/platforms. Google Ads uses https://www.gstatic.com/images/branding/product/2x/ads_96dp.png. Meta uses the official newsroom asset at https://about.fb.com/wp-content/uploads/2023/09/Meta-logo-PNG-1.png. Original colours and proportions are retained. These platform logos identify the advertised services. Company partner status still needs verification.

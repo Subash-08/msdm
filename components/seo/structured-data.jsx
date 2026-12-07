@@ -42,7 +42,7 @@ export function ServiceSchema({ service }) {
     <StructuredData value={{
       '@context': 'https://schema.org', '@type': 'Service', name: service.title, serviceType: service.title,
       description: service.description, url: absolute(path), provider: organization,
-      areaServed: { '@type': 'City', name: 'Chennai' },
+      areaServed: [{ '@type': 'City', name: 'Chennai' }, { '@type': 'Country', name: 'India' }],
     }} />
   </>;
 }

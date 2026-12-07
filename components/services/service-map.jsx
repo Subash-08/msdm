@@ -1,0 +1,55 @@
+import MarketingIcon from '../ui/marketing-icon';
+import { company } from '../../content/company';
+import { services } from '../../content/services';
+import '../../styles/service-map.css';
+
+export function ServiceMap() {
+  return <section className="service-map" aria-labelledby="service-map-title">
+    <div className="service-map-inner">
+      <header data-stagger>
+        <p className="service-map-label" data-reveal="text">Explore our services</p>
+        <h2 id="service-map-title" data-reveal="text">Paid campaigns, search and content together under one plan.</h2>
+        <a className="service-map-cta" href="/contact/" data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></a>
+      </header>
+      <div className="service-map-links" data-stagger>{services.map(service =>
+        <a key={service.slug} href={'/services/' + service.slug + '/'} data-reveal="up">
+          <MarketingIcon className="service-map-icon" name={service.slug} />
+          <strong>{service.title}</strong>
+          <span className="service-map-caption">{service.navDescription}</span>
+        </a>
+      )}</div>
+    </div>
+  </section>;
+}
+
+export function ServiceScope({ slug }) {
+  const service = services.find(item => item.slug === slug);
+  if (!service) return null;
+  return <section className="service-scope" aria-labelledby="service-scope-title">
+    <div className="service-map-inner">
+      <div className="service-scope-visual" data-reveal="image">
+        <img src={slug === 'google-ads' ? '/services/seo.webp' : '/services/' + slug + '.webp'} alt="" width="1536" height="1024" loading="lazy" />
+        <span>{service.title}</span>
+      </div>
+      <div className="service-scope-copy" data-stagger>
+        <p className="service-map-label" data-reveal="text">Project scope</p>
+        <h2 id="service-scope-title" data-reveal="text">{service.description}</h2>
+        <ol>{service.deliverables.map((item, index) => <li key={item} data-reveal="up"><span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><h3>{item}</h3></li>)}</ol>
+        <a className="service-scope-cta" href={'/contact/?service=' + slug} data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>;
+}
+
+export function ConnectedServices({ slug }) {
+  return <section className="connected-services" aria-labelledby="connected-services-title">
+    <div className="connected-services-inner">
+      <h2 id="connected-services-title" data-reveal="text">Explore more services</h2>
+      <div data-stagger>{services.filter(service => service.slug !== slug).map(service =>
+        <a href={'/services/' + service.slug + '/'} key={service.slug} data-reveal="up">
+          <span>{service.title}</span><span aria-hidden="true">↗</span>
+        </a>
+      )}</div>
+    </div>
+  </section>;
+}

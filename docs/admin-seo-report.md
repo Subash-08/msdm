@@ -33,3 +33,19 @@ Admin accounts use scrypt password hashes, session expiry, database-backed login
 The production build and dependency audit passed. An HTTP test using an isolated canonical origin checked core public routes, original article paths, Google Ads, unknown-slug 404s, legacy redirects, admin sign-in gating, noindex headers, the favicon, article and service schema, social metadata and sitemap exclusions. The Google Ads hero reuses the existing search-themed artwork.
 
 Atlas, authenticated editor saves and Cloudinary uploads still need a live account test. Production deployment, DNS, Search Console verification and indexing still need the production owner and hosting credentials. Keep indexing disabled until the production hostname and service scope are confirmed.
+
+## December 7 service content additions
+
+All six services now have a service-specific introduction and three use cases, a discovery preparation checklist, scope expectations and two descriptive related-service comparisons. Content is stored once in content/service-guides.js and rendered server-side by components/services/service-guides.jsx. The SEO specialist reviewed intent, factual claims and service distinctions. New sections use the existing motion handbook and responsive layouts.
+
+Hero text spans have explicit whitespace. SEO overview cards use H3 headings beneath their section H2. Service structured data now includes Chennai and India, consistent with the published company reach. Existing unique metadata, FAQs, sample labels and enquiry destinations are retained.
+
+Local checks found SITE_URL unset and indexing disabled. Before production indexing, confirm the live HTTPS origin, set SITE_URL and SITE_INDEXABLE=true in hosting, verify self-canonicals and the sitemap, and inspect service URLs in Search Console. No Search Console query data or keyword-volume research was provided, so search demand and ranking outcomes remain unverified.
+
+The reference SEO and social marketing pages informed the section structure. MSDM's descriptions and scope informed the copy. Real outcome figures, prices, response-time promises, awards and partner credentials require supporting evidence before publication.
+
+Google Ads and Meta platform cards describe services currently offered. The owner supplied partner-style images but has not supplied a company verification profile or official badge snippet. Company partner status and badge eligibility remain unconfirmed. Google website badges require the official snippet and earned company status. Individual certifications need accurate attribution and verification links. Meta credential naming and usage should follow the company's current programme approval.
+
+[Google helpful-content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), [crawlable links](https://developers.google.com/search/docs/crawling-indexing/links-crawlable), [Google badge usage](https://support.google.com/google-ads/answer/9028798?hl=en), [Meta partner policies](https://business.facebook.com/business/marketing-partners/become-a-partner/fmp-product-policies).
+
+Verification for these additions passed the production build, six-route content completeness and related-service checks, and rendered desktop/mobile inspection. Each service route had one H1, unique title and description, Service and BreadcrumbList JSON-LD, three new use cases, three preparation inputs and two related-service comparisons. All six service pages had no mobile horizontal overflow. The discovery link correctly preselected web-development in the enquiry form. The homepage had six service circles, four workflow cards directly below the map and two platform cards. A 390px viewport check confirmed no horizontal scrolling after constraining the partnership visual.

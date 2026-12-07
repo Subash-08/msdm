@@ -25,7 +25,6 @@ export function ClientLogos() {
       <p data-reveal="text">We work with businesses across industries.</p>
     </header>
     <div className={logos.length >= 8 ? 'hp-logo-display hp-logo-motion' : 'hp-logo-display'}>
-      {logos.length >= 8 && <label className="hp-logo-control"><input type="checkbox" /> Pause logo motion</label>}
       <div className="hp-logo-viewport">
         <div className="hp-logo-track">
           {[false, ...(logos.length >= 8 ? [true] : [])].map(duplicate =>

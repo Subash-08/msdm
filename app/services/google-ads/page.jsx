@@ -1,3 +1,6 @@
+import { ServiceUseCases, ServicePreparation } from '../../../components/services/service-guides';
+import ServiceReview from '../../../components/services/service-review';
+import { ServiceScope, ConnectedServices } from '../../../components/services/service-map';
 import ServiceHero from '../../../components/services/service-hero';
 import { DiscoveryBanner, FrequentlyAsked } from '../../../components/home/closing-sections';
 import { pageMeta } from '../../../lib/seo';
@@ -25,10 +28,15 @@ export default function Page() {
         <article className="mp-card" data-reveal="up"><h3>Review enquiries alongside costs</h3><p>Review search terms and recorded actions, then use sales feedback to decide what to adjust.</p></article>
       </div>
     </section>
-    <section className="service-project"><div className="story-container service-project-layout">
+    <section className="service-project google-ads-example"><div className="story-container service-project-layout">
       <div className="service-project-copy" data-stagger><p className="service-section-label" data-reveal="text">Illustrative example</p><h2 data-reveal="text">Find businesses looking for office catering.</h2><p data-reveal="text">A Chennai caterer could focus on office lunch searches, send visitors to a page about that service and ask for date, location and headcount. Job-related queries could be reviewed for exclusion.</p></div>
       <img src="/insight-1.webp" alt="" width="640" height="480" loading="lazy" />
     </div></section>
+    <ServiceUseCases slug="google-ads" />
+    <ServiceScope slug="google-ads" />
+    <ServiceReview slug="google-ads" />
+    <ServicePreparation slug="google-ads" />
+    <ConnectedServices slug="google-ads" />
     <FrequentlyAsked items={questions} service="google-ads" />
     <DiscoveryBanner service="google-ads" />
   </>;

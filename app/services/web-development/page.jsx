@@ -1,3 +1,4 @@
+import { ConnectedServices } from '../../../components/services/service-map';
 import { pageMeta } from '../../../lib/seo';
 import ServiceSections from '../../../components/services/service-sections';
 import ServiceHero from '../../../components/services/service-hero';
@@ -16,7 +17,7 @@ export default function Page() {
           <article className="mp-card reveal"><h3>Design and build for mobile</h3><p>Your customers should be able to scan a service page, find the details they came for and act without hunting through menus. We build responsive layouts with clear navigation and calls to action that fit the page.</p></article>
           <article className="mp-card reveal"><h3>Check the enquiry journey before launch</h3><p>We review the site on mobile, check page titles and descriptions, and test the agreed contact paths. If you run campaigns, we also discuss which actions you need to track, such as form submissions or clicks to call.</p></article>
         </div>
-      </section><ServiceSections slug="web-development" /><FrequentlyAsked items={serviceFaqs["web-development"]} service="web-development" /><section className="wrap mp-related"><h2>Explore more services</h2><div><a href="/services/social-media-marketing/">Social Media Marketing ↗</a><a href="/services/seo/">SEO ↗</a><a href="/services/social-media-management/">Social Media Management ↗</a><a href="/services/personal-branding/">Personal Branding ↗</a></div></section>
+      </section><ServiceSections slug="web-development" /><FrequentlyAsked items={serviceFaqs["web-development"]} service="web-development" /><ConnectedServices slug="web-development" />
       <DiscoveryBanner service="web-development" />
     </>
   );

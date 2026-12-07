@@ -1,3 +1,4 @@
+import { ConnectedServices } from '../../../components/services/service-map';
 import { pageMeta } from '../../../lib/seo';
 import ServiceSections from '../../../components/services/service-sections';
 import ServiceHero from '../../../components/services/service-hero';
@@ -16,7 +17,7 @@ export default function Page() {
           <article className="mp-card reveal"><h3>Create, review and publish</h3><p>We write captions and prepare posts, reels and other agreed creative for your review. We agree on what you’ll need to share, such as project photos or offer details, and who will approve the content before it goes live.</p></article>
           <article className="mp-card reveal"><h3>Review what people respond to</h3><p>We look at which topics and formats get a response. When an enquiry can be traced to a post, we look at what prompted the question and use that to plan what to cover next.</p></article>
         </div>
-      </section><ServiceSections slug="social-media-management" /><FrequentlyAsked items={serviceFaqs["social-media-management"]} service="social-media-management" /><section className="wrap mp-related"><h2>Explore more services</h2><div><a href="/services/social-media-marketing/">Social Media Marketing ↗</a><a href="/services/seo/">SEO ↗</a><a href="/services/personal-branding/">Personal Branding ↗</a><a href="/services/web-development/">Web Development ↗</a></div></section>
+      </section><ServiceSections slug="social-media-management" /><FrequentlyAsked items={serviceFaqs["social-media-management"]} service="social-media-management" /><ConnectedServices slug="social-media-management" />
       <DiscoveryBanner service="social-media-management" />
     </>
   );
