@@ -7,7 +7,7 @@ const navigation = [
   ['Resources', [
     ['Blog', '/blog/'],
     ['FAQs', '/#faq'],
-    ['Privacy policy', 'https://www.msdm.in/privacy-policy'],
+    ['Privacy policy', '/privacy-policy/'],
   ]],
 ];
 
@@ -35,7 +35,7 @@ export default function Footer() {
         <a href="/" className="footer-wordmark" aria-label="MS Digital Media home" data-reveal="text">{company.name}</a>
         <div className="site-footer-legal">
           <span>© {company.name}</span>
-          <a href="https://www.msdm.in/privacy-policy">Privacy policy</a>
+          <a href="/privacy-policy/">Privacy policy</a>
           <a href="#top">Back to top ↑</a>
         </div>
       </div>
