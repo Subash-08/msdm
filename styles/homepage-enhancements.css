@@ -47,6 +47,9 @@
 .hp-case-deliverables ul { margin: 0; padding-left: 18px; color: #62554e; font-size: 13px; line-height: 1.65; }
 .hp-case-deliverables li + li { margin-top: 5px; }
 .hp-case-more { display: flex; justify-content: center; margin-top: 32px; }
+.hp-case-image.hp-case-image-evidence { aspect-ratio: 1600 / 803; }
+.hp-case-image-evidence img { object-fit: contain; }
+.hp-case-image-evidence:is(:hover, :focus-visible) img { transform: none; }
 @media (max-width: 760px) {
  .hp-case-details { grid-template-columns: 1fr; }
  .hp-case-evidence { border-left: 0; padding: 22px 0 0; border-top: 1px solid #dcd1c9; }

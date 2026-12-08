@@ -14,7 +14,7 @@ export default async function Page() {
       <div className="story-container">
         <header className="work-intro" data-stagger>
           <p className="story-kicker">Case studies</p><h1>From a business<br />question to a plan.</h1>
-          <div className="work-intro-bottom"><p>See how we would approach local visibility, paid campaigns and a clearer website.</p><p className="sample-note">Fictional examples are marked as samples.</p></div>
+          <div className="work-intro-bottom"><p>Explore campaign figures and approaches to local visibility, paid advertising and websites.</p><p className="sample-note">Fictional examples are marked as samples.</p></div>
         </header>
         {caseStudies.length > 0 && <div className="case-featured" data-reveal="image"><CaseCard study={caseStudies[0]} featured /></div>}
         <section className="work-archive" aria-label="Browse case studies">

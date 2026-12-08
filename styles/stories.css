@@ -47,6 +47,15 @@
 .case-facts dt { color: var(--muted); font-size: 12px; margin-bottom: 10px; }
 .case-facts dd { margin: 0; font-size: 15px; line-height: 1.5; }
 .case-cover { margin-block: 0; }
+.case-source-image { width: 100%; margin: 20px 0; }
+.case-source-image img { display: block; width: 100%; max-width: 100%; height: auto; border: 1px solid #dcd1c9; border-radius: 12px; }
+.case-source-image figcaption { margin-top: 8px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.case-cover.case-cover-evidence img { aspect-ratio: auto; height: auto; object-fit: contain; }
+.case-card.case-card-evidence .case-card-image { aspect-ratio: 1600 / 803; }
+.case-card-evidence .case-card-image img { object-fit: contain; }
+.case-card-evidence:is(:hover, :focus-visible) .case-card-image img { scale: 1; }
+.case-chapters .hp-case-goal span, .case-chapters .hp-case-goal strong { display: block; }
+.case-chapters .hp-case-goal strong { color: #bd261a; font-size: clamp(2rem,4vw,3.5rem); }
 .case-cover img { width: 100%; height: auto; aspect-ratio: 2.05; object-fit: cover; border-radius: 18px; display: block; }
 .case-cover figcaption { color: var(--muted); font-size: 12px; padding-top: 10px; }
 .case-narrative, .article-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: clamp(35px, 9vw, 150px); padding-block: 70px; }

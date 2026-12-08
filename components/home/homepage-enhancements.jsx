@@ -103,7 +103,7 @@ export async function FeaturedWork() {
   const entries = await publishedEntries('case-study');
   const ready = entries.filter(entry => entry.image && entry.title && entry.description);
   const actual = ready.filter(entry => entry.sample === false);
-  const featured = [...actual, ...ready.filter(entry => entry.sample === true)].slice(0, 1);
+  const featured = [...actual.filter(entry => entry.slug === 'consultancy-website'), ...actual.filter(entry => entry.slug !== 'consultancy-website'), ...ready.filter(entry => entry.sample === true)].slice(0, 1);
   if (!featured.length) return null;
   return <section className="hp-work hp-band" aria-labelledby="hp-work-title">
     <div className="hp-width">
@@ -112,7 +112,7 @@ export async function FeaturedWork() {
       </SectionHeading>
       <div className="hp-case-features">
         {featured.map(study => <article className="hp-case-feature" key={study.slug}>
-          <a className="hp-case-image" href={study.href} aria-label={'Read case study: ' + study.title} data-reveal="image">
+          <a className={'hp-case-image' + (study.evidenceImage ? ' hp-case-image-evidence' : '')} href={study.href} aria-label={'Read case study: ' + study.title} data-reveal="image">
             <img src={study.image} alt={study.alt || ''} width={study.imageWidth || 640} height={study.imageHeight || 480} loading="lazy" decoding="async" />
             <span>{study.sample ? 'Sample project' : study.category}</span>
           </a>
@@ -125,11 +125,11 @@ export async function FeaturedWork() {
               <a className="hp-case-link" href={study.href} data-reveal="up">Read case study <span aria-hidden="true">↗</span></a>
             </div>
             <div className="hp-case-evidence" data-stagger>
-              <h4 data-reveal="text">{study.sample ? 'What we would measure' : 'Results & review'}</h4>
+              <h4 data-reveal="text">{study.resultValue ? 'What we measured' : study.sample ? 'What we would measure' : 'Results & review'}</h4>
               <p data-reveal="text">{study.review || study.approach}</p>
-              {study.goal && <div className="hp-case-goal" data-reveal="up"><span>Project goal</span><strong>{study.goal}</strong></div>}
+              {(study.resultValue || study.goal) && <div className="hp-case-goal" data-reveal="up"><span>{study.resultLabel || 'Project goal'}</span><strong>{study.resultValue || study.goal}</strong></div>}
               {!!study.deliverables?.length && <div className="hp-case-deliverables" data-reveal="up">
-                <h4>{study.sample ? 'Planned deliverables' : 'Project deliverables'}</h4>
+                <h4>{study.resultValue ? 'Campaign figures' : study.sample ? 'Planned deliverables' : 'Project deliverables'}</h4>
                 <ul>{study.deliverables.slice(0, 3).map(item => <li key={item}>{item}</li>)}</ul>
               </div>}
             </div>

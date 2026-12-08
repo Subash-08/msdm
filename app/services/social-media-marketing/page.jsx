@@ -2,6 +2,7 @@ import { ConnectedServices } from '../../../components/services/service-map';
 import { pageMeta } from '../../../lib/seo';
 import ServiceSections from '../../../components/services/service-sections';
 import ServiceHero from '../../../components/services/service-hero';
+import CampaignReview from '../../../components/services/campaign-review';
 import { DiscoveryBanner, FrequentlyAsked } from '../../../components/home/closing-sections';
 import { serviceFaqs } from '../../../content/faqs';
 export const metadata = pageMeta({"path": "/services/social-media-marketing/", "title": "Social Media Marketing and Meta Ads in Chennai", "description": "MS Digital Media plans and manages Facebook and Instagram ad campaigns in Chennai. We use sales feedback to see which enquiries are a better fit.", "image": "/services/social-media-marketing.webp"});
@@ -17,7 +18,7 @@ export default function Page() {
           <article className="mp-card reveal"><h3>Test your Facebook and Instagram ads</h3><p>Our Instagram marketing services cover ad copy, creative and testing on Meta. We test different messages and formats across Instagram and Facebook. We review what happens after someone clicks, whether they reach a lead form or a page on your website.</p></article>
           <article className="mp-card reveal"><h3>Use sales feedback to improve the campaign</h3><p>We compare campaign data with what your team learns on follow-up. Can they reach the people who enquired? Are those people in your service area? Do they want what the ad offered? Those answers help us decide whether to adjust the message, the audience or the questions on the form.</p></article>
         </div>
-      </section><ServiceSections slug="social-media-marketing" /><FrequentlyAsked items={serviceFaqs["social-media-marketing"]} service="social-media-marketing" /><ConnectedServices slug="social-media-marketing" />
+      </section><ServiceSections slug="social-media-marketing" /><CampaignReview /><FrequentlyAsked items={serviceFaqs["social-media-marketing"]} service="social-media-marketing" /><ConnectedServices slug="social-media-marketing" />
       <DiscoveryBanner service="social-media-marketing" />
     </>
   );

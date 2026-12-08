@@ -7,7 +7,6 @@ import '../styles/homepage-enhancements.css';
 import { OrganizationSchema } from '../components/seo/structured-data';
 import { pageMeta } from '../lib/seo';
 import HomeAbout from '../components/home/home-about';
-import MarketingOutcomes from '../components/home/about-showcase';
 import IndustryInsights from '../components/home/industry-insights';
 import WorkingProcess from '../components/home/working-process';
 import { HomeServices } from '../components/home/home-sections';
@@ -36,7 +35,6 @@ export default function Page() {
       {enhanced && <WhyMsdm />}
       {enhanced && <><ServiceMap /></>}
       <IndustryInsights />
-      <MarketingOutcomes />
       {/* <WorkingProcess /> */}
       {enhanced && <FeaturedWork />}
       <ClientBriefs />

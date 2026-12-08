@@ -1,3 +1,5 @@
+import { cateringCaseStudy } from './catering-case-study.js';
+
 export const caseStudies = [
   {
     "slug": "demo",
@@ -49,29 +51,5 @@ export const caseStudies = [
     ],
     "review": "A live campaign would be reviewed using spend, enquiries and feedback from admissions. The sample contains a proposed scope and review criteria."
   },
-  {
-    "slug": "consultancy-website",
-    "name": "B2B consultancy",
-    "category": "Web & content",
-    "title": "Make a complex service easier to choose.",
-    "description": "A sample website and messaging plan for a consultancy whose prospects need clarity before booking a call.",
-    "image": "/insight-3.webp",
-    "alt": "Website copy and page structure being reviewed on paper",
-    "service": "web-development",
-    "scope": "Website structure & copy",
-    "goal": "A clearer path to discovery calls",
-    "challenge": "A fictional consultancy has strong expertise but its website uses broad descriptions. Prospects cannot easily tell which service fits their problem or what happens after an enquiry.",
-    "approach": "Organise the website around the questions prospects ask during sales conversations. Give each service a purpose, explain its scope and provide a clear route to a discovery call.",
-    "steps": [
-      "Collect common sales questions and map the page structure.",
-      "Draft service copy and review responsive page designs.",
-      "Check navigation, readability and enquiry flows before launch."
-    ],
-    "deliverables": [
-      "A page and customer-journey map",
-      "Service-page copy and design direction",
-      "A mobile and enquiry launch checklist"
-    ],
-    "review": "For a real launch, we would review service-page visits, contact actions and the quality of discovery calls. This example demonstrates the proposed process and deliverables."
-  }
+  cateringCaseStudy
 ];
