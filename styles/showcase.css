@@ -37,6 +37,7 @@
   background: var(--paper); color: var(--ink); font-size: clamp(9px, 1.2vw, 14px);
 }
 .showcase-float-note span { color: #6e4b43; font-size: .8em; }
+.showcase-float-note small { display: block; margin-top: 4px; color: #6e4b43; font-size: .75em; }
 .showcase-bars { display: flex; align-items: end; gap: 4px; height: clamp(22px, 4vw, 48px); margin-block: 5px; }
 .showcase-bars i { width: 25%; height: 35%; background: #edac9d; border-radius: 3px 3px 0 0; }
 .showcase-bars i:nth-child(2) { height: 52%; background: #ff9d87; }

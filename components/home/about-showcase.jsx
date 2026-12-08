@@ -18,15 +18,16 @@ export default function MarketingOutcomes() {
         <div className="showcase-stage" data-stagger>
           <div className="showcase-window" data-reveal="image">
             <div className="showcase-window-bar" aria-hidden="true"><i /><i /><i /></div>
-            <img src="/growth-workspace.webp" alt="Illustration of a marketing analytics dashboard on a laptop" width="1681" height="935" loading="lazy" />
+            <img src="/campaign-review.webp" alt="Illustrative campaign review dashboard showing enquiry sources, lead quality and next actions" width="1600" height="981" loading="lazy" decoding="async" />
           </div>
           <div className="showcase-float showcase-float-photo" data-reveal="left" aria-hidden="true">
-            <img src="/studio-photo.webp" alt="" width="1280" height="853" loading="lazy" />
+            <img src="/campaign-planning.webp" alt="" width="640" height="674" loading="lazy" decoding="async" />
           </div>
           <div className="showcase-float showcase-float-note" data-reveal="right">
             <strong>Campaign review</strong>
             <div className="showcase-bars" aria-hidden="true"><i /><i /><i /><i /></div>
             <span>Measure · Learn · Refine</span>
+            <small>Illustrative review</small>
           </div>
         </div>
 

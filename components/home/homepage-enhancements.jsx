@@ -67,18 +67,14 @@ export function HomepageAbout() {
     <div className="hp-width hp-about-layout">
       <div className="hp-about-copy" data-stagger>
         <p className="hp-label" data-reveal="text">Who we are</p>
-        <h2 id="home-about-title" data-reveal="text">A Chennai partner for the business you want to win.</h2>
-        <p data-reveal="text">{company.name} helps startups, local businesses and established brands across India bring in enquiries for the services they want to grow.</p>
-        <p data-reveal="text">Paid campaigns are our core work. When search, content or your website can help customers decide, we bring them into the same plan.</p>
-        <a className="home-about-link" href="/about/" data-reveal="up">Meet MS Digital Media <span aria-hidden="true">↗</span></a>
+        <h2 id="home-about-title" data-reveal="text">Meet {company.name}</h2>
+        <p data-reveal="text">{company.name} is a digital marketing agency in Chennai. We help businesses reach new customers through Google Ads, Meta Ads and SEO.</p>
+        <p data-reveal="text">Our founder, Malathy M Suresh, brings over 20 years of professional experience across customer service, human resources and entrepreneurship.</p>
+        <a className="home-about-link" href="/about/" data-reveal="up">Our story <span aria-hidden="true">→</span></a>
       </div>
       <div className="hp-about-visual" data-stagger>
         <div className="hp-about-photo" data-reveal="image">
-          <img src="/studio-photo.webp" alt="Hands working at a laptop" width="1280" height="853" loading="lazy" />
-        </div>
-        <div className="hp-location" data-reveal="up">
-          <img src="/favicon.png" alt="" width="36" height="36" />
-          <div><strong>{company.location}</strong><span>Founded in {company.founded}</span></div>
+          <img src="/msdm-founder.webp" alt="Malathy M Suresh, founder of MS Digital Media" width="1280" height="1042" loading="lazy" decoding="async" />
         </div>
       </div>
       {!!people.length && <div className="hp-team">{people.map(person => <article key={person.name}>
