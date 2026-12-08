@@ -6,12 +6,14 @@ import { company } from '../../content/company';
 export default function ServiceHero({ slug }) {
   const service = services.find(item => item.slug === slug);
   const copy = serviceHeroes[slug];
+  const highlights = copy.highlights || service.deliverables;
   return (
     <section className="growth-panel service-hero" aria-labelledby="service-title">
       <div className="growth-visual">
         <img className="growth-photo" src={copy.image || `/services/${slug}.webp`} alt="" width="1536" height="1024" fetchPriority="high" decoding="async" />
         <div className="growth-copy">
           <p className="service-breadcrumb"><a href="/services/">Services</a><span aria-hidden="true">/</span>{service.title}</p>
+          {copy.eyebrow && <p className="service-hero-eyebrow">{copy.eyebrow}</p>}
           <h1 id="service-title" className="growth-title"><span>{copy.opening}</span>{' '}<span>{copy.heading}</span></h1>
           <div className="growth-actions">
             <a className="growth-button" href={`/contact/?service=${slug}`}>{company.discoveryCta} <span aria-hidden="true">↗</span></a>
@@ -25,7 +27,7 @@ export default function ServiceHero({ slug }) {
         </div>
         <div className="growth-card growth-features" data-reveal="up" role="group" aria-label={`${service.title} highlights`}>
           <div className="growth-slides" aria-live="off">
-            {service.deliverables.map((item, index) => (
+            {highlights.map((item, index) => (
               <div className="growth-slide" hidden={index !== 0} key={item}>
                 <span className="growth-icon" aria-hidden="true">{service.icon}</span><a href="#service-details">{item}</a>
               </div>
@@ -33,7 +35,7 @@ export default function ServiceHero({ slug }) {
           </div>
           <div className="growth-controls" hidden={true}>
             <div className="growth-indicators" role="group" aria-label="Choose a service highlight">
-              {service.deliverables.map((item, index) => <button type="button" key={item} aria-label={item} aria-pressed={index === 0} />)}
+              {highlights.map((item, index) => <button type="button" key={item} aria-label={item} aria-pressed={index === 0} />)}
             </div>
             <button type="button" className="growth-rotation" aria-label="Pause service highlights">Ⅱ</button>
           </div>

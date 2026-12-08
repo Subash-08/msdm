@@ -17,3 +17,5 @@ Read [company context](docs/company-context.md) only when the request involves m
 Add route-specific copy to its route. Add reusable facts to `content/` only once. Use the existing brand tokens and fonts. Edit this local project in `D:\AI\msdm`. Verify with `npm run build` and check desktop, mobile, keyboard and reduced motion when a browser is available.
 
 For SEO, AI search or content migrations, use [the MSDM SEO specialist role](docs/seo-agent.md) and record claims that still need confirmation.
+
+For prompt-enhancement requests, use [the MSDM prompt architect](docs/prompt-agent.md) (`msdm_brief` agent or `$msdm-brief` skill). Resolve current facts from the listed sources instead of repeating the full project context. Normal implementation requests should continue directly within their authorised scope.

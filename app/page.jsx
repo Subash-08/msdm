@@ -37,7 +37,7 @@ export default function Page() {
       <IndustryInsights />
       {/* <WorkingProcess /> */}
       {enhanced && <FeaturedWork />}
-      <ClientBriefs />
+      {/* <ClientBriefs /> */}
       {/* {enhanced && <ClientTestimonials />} */}
       <LatestInsights />
       <FrequentlyAsked />
