@@ -30,10 +30,11 @@ export default function Page() {
       <CompanyFacts />
       {enhanced && <PlatformExpertise />}
       {enhanced && <PartnershipReasons showMascot={process.env.HOMEPAGE_MASCOT !== 'hidden'} />}
-      <HomeServices enhanced={enhanced} />
+      {/* <HomeServices enhanced={enhanced} /> */}
+      <WorkflowSummary />
       {enhanced && <VerifiedResults />}
       {enhanced && <WhyMsdm />}
-      {enhanced && <><ServiceMap /><WorkflowSummary /></>}
+      {enhanced && <><ServiceMap /></>}
       <IndustryInsights />
       <MarketingOutcomes />
       {/* <WorkingProcess /> */}
