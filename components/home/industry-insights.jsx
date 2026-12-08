@@ -27,7 +27,7 @@ export default function IndustryInsights() {
               </button>
             ))}
           </div>
-          {industryInsights.map(({ name, heading, approach, measure, image, service, action }, index) => (
+          {industryInsights.map(({ name, heading, approach, measure, image, alt, service, action }, index) => (
             <div className="industry-panel" key={name} role="tabpanel" id={id + '-panel-' + index}
               aria-labelledby={id + '-tab-' + index} hidden={active !== index} tabIndex={0}>
               <div className="industry-panel-copy">
@@ -39,7 +39,7 @@ export default function IndustryInsights() {
                 <a href={`/services/${service}/`}>{action} <span aria-hidden="true">↗</span></a>
               </div>
               <div className="industry-panel-image">
-                <img src={image} alt="" loading="lazy" />
+                <img src={image} alt={alt || heading} loading="lazy" />
               </div>
             </div>
           ))}
