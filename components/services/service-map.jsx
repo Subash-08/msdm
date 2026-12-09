@@ -6,8 +6,8 @@ import '../../styles/service-map.css';
 // AEO and GEO are SEO capabilities, not separate service routes.
 const homepageServices = [
   ...services,
-  { slug: 'aeo', title: 'AEO', navDescription: 'Answer engine optimisation', href: '/services/seo/' },
-  { slug: 'geo', title: 'GEO', navDescription: 'Generative engine optimisation', href: '/services/seo/' },
+  { slug: 'aeo', title: 'AEO', navDescription: 'Answer engine optimisation', href: '/services/seo/#aeo' },
+  { slug: 'geo', title: 'GEO', navDescription: 'Generative engine optimisation', href: '/services/seo/#geo' },
 ];
 
 export function ServiceMap() {

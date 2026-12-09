@@ -16,7 +16,7 @@ export default function ServiceHero({ slug }) {
           {copy.eyebrow && <p className="service-hero-eyebrow">{copy.eyebrow}</p>}
           <h1 id="service-title" className="growth-title"><span>{copy.opening}</span>{' '}<span>{copy.heading}</span></h1>
           <div className="growth-actions">
-            <a className="growth-button" href={`/contact/?service=${slug}`}>{company.discoveryCta} <span aria-hidden="true">↗</span></a>
+            <a className="growth-button" href={`/contact/?service=${slug}#enquiry`}>{company.discoveryCta} <span aria-hidden="true">↗</span></a>
             <p>{copy.description}</p>
           </div>
         </div>

@@ -1,19 +1,23 @@
 export const serviceGuides = {
   "seo": {
-    "heading": "SEO services for Chennai businesses with customers already searching",
-    "intro": "SEO helps people discover and understand your business through organic search. For Chennai businesses and companies serving customers across India, the starting point is the same: make the right pages accessible, relevant and useful.",
+    "heading": "Different businesses. Different search opportunities.",
+    "intro": "We plan around your business model, target markets and how customers research and choose what to buy.",
     "situations": [
       [
-        "Local service searches",
-        "If customers look for a service near them, accurate Google Business Profile details and a clear location page help them check what you offer and where you work."
+        "Product-based businesses",
+        "Make product and category pages easier to find when shoppers compare options or are ready to buy."
       ],
       [
-        "A website with few enquiries",
-        "Review which services have useful pages, whether Google can index them and whether visitors can find a contact action. These checks help separate visibility problems from website problems."
+        "Service-based businesses",
+        "Build useful service pages around the work you offer and the questions customers ask before enquiring."
       ],
       [
-        "Dependence on paid campaigns",
-        "Organic search can support discovery alongside ads. Keyword and page planning should reflect real customer questions, with progress reviewed against a baseline."
+        "Location-based businesses",
+        "Keep business details accurate in local listings and help people find the right location, booking option or contact."
+      ],
+      [
+        "B2B companies and growing brands",
+        "Give decision-makers clear service information, relevant examples and answers they can use while evaluating suppliers."
       ]
     ],
     "prepare": [

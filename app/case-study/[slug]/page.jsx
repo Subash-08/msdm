@@ -9,13 +9,13 @@ import CaseCard from '../../../components/case-study/case-card';
 export const dynamic = 'force-dynamic';
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const study = (await publishedEntries('case-study')).find(item => item.slug === slug);
+  const study = (await publishedEntries('case-study', true)).find(item => item.slug === slug);
   return study ? entryMeta(study) : { robots: { index: false, follow: false } };
 }
 
 export default async function Page({ params }) {
   const { slug } = await params;
-  const caseStudies = await publishedEntries("case-study");
+  const caseStudies = await publishedEntries('case-study', true);
   const study = caseStudies.find(item => item.slug === slug);
   if (!study) notFound();
   const contactHref = services.some(({ slug }) => slug === study.service)

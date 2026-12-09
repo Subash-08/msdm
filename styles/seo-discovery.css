@@ -1,41 +1,34 @@
 .seo-page { background: #f8f5ef; color: #191514; }
 .seo-page .service-hero-eyebrow { font-size: 14px; font-weight: 700; color: #ffb4a1; margin: -8px 0 20px; }
 .seo-page .service-hero .growth-title { max-width: 19ch; }
-.seo-priorities { padding-block: clamp(40px,5vw,72px); }
-.seo-priorities h2, .seo-services h2, .seo-evolution h2 { font: 650 clamp(30px,3.4vw,52px)/1.1 var(--font-display); letter-spacing: -.045em; margin: 0; text-wrap: balance; }
-.seo-priority-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin-top: 30px; border-block: 1px solid #d8c7bb; }
-.seo-priority-grid article { padding: 28px; }
-.seo-priority-grid article:first-child { padding-left: 0; }
-.seo-priority-grid article + article { border-left: 1px solid #d8c7bb; }
-.seo-priority-grid svg, .seo-service-grid svg { display: block; width: 30px; height: 30px; color: #bd261a; margin-bottom: 20px; }
-.seo-priority-grid h3 { font-size: 21px; line-height: 1.2; letter-spacing: -.025em; margin: 0 0 12px; }
-.seo-priority-grid p, .seo-service-grid p { font-size: 15px; line-height: 1.7; color: #66534a; margin: 0; }
+.seo-services h2, .seo-evolution h2 { font: 650 clamp(30px,3.4vw,52px)/1.1 var(--font-display); letter-spacing: -.045em; margin: 0; text-wrap: balance; }
+.seo-service-grid svg { display: block; width: 30px; height: 30px; color: #bd261a; margin-bottom: 20px; }
+.seo-service-grid p, .seo-measurement-grid dd { font-size: 15px; line-height: 1.7; color: #66534a; margin: 0; }
 .seo-services { padding-block: clamp(48px,6vw,88px); background: #eee4db; scroll-margin-top: 125px; }
-.seo-services-layout { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: clamp(30px,5vw,70px); align-items: start; }
-.seo-services-layout > header { position: sticky; top: 130px; }
+.seo-services-layout { display: grid; gap: 30px; }
 .seo-services-layout > header > p:not(.service-section-label) { font-size: 17px; line-height: 1.75; color: #66534a; margin: 24px 0; max-width: 42ch; }
-.seo-service-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); border-top: 2px solid #bd261a; }
-.seo-service-grid article { padding: 26px 22px; border-bottom: 1px solid #cdb9aa; }
-.seo-service-grid article:nth-child(odd) { padding-left: 0; border-right: 1px solid #cdb9aa; }
+.seo-service-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.seo-service-grid article, .seo-measurement-grid > div { padding: 24px; background: var(--paper); border-top: 2px solid var(--accent); }
+.seo-measurement-grid { grid-template-columns: repeat(4,minmax(0,1fr)); margin: 0; }
+.seo-measurement-grid dt { font-weight: 750; margin-bottom: 10px; }
 .seo-service-grid h3 { font-size: clamp(20px,2vw,25px); line-height: 1.15; letter-spacing: -.025em; margin: 0 0 14px; }
-.seo-evolution { background: #191514; color: #f8f5ef; padding-block: clamp(52px,6vw,88px); }
+.seo-evolution { background: var(--paper); color: var(--ink); padding-block: clamp(52px,6vw,88px); }
 .seo-evolution header { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 48px; align-items: start; }
-.seo-evolution header .service-section-label { grid-column: 1/-1; color: #ff9d87; margin-bottom: 0; }
-.seo-evolution header > p:last-child { font-size: 17px; line-height: 1.75; color: #decac0; margin: 0; }
+.seo-evolution header .service-section-label { grid-column: 1/-1; margin-bottom: 0; }
+.seo-evolution header > p:last-child { font-size: 17px; line-height: 1.75; color: var(--muted); margin: 0; }
 .seo-discovery-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; margin-top: 36px; }
-.seo-discovery-grid article { display: flex; flex-direction: column; padding: clamp(22px,2.5vw,34px); border: 1px solid #705046; border-radius: 4px; background: #241c19; }
-.seo-discovery-grid article:nth-child(2) { background: #ff9d87; color: #191514; border-color: #ff9d87; }
+.seo-discovery-grid article { display: flex; flex-direction: column; padding: clamp(22px,2.5vw,34px); border: 1px solid var(--line); border-top: 2px solid var(--accent); border-radius: 4px; background: #fff; }
+.seo-discovery-mark { color: var(--accent); }
 .seo-discovery-mark { display: flex; align-items: center; gap: 15px; margin-bottom: 24px; }
 .seo-discovery-mark svg { width: 30px; height: 30px; }
 .seo-discovery-mark strong { font: 650 clamp(34px,4vw,55px)/1 var(--font-display); letter-spacing: -.045em; }
 .seo-discovery-grid h3 { font-size: 19px; line-height: 1.3; margin: 0 0 16px; }
 .seo-discovery-grid p { font-size: 15px; line-height: 1.75; margin: 0 0 24px; }
 .seo-discovery-grid article > span { margin-top: auto; padding-top: 18px; border-top: 1px solid currentColor; font-size: 12px; line-height: 1.7; }
-.seo-evolution footer { margin-top: 30px; padding-top: 24px; border-top: 1px solid #705046; }
+.seo-evolution footer { margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--line); }
 .seo-evolution footer strong { font-size: 18px; }
-.seo-evolution footer p { max-width: 80ch; font-size: 14px; line-height: 1.7; color: #decac0; }
+.seo-evolution footer p { max-width: 80ch; font-size: 14px; line-height: 1.7; color: var(--muted); }
 .seo-evolution footer a { font-size: 13px; text-decoration: underline; text-underline-offset: 4px; }
 .seo-page a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
-@media(max-width:1050px) { .seo-services-layout { grid-template-columns: 1fr; } .seo-services-layout > header { position: static; max-width: 750px; } }
-@media(max-width:760px) { .seo-priority-grid, .seo-discovery-grid, .seo-evolution header { grid-template-columns: 1fr; } .seo-priority-grid article, .seo-priority-grid article:first-child { padding: 22px 0; } .seo-priority-grid article + article { border-left: 0; border-top: 1px solid #d8c7bb; } .seo-priority-grid svg { margin-bottom: 12px; } .seo-evolution header { gap: 20px; } }
-@media(max-width:480px) { .seo-service-grid { grid-template-columns: 1fr; } .seo-service-grid article, .seo-service-grid article:nth-child(odd) { border-right: 0; padding: 24px 0; } }
+@media(max-width:900px) { .seo-measurement-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:760px) { .seo-service-grid, .seo-discovery-grid, .seo-evolution header { grid-template-columns: 1fr; } .seo-evolution header { gap: 20px; } }

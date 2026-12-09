@@ -87,7 +87,7 @@ export function FrequentlyAsked({ items = faqs, service }) {
         {items.map(([question, answer]) => (
           <details data-reveal="up" name="msdm-faq" key={question}>
             <summary>{question}<span aria-hidden="true" /></summary>
-            <p>{answer}{service === 'seo' && question.startsWith('Does SEO') && <span className="faq-sources"><a href="https://developers.google.com/search/docs/appearance/ai-features">Google guidance</a><a href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq">ChatGPT search guidance</a></span>}</p>
+            <p>{answer}{service === 'seo' && question.startsWith('Does SEO') && <span className="faq-sources"><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Google guidance</a><a href="https://developers.openai.com/api/docs/bots">OpenAI crawler guidance</a></span>}</p>
           </details>
         ))}
       </div>
@@ -100,11 +100,12 @@ export function DiscoveryBanner({ service }) {
     <section className="discovery-banner" aria-labelledby="discovery-title">
       <div className="closing-wrap">
         <div className="discovery-copy" data-stagger>
-          <p className="discovery-label" data-reveal="text">Start with a conversation</p>
-          <h2 id="discovery-title" data-reveal="text">Get found.<br /><em>Turn attention</em> into enquiries.</h2>
-          <p data-reveal="text">Tell us where you want to grow. We’ll help you choose a starting point across paid ads, SEO, content and your website.</p>
+          <p className="discovery-label" data-reveal="text">{service === 'seo' ? 'Improve your search presence' : 'Start with a conversation'}</p>
+          <h2 id="discovery-title" data-reveal="text">{service === 'seo' ? 'Your customers are searching. Can they find you?' : <>Get found.<br /><em>Turn attention</em> into enquiries.</>}</h2>
+          <p data-reveal="text">{service === 'seo' ? 'Let’s review your current search presence and identify where improvements could help more customers find you.' : 'Tell us where you want to grow. We’ll help you choose a starting point across paid ads, SEO, content and your website.'}</p>
           <div className="discovery-actions" data-reveal="up">
-            <a className="closing-button" href={service ? `/contact/?service=${service}` : "/contact/"}>{company.discoveryCta} <span aria-hidden="true">↗</span></a>
+            <a className="closing-button" href={service ? `/contact/?service=${service}#enquiry` : '/contact/'}>{company.discoveryCta} <span aria-hidden="true">↗</span></a>
+            {service === 'seo' && <a className="closing-button alternate" href={company.phoneHref}>{company.phone}</a>}
             <a className="closing-button alternate" href={company.whatsapp} target="_blank" rel="noopener">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
           </div>
         </div>

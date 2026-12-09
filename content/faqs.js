@@ -23,21 +23,13 @@ export const faqs = [
 
 export const serviceFaqs = {
   "seo": [
+    ["How do I choose an SEO company in Chennai?", "Look for a team that understands your industry, explains how it chooses priorities and reports on useful business outcomes. Ask who will make the changes and who will own the accounts and data."],
+    ["How much do SEO services cost in Chennai?", "Cost depends on the size and condition of your site, the markets you target and the work involved. Ask for a proposal that explains what is included and how progress will be reviewed."],
+    ["How long does SEO take to show results?", "Timing depends on your starting point, competition and how quickly changes can be made and crawled. Agree on a baseline and review points before work begins."],
+    ["What is included in an SEO audit?", "An audit reviews how search engines access your pages, what customers search for, how pages answer those searches and where performance can improve. It should leave you with clear priorities."],
     [
-      "How do you choose the right keywords for my business?",
-      "We start with your services, locations and the language customers use. We review search intent and relevance, then prioritise topics that fit your offer and can lead to useful enquiries."
-    ],
-    [
-      "How can I check if my website is showing on Google?",
-      "Search for your business name and use Google Search Console to review indexing and search impressions. We can help you understand which pages are appearing and which need attention."
-    ],
-    [
-      "What do you do every month after the first month?",
-      "The agreed scope can include content updates, technical checks, internal links, local listing improvements and performance reviews. We use the findings to set the next priorities."
-    ],
-    [
-      "Why did my website rank well and then drop?",
-      "Search results can change as competitors, website content, technical conditions and search systems change. We review the timing, affected pages and available search data before recommending a response."
+      "How will I know if SEO is working?",
+      "Start with a baseline. Use Google Search Console to track visibility and clicks, then review organic visits and agreed customer actions such as calls or enquiries. Use those findings to decide what to improve next."
     ],
     [
       "Does SEO help my business appear in ChatGPT and Google AI Overviews?",

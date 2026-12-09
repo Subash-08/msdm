@@ -3,7 +3,7 @@ export const serviceHeroes = {
     "opening": "Be Found. Be Chosen.",
     "heading": "Grow Organically.",
     "eyebrow": "SEO Company in Chennai",
-    "description": "Reach customers who are actively searching for what you offer. Our SEO services combine search insights, technical optimisation and content strategy to strengthen your online visibility and create meaningful business opportunities.",
+    "description": "Reach customers actively searching for your products, services and expertise. Our SEO services help businesses improve search visibility, attract relevant visitors and turn online discovery into business opportunities.",
     "start": "Build a Stronger Search Presence.",
     "action": "Explore SEO Services",
     "highlights": ["Organic & Local Search Visibility", "Website Content & Technical SEO", "Answer Engines & AI Search"]

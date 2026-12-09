@@ -11,7 +11,16 @@ const organization = {
 };
 
 export function OrganizationSchema() {
-  return <StructuredData value={{ '@context': 'https://schema.org', ...organization }} />;
+  return <StructuredData value={{
+    '@context': 'https://schema.org',
+    '@graph': [
+      organization,
+      {
+        '@type': 'WebSite', '@id': absolute('/#website'), url: absolute('/'),
+        name: company.name, publisher: { '@id': organization['@id'] }, inLanguage: 'en-IN',
+      },
+    ],
+  }} />;
 }
 
 export function BreadcrumbSchema({ items }) {

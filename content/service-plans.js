@@ -1,11 +1,11 @@
 export const servicePlans = {
   "seo": {
-    "heading": "Be easier to find. Be easier to choose.",
-    "intro": "Search visibility starts with understanding what your customers need and making those answers easy to find.",
+    "heading": "Visibility matters. Relevance makes the difference.",
+    "intro": "Effective SEO connects your business with relevant searches, gives customers useful information and helps them make decisions.",
     "focus": [
       [
         "Relevance",
-        "Connect each service page to the searches that fit your business and location."
+        "Understand what your audience searches for and what they need to decide."
       ],
       [
         "Clarity",
@@ -18,24 +18,25 @@ export const servicePlans = {
     ],
     "process": [
       [
-        "Understand your search presence",
-        "Review your website, local listings, services and the questions customers ask before they contact you."
+        "Audit & Discovery",
+        "Review your website, business goals, competitors and existing search performance."
       ],
       [
-        "Choose the right priorities",
-        "Agree on the relevant topics, page improvements and technical work for the initial scope."
+        "Research & Strategy",
+        "Map customer search intent, content gaps and technical priorities to the pages you need."
       ],
       [
-        "Make and review the changes",
-        "Update the agreed pages and business information, with your review of business facts and messaging."
+        "Implementation & Optimisation",
+        "Carry out the agreed technical and content improvements with your input on business facts."
       ],
       [
-        "Measure and refine",
-        "Review indexing, search visibility and useful enquiries to decide where to focus the next cycle."
+        "Measure & Improve",
+        "Check organic visibility, website visits and agreed customer actions to set the next priorities."
       ]
     ],
-    "checkpoint": "Your services, locations, website access and current search data give us a useful starting point.",
-    "case": "demo"
+    "checkpoint": "We connect research and implementation with ongoing performance reviews.",
+    "processHeading": "From search insights to sustainable growth.",
+    "processAction": "Discuss your SEO requirements"
   },
   "social-media-marketing": {
     "heading": "Give the campaign a clear job to do.",

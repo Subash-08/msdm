@@ -30,7 +30,7 @@ export const viewport = { themeColor: '#191514' };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <body id="top">
         <a href="#main" className="skip">Skip to content</a>
         <div className="scroll-progress" aria-hidden="true" />

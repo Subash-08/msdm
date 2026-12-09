@@ -8,7 +8,7 @@ import { publishedEntries } from '../../lib/public-content';
 export default async function ServiceSections({ slug }) {
   const service = services.find(item => item.slug === slug);
   const plan = servicePlans[slug];
-  const study = (await publishedEntries("case-study")).find(item => item.slug === plan.case);
+  const study = plan.case && (await publishedEntries('case-study')).find(item => item.slug === plan.case);
 
   return (
     <>
@@ -26,7 +26,9 @@ export default async function ServiceSections({ slug }) {
             </dl>
           </div>
           <figure className="service-focus-image" data-reveal="image">
-            <img src={`/services/${slug}.webp`} alt="" width="1536" height="1024" loading="lazy" />
+            {slug === 'seo'
+              ? <img src="/about-story-workspace.webp" alt="Illustrative workspace with a search performance dashboard and campaign reports" width="1000" height="848" loading="lazy" />
+              : <img src={`/services/${slug}.webp`} alt="" width="1536" height="1024" loading="lazy" />}
             <figcaption>{service.title}<span>Research. Create. Review.</span></figcaption>
           </figure>
         </div>
@@ -35,9 +37,9 @@ export default async function ServiceSections({ slug }) {
       <section className="story-container service-method" aria-labelledby="service-method-title">
         <div className="service-method-intro" data-stagger>
           <p className="service-section-label" data-reveal="text">How we work together</p>
-          <h2 id="service-method-title" data-reveal="text">A clear process.<br />Room for your input.</h2>
+          <h2 id="service-method-title" data-reveal="text">{plan.processHeading || <>A clear process.<br />Room for your input.</>}</h2>
           <p data-reveal="text">{plan.checkpoint}</p>
-          <a className="service-method-link" href={`/contact/?service=${slug}`}>Discuss your brief <span aria-hidden="true">↗</span></a>
+          <a className="service-method-link" href={`/contact/?service=${slug}#enquiry`}>{plan.processAction || 'Discuss your brief'} <span aria-hidden="true">↗</span></a>
         </div>
         <div className="service-method-steps" data-stagger>
           {plan.process.map(([title, description], index) => (
@@ -49,9 +51,11 @@ export default async function ServiceSections({ slug }) {
         </div>
       </section>
 
-      <ServiceScope slug={slug} />
-      <ServiceReview slug={slug} />
-      <ServicePreparation slug={slug} />
+      {slug !== 'seo' && <>
+        <ServiceScope slug={slug} />
+        <ServiceReview slug={slug} />
+        <ServicePreparation slug={slug} />
+      </>}
 
       {study && <section className="service-project" aria-labelledby="service-project-title">
         <div className="story-container service-project-layout">
