@@ -1,4 +1,4 @@
-import { absolute, indexable, siteUrl } from '../lib/seo';
+import { absolute, entryLastModified, indexable, siteUrl } from '../lib/seo';
 import { publishedEntries } from '../lib/public-content';
 import { services } from '../content/services';
 
@@ -13,7 +13,7 @@ export default async function sitemap() {
   return [
     ...paths.map(path => ({ url: absolute(path) })),
     ...[...articles, ...studies].filter(entry => !entry.noindex && !entry.sample).map(entry => ({
-      url: absolute(entry.href), lastModified: entry.updatedAt || entry.publishedAt,
+      url: absolute(entry.href), lastModified: entryLastModified(entry),
     })),
   ];
 }

@@ -2,7 +2,7 @@ import { pageMeta } from '../../lib/seo';
 import { company } from '../../content/company';
 import { BreadcrumbSchema } from '../../components/seo/structured-data';
 
-export const metadata = pageMeta({ path: '/about/', title: 'About MS Digital Media — Digital Marketing Agency Chennai', description: 'Meet MS Digital Media, a Chennai-based digital marketing agency founded by Malathy M Suresh, bringing professional experience and performance-driven marketing together.', image: '/msdm-founder.webp' });
+export const metadata = pageMeta({ path: '/about/', title: 'About Our Chennai Digital Marketing Agency', description: 'Meet founder Malathy M Suresh and learn how MS Digital Media brings research, creative communication and digital marketing together for businesses across India.', image: '/msdm-founder.webp', alt: 'Malathy M Suresh, founder of MS Digital Media' });
 
 const principles = [
   ['Customer understanding', 'We believe better marketing begins with understanding the people behind every enquiry.'],

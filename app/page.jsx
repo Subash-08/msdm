@@ -12,7 +12,7 @@ import WorkingProcess from '../components/home/working-process';
 import { HomeServices } from '../components/home/home-sections';
 import { ClientBriefs, DiscoveryBanner, FrequentlyAsked, LatestInsights } from '../components/home/closing-sections';
 
-export const metadata = pageMeta({ "path": "/", "title": "Digital Marketing Agency in Chennai", "description": "MS Digital Media helps Chennai businesses attract relevant enquiries through paid advertising, SEO, social content and websites." });
+export const metadata = pageMeta({ path: '/', title: 'Digital Marketing Agency in Chennai', description: 'MS Digital Media helps businesses across India reach customers through Google and Meta ads, SEO, social media and websites. Book a free discovery call.' });
 
 export const dynamic = 'force-dynamic';
 export default function Page() {

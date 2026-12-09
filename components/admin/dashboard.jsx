@@ -34,6 +34,7 @@ function EntryTable({ kind, rows }) {
             {entry.title}
             <span className="admin-entry-slug">/{entry.kind}/{entry.slug}/</span>
             {entry.sample && <span className="admin-entry-note">Sample</span>}
+            {entry.status === 'published' && (entry.sample || entry.noindex) && <span className="admin-entry-note">Excluded from search</span>}
           </th>
           <td><span className="admin-status" data-status={entry.status}>{statuses[entry.status] || 'Unknown'}</span></td>
           <td>{entry.category || '—'}</td>
@@ -54,7 +55,7 @@ export default async function Dashboard({ kind }) {
   const groups = kind ? [kind] : Object.keys(collections);
   const entries = await database.collection('entries').find(
     { kind: { $in: groups } },
-    { projection: { _id: 0, title: 1, kind: 1, slug: 1, status: 1, category: 1, author: 1, name: 1, sample: 1, updatedAt: 1, publishedAt: 1 } },
+    { projection: { _id: 0, title: 1, kind: 1, slug: 1, status: 1, category: 1, author: 1, name: 1, sample: 1, noindex: 1, updatedAt: 1, publishedAt: 1 } },
   ).sort({ updatedAt: -1, publishedAt: -1, title: 1 }).toArray();
   const counts = entries.reduce((total, entry) => {
     if (Object.hasOwn(statuses, entry.status)) total[entry.status]++;

@@ -73,8 +73,7 @@ export const servicePlans = {
         "Review the data and lead quality, then choose which audiences, messages or pages to test next."
       ]
     ],
-    "checkpoint": "We agree on management scope, ad spend, the offer and how your team will handle new enquiries.",
-    "case": "course-enquiries"
+    "checkpoint": "We agree on management scope, ad spend, the offer and how your team will handle new enquiries."
   },
   "social-media-management": {
     "heading": "A consistent presence with something to say.",
@@ -111,8 +110,7 @@ export const servicePlans = {
         "Look at content performance and relevant enquiries, then refine the next calendar."
       ]
     ],
-    "checkpoint": "We agree on channels, publishing frequency, creative scope and the approval workflow before content production.",
-    "case": "course-enquiries"
+    "checkpoint": "We agree on channels, publishing frequency, creative scope and the approval workflow before content production."
   },
   "personal-branding": {
     "heading": "Make your expertise easier to recognise.",
@@ -149,8 +147,7 @@ export const servicePlans = {
         "Review relevant engagement, conversations and opportunities to guide future content."
       ]
     ],
-    "checkpoint": "Your experience, audience and publishing boundaries shape the brief. We agree on how every draft is reviewed.",
-    "case": "consultancy-website"
+    "checkpoint": "Your experience, audience and publishing boundaries shape the brief. We agree on how every draft is reviewed."
   },
   "web-development": {
     "heading": "Build around the person on the other side.",
@@ -187,7 +184,6 @@ export const servicePlans = {
         "Review mobile behaviour, content, metadata and enquiry paths. Confirm access and the agreed handover."
       ]
     ],
-    "checkpoint": "We agree on pages, content responsibilities, integrations, design reviews and handover before development begins.",
-    "case": "consultancy-website"
+    "checkpoint": "We agree on pages, content responsibilities, integrations, design reviews and handover before development begins."
   }
 };

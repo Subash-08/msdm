@@ -14,6 +14,10 @@
 .admin-form input[type=checkbox] { width: 20px; min-height: 20px; accent-color: var(--accent); margin: 0; }
 .admin-form [role=alert] { color: #9a2019; padding: 12px; border: 1px solid currentColor; }
 .admin-cover { width: min(100%, 280px); border-radius: 12px; }
+.admin-field-note { color: var(--muted); font-size: 13px; }
+.admin-search-preview { display: grid; gap: 5px; margin: 14px 0; padding: 16px; background: var(--paper); border: 1px solid var(--line); overflow-wrap: anywhere; }
+.admin-search-preview strong { color: var(--accent); }
+.admin-search-preview p { margin: 0; }
 .admin-entries { list-style: none; padding: 0; }
 .admin-entries li { padding: 17px 0; border-bottom: 1px solid var(--line); }
 .admin-entries small { display: block; color: var(--muted); margin-top: 5px; }

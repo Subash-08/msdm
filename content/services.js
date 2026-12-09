@@ -49,3 +49,9 @@ export const services = [
     deliverables: ['Page structure and customer journeys', 'Responsive design and development', 'Mobile, contact and launch checks'],
   },
 ];
+
+export const legacyArticleServices = {
+  'local-seo-checklist': { slug: 'seo', label: 'local and technical SEO services' },
+  'before-running-social-ads': { slug: 'social-media-marketing', label: 'Meta Ads campaign management' },
+  'better-website-copy': { slug: 'web-development', label: 'website design and development services' },
+};

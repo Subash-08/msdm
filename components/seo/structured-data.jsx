@@ -1,4 +1,4 @@
-import { absolute, iso } from '../../lib/seo';
+import { absolute, entryLastModified, iso } from '../../lib/seo';
 import { company } from '../../content/company';
 
 export function StructuredData({ value }) {
@@ -39,7 +39,7 @@ export function EntrySchema({ entry }) {
       headline: entry.title, description: entry.description, image: entry.image && absolute(entry.image),
       mainEntityOfPage: absolute(entry.href), inLanguage: 'en-IN',
       author: entry.author && entry.author !== company.name ? { '@type': 'Person', name: entry.author } : organization,
-      publisher: organization, datePublished: iso(entry.publishedAt), dateModified: iso(entry.updatedAt),
+      publisher: organization, datePublished: iso(entry.publishedAt), dateModified: entryLastModified(entry),
     }} />
   </>;
 }

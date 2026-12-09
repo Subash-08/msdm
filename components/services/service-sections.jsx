@@ -1,14 +1,29 @@
 import { ServiceUseCases, ServicePreparation } from './service-guides';
 import ServiceReview from './service-review';
 import { ServiceScope } from './service-map';
-import { services } from '../../content/services';
 import { servicePlans } from '../../content/service-plans';
 import { publishedEntries } from '../../lib/public-content';
 
+const serviceGuides = {
+  'social-media-marketing': {
+    slug: 'before-running-social-ads',
+    label: 'preparing to run social ads',
+  },
+  'web-development': {
+    slug: 'better-website-copy',
+    label: 'turning customer questions into website copy',
+  },
+};
+
 export default async function ServiceSections({ slug }) {
-  const service = services.find(item => item.slug === slug);
   const plan = servicePlans[slug];
-  const study = plan.case && (await publishedEntries('case-study')).find(item => item.slug === plan.case);
+  const guide = serviceGuides[slug];
+  const [studies, articles] = await Promise.all([
+    slug === 'seo' ? [] : publishedEntries('case-study'),
+    guide ? publishedEntries('blog') : [],
+  ]);
+  const study = studies.find(item => item.service === slug && !item.sample && !item.noindex);
+  const article = guide && articles.find(item => item.slug === guide.slug && !item.noindex && !item.sample);
 
   return (
     <>
@@ -29,7 +44,6 @@ export default async function ServiceSections({ slug }) {
             {slug === 'seo'
               ? <img src="/about-story-workspace.webp" alt="Illustrative workspace with a search performance dashboard and campaign reports" width="1000" height="848" loading="lazy" />
               : <img src={`/services/${slug}.webp`} alt="" width="1536" height="1024" loading="lazy" />}
-            <figcaption>{service.title}<span>Research. Create. Review.</span></figcaption>
           </figure>
         </div>
       </section>
@@ -39,6 +53,7 @@ export default async function ServiceSections({ slug }) {
           <p className="service-section-label" data-reveal="text">How we work together</p>
           <h2 id="service-method-title" data-reveal="text">{plan.processHeading || <>A clear process.<br />Room for your input.</>}</h2>
           <p data-reveal="text">{plan.checkpoint}</p>
+          {article && <p>Read our guide on <a className="story-context-link" href={article.href}>{guide.label}</a>.</p>}
           <a className="service-method-link" href={`/contact/?service=${slug}#enquiry`}>{plan.processAction || 'Discuss your brief'} <span aria-hidden="true">↗</span></a>
         </div>
         <div className="service-method-steps" data-stagger>
@@ -59,17 +74,15 @@ export default async function ServiceSections({ slug }) {
 
       {study && <section className="service-project" aria-labelledby="service-project-title">
         <div className="story-container service-project-layout">
-          <a className="service-project-image" href={`/case-study/${study.slug}/`} data-reveal="image" aria-label={`Read case study: ${study.name}`}>
-            <img src={study.image} alt={study.alt} width="640" height="480" loading="lazy" />
-            {study.sample && <span className="sample-label">Sample case study</span>}
+          <a className={`service-project-image${study.evidenceImage ? ' service-project-evidence' : ''}`} href={study.href} data-reveal="image" aria-label={`Read case study: ${study.name}`}>
+            <img src={study.image} alt={study.alt} width={study.imageWidth || 640} height={study.imageHeight || 480} loading="lazy" decoding="async" />
             <span className="case-open" aria-hidden="true">↗</span>
           </a>
           <div className="service-project-copy" data-stagger>
-            <p className="service-section-label" data-reveal="text">{study.sample ? "A related sample brief" : "A related project"}</p>
+            <p className="service-section-label" data-reveal="text">A related project</p>
             <h2 id="service-project-title" data-reveal="text">{study.title}</h2>
             <p data-reveal="text">{study.description}</p>
-            <a className="service-method-link" href={`/case-study/${study.slug}/`}>{study.sample ? "Explore the sample plan" : "Read the case study"} <span aria-hidden="true">↗</span></a>
-            {study.sample && <p className="sample-note">A fictional project showing a proposed approach and measurement plan.</p>}
+            <a className="service-method-link" href={study.href}>Read the case study <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </section>}

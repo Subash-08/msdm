@@ -53,3 +53,21 @@ Keep request-time rendering for CMS content while publish and unpublish use dire
 The public `www.msdm.in` site served the legacy JavaScript shell during the 9 December check. Its robots file points to the www sitemap, whose entries use the apex host. Both hosts responded to the homepage. Select and enforce one canonical host when deploying the replacement, and use the same host for the sitemap and metadata.
 
 The old sitemap listed `/contactUs` and six service URLs. The project now maps the contact URL to `/contact/` and already has permanent redirects for the six old service routes. Compare this map with additional indexed URLs in Search Console before the switch.
+
+## Service page review
+
+| Page | Competitor evidence | MSDM change |
+| --- | --- | --- |
+| Google Ads | [OnlyConversion](https://www.onlyconversion.com/services/performance-marketing/google-ads/) describes tracking, search terms and landing pages. [Techrethought](https://techrethought.com/services/google-meta-ads) offers several Google campaign types. | Focus on Search, confirm tracked actions and show how irrelevant terms are reviewed. |
+| Meta Ads | [Udaya Marketing](https://udayamarketing.com/services/meta-ads) positions around Facebook and Instagram advertising. | Explain the choice between messages, forms and landing pages. Attach published evidence to its actual service. |
+| Social Media Management | [Growadz](https://growadz.in/social-media-management/) and [Enovate](https://www.enovate.co.in/plans/social-media-calendar-management/) describe calendars and publishing. | Show what goes in a calendar entry and who supplies assets or approves the post. |
+| Personal Branding | [One Dot Direction](https://onedotdirection.com/personal-branding/) and [Garitech](https://garitech.co.in/services/personal-branding-and-linkedin) discuss positioning, profiles and LinkedIn. | Explain the profile outline and the client's approval of wording and evidence. |
+| Web Development | [Pixel Weavers](https://pixelweavers.in/) and [Wurks Studio](https://www.wurks.studio/) present design, development and website work. | Cover new builds or redesigns, mobile enquiry testing and agreed handover. |
+
+The review compares public copy and service positioning. Search volume, competitor traffic, rankings and conversion figures were unavailable. Related project cards now match the CMS service field and omit samples and noindex entries. The catering proof belongs to Meta Ads.
+
+The Google Ads catering example uses Adil Khan Marwat’s [buffet photograph](https://www.pexels.com/photo/rice-in-tray-in-kitchen-17878224/) under the [Pexels license](https://www.pexels.com/license/). It is editorial illustration for a hypothetical Search Ads example.
+
+Shared public metadata and route-specific titles, descriptions and headings support distinct buyer intents. Service, article, case and organisation JSON-LD remains in the server HTML. Breadcrumbs now also cover the service, blog and case-study indexes and Contact. Individual CMS entry copy remains editorially managed. The service scope and approach photos use two responsive rectangular frames with existing images.
+
+Use [Google’s title guidance](https://developers.google.com/search/docs/appearance/title-link), [crawlable link guidance](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) and [AI search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) for the launch check. Live rankings and AI citations still require a deployed site and measurement. Confirm the preferred production hostname and use Search Console and verified business data to prioritise future content.

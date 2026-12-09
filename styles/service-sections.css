@@ -12,11 +12,9 @@
 .service-focus-list > div { display: grid; grid-template-columns: 110px 1fr; gap: 20px; border-top: 1px solid #51403b; padding-block: 19px; }
 .service-focus-list dt { font-size: 15px; color: var(--paper); }
 .service-focus-list dd { font-size: 15px; color: #cdbdb5; line-height: 1.65; margin: 0; }
-.service-focus-image { position: relative; overflow: hidden; margin: 0; align-self: stretch; min-height: 480px; border-radius: 180px 180px 12px 12px; background: #45271f; }
-.service-focus-image img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; object-position: 80% center; }
-.service-focus-image::after { position: absolute; content: ''; inset: 50% 0 0; background: linear-gradient(transparent, #191514dc); }
-.service-focus-image figcaption { position: absolute; z-index: 1; inset: auto 28px 28px; font-family: var(--font-display); font-size: 25px; line-height: 1.15; }
-.service-focus-image figcaption span { display: block; margin-top: 8px; font-family: var(--font-body); font-size: 12px; color: #dec9c0; }
+.service-focus-image { position: relative; margin: 0; padding: clamp(12px, 2vw, 24px) 0 0 clamp(12px, 2vw, 24px); }
+.service-focus-image::before { position: absolute; content: ''; inset: 0 12% 12% 0; border: 1px solid var(--lime); }
+.service-focus-image img { position: relative; display: block; width: 100%; aspect-ratio: 3 / 4; height: auto; object-fit: cover; object-position: 70% center; }
 .service-method { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(35px, 6vw, 100px); padding-block: clamp(55px, 7.5vw, 115px); align-items: start; }
 .service-method-intro { position: sticky; top: 120px; }
 .service-method-intro > p:not(.service-section-label) { font-size: 17px; line-height: 1.7; color: var(--muted); }
@@ -44,7 +42,8 @@
 .service-project-copy .sample-note { max-width: 42ch; padding-top: 18px; font-size: 12px; }
 @media (max-width: 900px) {
   .service-focus-layout, .service-method, .service-project-layout { grid-template-columns: 1fr; }
-  .service-focus-image { min-height: 360px; border-radius: 120px 120px 12px 12px; aspect-ratio: 1.5; }
+  .service-focus-image { width: min(100%, 620px); }
+  .service-focus-image img { aspect-ratio: 3 / 2; }
   .service-method-intro { position: static; }
   .service-method-intro > p:not(.service-section-label) { max-width: 55ch; }
   .service-project-image { aspect-ratio: 1.6; }
@@ -53,7 +52,6 @@
   .service-hero .growth-copy { padding-top: calc(var(--nav-size) + var(--nav-inset) + 32px); padding-bottom: 36px; }
   .service-hero .growth-visual { min-height: 610px; }
   .service-focus-list > div { grid-template-columns: 1fr; gap: 8px; }
-  .service-focus-image { min-height: 300px; aspect-ratio: 1.15; }
   .service-focus-layout { gap: 30px; }
   .service-method-steps summary { gap: 12px; min-height: 84px; }
   .service-method-steps details > p { padding-left: 36px; padding-right: 8px; }
@@ -62,6 +60,9 @@
 @media (prefers-reduced-motion: reduce) {
   .service-project-image img { transition: none; scale: 1 !important; }
 }
+.service-project-evidence { aspect-ratio: auto; border-radius: 0; }
+.service-project-evidence img { display: block; height: auto; }
+.service-project-evidence:hover img { scale: 1; }
 
 .service-hero + #service-details { padding-top: clamp(64px, 7.2vw, 110px); padding-bottom: clamp(64px, 7.2vw, 110px); }
 .service-hero + #service-details > .mp-section-title { margin-bottom: clamp(28px, 3.5vw, 48px); font-size: clamp(30px, 3.5vw, 48px); line-height: 1.12; letter-spacing: -.045em; }

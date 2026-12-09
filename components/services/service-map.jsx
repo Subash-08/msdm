@@ -34,10 +34,9 @@ export function ServiceScope({ slug }) {
   if (!service) return null;
   return <section className="service-scope" aria-labelledby="service-scope-title">
     <div className="service-map-inner">
-      <div className="service-scope-visual" data-reveal="image">
-        <img src={slug === 'google-ads' ? '/services/seo.webp' : '/services/' + slug + '.webp'} alt="" width="1536" height="1024" loading="lazy" />
-        <span>{service.title}</span>
-      </div>
+      <figure className="service-scope-visual" data-reveal="image">
+        <img src={slug === 'google-ads' ? '/growth-workspace.webp' : '/services/' + slug + '.webp'} alt="" width={slug === 'google-ads' ? 1681 : 1536} height={slug === 'google-ads' ? 935 : 1024} loading="lazy" decoding="async" />
+      </figure>
       <div className="service-scope-copy" data-stagger>
         <p className="service-map-label" data-reveal="text">Project scope</p>
         <h2 id="service-scope-title" data-reveal="text">{service.description}</h2>

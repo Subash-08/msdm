@@ -1,4 +1,5 @@
 .service-hero { margin-top: 0; }
+.service-hero-eyebrow { font-size: 14px; font-weight: 700; color: #ffb4a1; margin: -8px 0 20px; }
 .service-hero .growth-visual { min-height: clamp(520px, 45vw, 740px); }
 .service-hero .growth-copy { padding: 70px max(var(--pad), calc((100% - 1380px) / 2)); }
 .service-hero .growth-visual::after {

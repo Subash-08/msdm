@@ -34,4 +34,4 @@
 @media(max-width:480px) { .partnership-grid { grid-template-columns: 1fr; } .partnership-card { padding: 20px; } .partnership-card svg { margin-bottom: 12px; } .partnership-heading h2 br { display: none; } .partnership-image figcaption { inset: auto 12px 12px; max-width: calc(100% - 24px); font-size: 12px; padding: 10px 12px; } }
 
 .google-ads-example .service-project-layout > * { min-width: 0; }
-.google-ads-example .service-project-layout > img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 18px; }
+.google-ads-example .service-project-layout > img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 70%; }

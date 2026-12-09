@@ -1,5 +1,4 @@
 .seo-page { background: #f8f5ef; color: #191514; }
-.seo-page .service-hero-eyebrow { font-size: 14px; font-weight: 700; color: #ffb4a1; margin: -8px 0 20px; }
 .seo-page .service-hero .growth-title { max-width: 19ch; }
 .seo-services h2, .seo-evolution h2 { font: 650 clamp(30px,3.4vw,52px)/1.1 var(--font-display); letter-spacing: -.045em; margin: 0; text-wrap: balance; }
 .seo-service-grid svg { display: block; width: 30px; height: 30px; color: #bd261a; margin-bottom: 20px; }
