@@ -47,3 +47,9 @@ Open [the local XML sitemap](http://localhost:3000/sitemap.xml) with the Next.js
 | Admin | Request-time server rendering | Authentication and saved editorial data depend on the current request. |
 
 Keep request-time rendering for CMS content while publish and unpublish use direct database updates. If an observed performance problem justifies incremental static regeneration, first validate invalidation after CMS changes for the homepage, affected service, list, old and new detail URLs, and sitemap. Verify removal and republishing from cold and warm caches before using it in production. [Next.js incremental static regeneration](https://nextjs.org/docs/app/guides/incremental-static-regeneration)
+
+## Public migration check
+
+The public `www.msdm.in` site served the legacy JavaScript shell during the 9 December check. Its robots file points to the www sitemap, whose entries use the apex host. Both hosts responded to the homepage. Select and enforce one canonical host when deploying the replacement, and use the same host for the sitemap and metadata.
+
+The old sitemap listed `/contactUs` and six service URLs. The project now maps the contact URL to `/contact/` and already has permanent redirects for the six old service routes. Compare this map with additional indexed URLs in Search Console before the switch.

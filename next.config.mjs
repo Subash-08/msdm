@@ -15,6 +15,7 @@ export default {
   async redirects() {
     return [
       ...Object.entries(legacyServices).map(([source, destination]) => ({ source, destination, permanent: true })),
+      { source: '/contactUs', destination: '/contact/', permanent: true },
       { source: '/industries', destination: '/#industry-insights', permanent: true },
     ];
   },

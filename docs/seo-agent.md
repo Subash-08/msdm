@@ -10,4 +10,4 @@ Ask Codex to use the project agent `msdm_seo` for a delegated SEO review or use 
 - Require evidence for business claims and measured outcomes. Review examples as examples. Use publication dates only when known, and sitemap modification dates only for meaningful changes.
 - Review actual crawl and search data before recommending technical or editorial priorities. Keep a short record of evidence, decisions, manual prerequisites and validation.
 
-[Google Search Central](https://developers.google.com/search/docs) · [Google AI features](https://developers.google.com/search/docs/appearance/ai-features) · [ChatGPT Search publisher guidance](https://help.openai.com/en/articles/12627856-publishers-and-developers-faq)
+[Google Search Central](https://developers.google.com/search/docs) · [Google AI search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [OpenAI crawler guidance](https://developers.openai.com/api/docs/bots)
