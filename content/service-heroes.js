@@ -21,28 +21,39 @@ export const serviceHeroes = {
     "imageHeight": 853
   },
   "social-media-management": {
-    "eyebrow": "Organic social · Chennai",
-    "opening": "Social media management",
-    "heading": "with a clear publishing plan.",
-    "description": "We plan calendars, prepare posts and reels, and publish approved content on the channels your customers use. Performance reviews help us choose what to cover next.",
+    "eyebrow": "Social Media Management Services in Chennai",
+    "opening": "Build a Brand People",
+    "heading": "Recognise, Trust and Remember.",
+    "description": "Give your audience a reason to keep following. We plan content around your brand, create posts and reels, and publish approved work on a schedule you can sustain.",
     "start": "Find your content direction.",
-    "action": "See what we manage"
+    "action": "Explore Our Services",
+    "highlights": ["Content Strategy", "Creative Storytelling", "Audience Engagement"]
   },
   "personal-branding": {
-    "eyebrow": "Founder and professional visibility · Chennai",
-    "opening": "Personal branding",
-    "heading": "built around your expertise.",
-    "description": "Clarify who you help, what you want to be known for and how to explain your work. We turn your experience into a profile message and content direction you can use on LinkedIn or Instagram.",
+    "eyebrow": "Personal Branding Agency in Chennai",
+    "opening": "Be Known for",
+    "heading": "What You Do Best.",
+    "description": "We help you communicate your expertise in a way people can understand and remember. Build a credible personal brand around the work you do and the people you want to reach.",
     "start": "Start with your positioning.",
-    "action": "See how we build your brand"
+    "action": "Explore Our Approach",
+    "highlights": ["Brand Positioning", "Thought Leadership", "Professional Visibility"]
   },
   "web-development": {
-    "eyebrow": "Website design and development · Chennai",
-    "opening": "Business websites",
-    "heading": "with a clear path to enquiry.",
-    "description": "Plan a new website or improve the one you have. We design for mobile, build pages around your services and test the agreed contact paths before launch.",
+    "eyebrow": "Web Development Company in Chennai",
+    "opening": "Built for Your Business.",
+    "heading": "Developed for Growth.",
+    "description": "Build or redesign a website around what your customers need to do. If your project calls for an online store, a web application or a SaaS platform, we’ll work through the features and integrations with you before agreeing on scope.",
     "start": "Plan the customer journey.",
-    "action": "See what we build"
+    "action": "Explore Our Solutions",
+    "highlights": ["Strategic Design", "Custom Development", "Scalable Technology"]
+  },
+  "chatgpt-ads": {
+    "eyebrow": "ChatGPT Ads & AI Advertising",
+    "opening": "Beyond Search.",
+    "heading": "Into Conversations.",
+    "description": "Customers are turning to AI conversations to research products and services. Explore where ChatGPT Ads fits and what your business can prepare today.",
+    "start": "Explore conversational advertising.",
+    "action": "Discover the Opportunity"
   },
   "google-ads": {
     "eyebrow": "Google Ads Management in Chennai",

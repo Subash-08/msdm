@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { company } from '../../content/company';
 import { faqs } from '../../content/faqs';
 import { publishedEntries } from '../../lib/public-content';
@@ -45,7 +46,7 @@ function InsightCards({ insights }) {
           </div>
           <p className="insight-category" data-reveal="text">{category}</p>
           <h3 data-reveal="text">{title}</h3>
-          <a href={href} aria-label={`Read more: ${title}`} data-reveal="text">Read article <span aria-hidden="true">↗</span></a>
+          <Link href={href} aria-label={`Read more: ${title}`} data-reveal="text">Read article <span aria-hidden="true">↗</span></Link>
         </article>
       ))}
     </div>
@@ -69,19 +70,19 @@ export async function LatestInsights() {
   );
 }
 
-export function FrequentlyAsked({ items = faqs, service, heading = 'Frequently asked questions' }) {
+export function FrequentlyAsked({ items = faqs, service, heading = 'Frequently asked questions', label = 'FAQ', showSupport = true }) {
   return (
     <section className="closing-wrap closing-faq" id="faq" aria-labelledby="faq-title">
       <div className="faq-intro" data-stagger>
-        <p className="closing-label" data-reveal="text">FAQ</p>
+        <p className="closing-label" data-reveal="text">{label}</p>
         <h2 id="faq-title" data-reveal="text">{heading}</h2>
         <p data-reveal="text">What to expect before starting a project with MS Digital Media.</p>
-        <aside className="faq-support" data-reveal="up">
+        {showSupport && <aside className="faq-support" data-reveal="up">
           <span aria-hidden="true">↗</span>
           <h3>Have another question?</h3>
           <p>Tell us what you’re working on and we’ll talk through where to start.</p>
-          <a className="closing-button" href={service ? `/contact/?service=${service}#enquiry` : "/contact/#enquiry"}>{company.discoveryCta}</a>
-        </aside>
+          <Link className="closing-button" href={service ? `/contact/?service=${service}#enquiry` : "/contact/#enquiry"}>{company.discoveryCta}</Link>
+        </aside>}
       </div>
       <div className="faq-list" data-stagger>
         {items.map(([question, answer]) => (
@@ -95,7 +96,7 @@ export function FrequentlyAsked({ items = faqs, service, heading = 'Frequently a
   );
 }
 
-export function DiscoveryBanner({ service, copy }) {
+export function DiscoveryBanner({ service, copy, showPhone, showBenefits }) {
   const paidSocial = service === 'social-media-marketing';
   return (
     <section className="discovery-banner" aria-labelledby="discovery-title">
@@ -105,12 +106,12 @@ export function DiscoveryBanner({ service, copy }) {
           <h2 id="discovery-title" data-reveal="text">{copy?.heading ?? (paidSocial ? 'Your next customer could be one campaign away.' : service === 'seo' ? 'Your customers are searching. Can they find you?' : <>Get found.<br /><em>Turn attention</em> into enquiries.</>)}</h2>
           <p data-reveal="text">{copy?.description ?? (paidSocial ? 'Tell us what you want to achieve. We’ll discuss what to advertise, who to reach and how to measure the response.' : service === 'seo' ? 'Let’s review your current search presence and identify where improvements could help more customers find you.' : 'Tell us where you want to grow. We’ll help you choose a starting point across paid ads, SEO, content and your website.')}</p>
           <div className="discovery-actions" data-reveal="up">
-            <a className="closing-button" href={service ? `/contact/?service=${service}#enquiry` : '/contact/'}>{company.discoveryCta} <span aria-hidden="true">↗</span></a>
-            {(service === 'seo' || service === 'google-ads' || paidSocial) && <a className="closing-button alternate" href={company.phoneHref}>{company.phone}</a>}
+            <Link className="closing-button" href={service ? `/contact/?service=${service}#enquiry` : '/contact/'}>{copy?.action || company.discoveryCta} <span aria-hidden="true">↗</span></Link>
+            {(showPhone ?? (service === 'seo' || service === 'google-ads' || paidSocial)) && <a className="closing-button alternate" href={company.phoneHref}>{company.phone}</a>}
             <a className="closing-button alternate" href={company.whatsapp} target="_blank" rel="noopener">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        {!paidSocial && service !== 'google-ads' && <ul className="discovery-benefits" data-stagger>
+        {(showBenefits ?? (!paidSocial && service !== 'google-ads')) && <ul className="discovery-benefits" data-stagger>
           <li data-reveal="up"><strong>Clear priorities</strong><span>Know where to start.</span></li>
           <li data-reveal="up"><strong>Connected campaigns</strong><span>Bring ads, search and content together.</span></li>
           <li data-reveal="up"><strong>Measurable progress</strong><span>Review what leads to enquiries.</span></li>

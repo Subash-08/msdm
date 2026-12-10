@@ -36,28 +36,6 @@ export const serviceFaqs = {
       "Helpful, accessible content and sound SEO foundations support discovery. Google applies its existing search requirements to AI Overviews. For ChatGPT search, crawler access such as OAI-SearchBot also matters. Inclusion and citations depend on the platform and query, and cannot be guaranteed."
     ]
   ],
-  "social-media-management": [
-    [
-      "Can enquiries from Instagram reach me on WhatsApp?",
-      "We can review the WhatsApp contact options available for your Instagram business account and add a clear route to your business WhatsApp. Availability depends on the account and platform settings."
-    ],
-    [
-      "Is it safe to share my page password with you?",
-      "Use platform business permissions to give our team the access needed for the work. We recommend keeping your password private, retaining ownership and enabling two-factor authentication."
-    ],
-    [
-      "My business is new and has almost no followers. Where do we begin?",
-      "We start with a clear profile, your offer and the questions your customers ask. Then we plan useful introductory content and a manageable publishing schedule, reviewing what your audience responds to."
-    ],
-    [
-      "Do I need to post every day to get results?",
-      "The schedule should fit your audience, goals and the content you can sustain. We agree on a realistic frequency and review engagement and enquiries to guide changes."
-    ],
-    [
-      "Do Reels really matter for a business like mine?",
-      "Reels can help demonstrate a product, explain a service or introduce your people. We choose formats around the message and audience, then review whether video is contributing to your goals."
-    ]
-  ],
   "web-development": [
     [
       "Can you build a website if I have no content?",
@@ -78,28 +56,6 @@ export const serviceFaqs = {
     [
       "Who will own my website after it is ready?",
       "We agree on ownership, source files, domain access and handover in writing. Third-party fonts, images, software and hosting remain subject to their own licence or subscription terms."
-    ]
-  ],
-  "personal-branding": [
-    [
-      "Will personal branding bring me real clients or only followers?",
-      "We shape the work around the people you want to reach and the enquiries or opportunities you want to attract. We review relevant conversations and enquiries alongside audience growth."
-    ],
-    [
-      "How will I know if my personal brand is growing?",
-      "We agree on indicators such as relevant profile visits, audience engagement, direct enquiries and opportunities. Regular reviews help us understand which topics and channels are building recognition."
-    ],
-    [
-      "How do you handle sensitive topics for my profession, like health or legal advice?",
-      "We work within your professional guidance and approval process. You or a qualified reviewer check specialist claims, confidentiality and applicable professional requirements before publication."
-    ],
-    [
-      "Can you create a personal website for me?",
-      "Yes. We can scope a personal website alongside your positioning and content, including your profile, services and a clear contact path."
-    ],
-    [
-      "Will I see and approve everything before it goes live?",
-      "We agree on an approval workflow before publishing, including who reviews content, how feedback is collected and when approved material is scheduled."
     ]
   ],
   "social-media-marketing": [

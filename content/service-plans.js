@@ -1,4 +1,14 @@
 export const servicePlans = {
+  "chatgpt-ads": {
+    "approachLabel": "Looking ahead",
+    "heading": "New Technology. Thoughtful Adoption.",
+    "intro": "We start with your business objectives and the channels already working for you. Then we look at where emerging advertising opportunities might fit and what you can prepare.",
+    "focus": [
+      ["Understand the Opportunity", "Explore how AI advertising could complement your existing marketing."],
+      ["Prepare Your Business", "Strengthen your digital presence, landing pages and measurement before investing."],
+      ["Explore with Purpose", "Evaluate each opportunity against your audience, offer and the features the platform supports."]
+    ]
+  },
   "google-ads": {
     "heading": "Human Strategy. Intelligent Optimisation.",
     "intro": "We start with what customers are looking for and what makes your offer relevant. Campaign data helps us review which searches are worth paying for and where the budget could work harder.",
@@ -96,114 +106,106 @@ export const servicePlans = {
     "processAction": "Discuss your campaign"
   },
   "social-media-management": {
-    "heading": "A consistent presence with something to say.",
-    "intro": "Make the everyday work of social media more deliberate, with content your audience can recognise and a schedule your business can sustain.",
+    "approachLabel": "The thinking behind the content",
+    "heading": "Human Creativity. Intelligent Content.",
+    "intro": "We start with what your customers care about and how your brand speaks. AI can help explore topics, creative directions and patterns in performance. Our team shapes the content, and you approve it before it goes live.",
     "focus": [
       [
-        "A recognisable voice",
-        "Use themes and language that reflect your business and the people you help."
+        "Content Intelligence",
+        "Explore customer questions and relevant topics to decide what would be useful to share."
       ],
       [
-        "A workable rhythm",
-        "Agree on formats and publishing frequency around your available material and priorities."
+        "Creative Storytelling",
+        "Develop messages and visual ideas that reflect your brand and give people something to remember."
       ],
       [
-        "A reason to return",
-        "Answer questions, explain your offer and share useful perspectives over time."
+        "Audience Insights",
+        "Use responses to previous posts to decide which topics and formats to develop next."
       ]
     ],
     "process": [
       [
-        "Find your content direction",
+        "Discover",
         "Review your profiles, audience, existing material and the questions people ask about your business."
       ],
       [
-        "Build a practical calendar",
+        "Plan",
         "Agree on content themes, formats, frequency and what your team will provide."
       ],
       [
-        "Create and approve",
-        "Prepare posts and creative, gather feedback and schedule approved material."
+        "Create & Publish",
+        "Prepare content, gather your feedback and publish approved material on the agreed channels."
       ],
       [
-        "Review the response",
-        "Look at content performance and relevant enquiries, then refine the next calendar."
+        "Review & Improve",
+        "Review what reached your audience, what prompted engagement and what to refine in the next calendar."
       ]
     ],
-    "checkpoint": "We agree on channels, publishing frequency, creative scope and the approval workflow before content production."
+    "checkpoint": "We agree on channels, publishing frequency, creative scope and the approval workflow before content production.",
+    "processHeading": "From Content Ideas to a Consistent Brand Presence."
   },
   "personal-branding": {
-    "heading": "Make your expertise easier to recognise.",
-    "intro": "Build a clear connection between what you know, who you want to help and the way you show up online.",
+    "approachLabel": "Personal branding in action",
+    "heading": "Your Experience. Your Voice. Amplified.",
+    "intro": "We draw on decisions, lessons and examples from your work to show how you think. Research and AI-assisted exploration can help shape ideas. Your perspective and approval guide what goes live.",
     "focus": [
       [
-        "A clear position",
-        "Explain your expertise and the problems you are equipped to help with."
+        "Strategic Positioning",
+        "Make it clear what you do well, who you help and when people should come to you."
       ],
       [
-        "Your perspective",
-        "Shape content from your real experience and the questions your audience asks."
+        "Authentic Storytelling",
+        "Use examples and lessons from your work to give your audience a reason to remember you."
       ],
       [
-        "A consistent impression",
-        "Bring your profiles, introductions and content direction into agreement."
+        "Content Intelligence",
+        "Draw on research, audience questions and feedback to refine future topics."
       ]
     ],
     "process": [
       [
-        "Understand your experience",
+        "Discover",
         "Discuss your work, audience, goals and the subjects you want to be known for."
       ],
       [
-        "Shape your positioning",
+        "Define",
         "Agree on your introduction, key messages, tone and content themes."
       ],
       [
-        "Develop and review content",
+        "Create & Build",
         "Prepare profile and content drafts, with your review of voice, accuracy and professional boundaries."
       ],
       [
-        "Build with feedback",
-        "Review relevant engagement, conversations and opportunities to guide future content."
+        "Review & Grow",
+        "Review audience engagement, relevant conversations and professional opportunities to guide future content."
       ]
     ],
-    "checkpoint": "Your experience, audience and publishing boundaries shape the brief. We agree on how every draft is reviewed."
+    "checkpoint": "Your experience, audience and publishing boundaries shape the brief. We agree on how every draft is reviewed.",
+    "processHeading": "Building Your Personal Brand, Step by Step."
   },
   "web-development": {
-    "heading": "Build around the person on the other side.",
-    "intro": "Your website should help a visitor understand the offer, find what matters and take a clear next step on any screen.",
-    "focus": [
-      [
-        "A clear structure",
-        "Give each page a purpose and make related services easy to explore."
-      ],
-      [
-        "A considered experience",
-        "Bring content, visual hierarchy and responsive design together."
-      ],
-      [
-        "A checked contact path",
-        "Review navigation and enquiry actions before the website launches."
-      ]
-    ],
+    "heading": "Design Around the Decisions Customers Make.",
+    "intro": "Your customers visit your website to understand your business, explore your offerings, evaluate their options and decide whether to take the next step. We develop digital experiences around those decisions.",
     "process": [
       [
-        "Map the website",
-        "Review the audience, services, existing site and required features. Agree on pages and customer journeys."
+        "Discover & Strategise",
+        "Understand your business, users, goals and required features before agreeing on the development scope."
       ],
       [
-        "Review design and content",
-        "Develop the layout and copy direction, then gather your feedback before building approved pages."
+        "Design & Prototype",
+        "Map the pages and user journeys, then review the layout and, where useful, a prototype with you."
       ],
       [
-        "Build the agreed pages",
-        "Create responsive layouts and connect the scoped contact actions and integrations."
+        "Develop & Integrate",
+        "Build the approved solution and connect the agreed content, business and marketing tools."
       ],
       [
-        "Check and hand over",
-        "Review mobile behaviour, content, metadata and enquiry paths. Confirm access and the agreed handover."
+        "Test, Launch & Support",
+        "Check the agreed features, performance and usability before launch. Confirm handover, access and any ongoing support."
       ]
     ],
-    "checkpoint": "We agree on pages, content responsibilities, integrations, design reviews and handover before development begins."
+    "checkpoint": "We agree on the scope, content responsibilities, design reviews and handover before development begins.",
+    "processHeading": "From Business Understanding to Digital Execution.",
+    "processAction": "Discuss Your Development Requirements"
   }
 };

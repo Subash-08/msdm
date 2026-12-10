@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 
 const initialOrbit = '0deg 80deg 105%';
@@ -128,8 +129,8 @@ export default function MascotViewer() {
     <div className="mascot-controls">
       <p>Strategy. Creative. Growth.</p>
       <div>
-        <a href="/services/">Explore our services <span aria-hidden="true">↗</span></a>
-        <a href="/contact/">Book a Free Discovery Call <span aria-hidden="true">↗</span></a>
+        <Link href="/services/">Explore our services <span aria-hidden="true">↗</span></Link>
+        <Link href="/contact/">Book a Free Discovery Call <span aria-hidden="true">↗</span></Link>
       </div>
     </div>
     <noscript><p>The MS Digital Media brand mark is shown above. Enable JavaScript to explore the 3D brand mark.</p></noscript>

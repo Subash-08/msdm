@@ -1,0 +1,12 @@
+.chatgpt-ads-services .mp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.chatgpt-ads-channel-icon { display: block; width: 48px; height: 36px; color: var(--accent); object-fit: contain; object-position: left center; }
+.chatgpt-ads-related a { min-height: 44px; }
+.chatgpt-ads-availability { margin-top: 24px; padding: clamp(18px, 3vw, 32px); border-left: 3px solid var(--accent); background: #eee4da; }
+.chatgpt-ads-availability h3, .chatgpt-ads-availability p { margin: 0 0 8px; }
+.chatgpt-ads-availability p { max-width: 65ch; color: var(--muted); }
+.chatgpt-ads-availability a { margin-right: 24px; }
+.chatgpt-ads-related { display: flex; flex-wrap: wrap; gap: 8px 24px; padding-block: 12px; border-top: 1px solid var(--line); }
+.chatgpt-ads-related a { padding-block: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 760px) {
+  .chatgpt-ads-services .mp-grid { grid-template-columns: 1fr; }
+}

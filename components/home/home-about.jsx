@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { company } from '../../content/company';
 
 export default function HomeAbout() {
@@ -15,9 +16,9 @@ export default function HomeAbout() {
           <p data-reveal="text">
             We bring paid ads, search, content and websites into one plan. AI supports research and analysis, and our team sets the strategy and reviews what goes live.
           </p>
-          <a className="home-about-link" href="/about/" data-reveal="up">
+          <Link className="home-about-link" href="/about/" data-reveal="up">
             Meet MS Digital Media <span aria-hidden="true">↗</span>
-          </a>
+          </Link>
         </div>
         <figure className="home-about-figure" data-stagger>
           <div className="home-about-photo" data-reveal="image">

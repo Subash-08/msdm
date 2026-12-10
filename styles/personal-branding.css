@@ -1,0 +1,29 @@
+.personal-branding-services > p:not(.service-section-label),
+.personal-branding-platforms h2 + p { max-width: 60ch; color: var(--muted); }
+.personal-branding-services .mp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 24px; }
+.personal-branding-goals, .personal-branding-review ul { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 0; list-style: none; }
+.personal-branding-goals, .personal-branding-review, .personal-branding-related { border-top: 1px solid var(--line); }
+.personal-branding-goals { margin: 24px 0 0; padding-top: 18px; }
+.personal-branding-platform-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 26px 0 0; padding: 0; list-style: none; }
+.personal-branding-platform-list li { display: grid; grid-template-columns: 32px minmax(0, 1fr); align-items: start; gap: 14px; padding: clamp(16px, 2vw, 24px); background: var(--paper); border-top: 2px solid var(--accent); border-radius: 0 0 12px 12px; }
+.personal-branding-platform-icon { width: 30px; height: 30px; color: var(--accent); }
+.personal-branding-platform-list h3, .personal-branding-review h3 { margin: 0 0 8px; }
+.personal-branding-platform-list p { margin: 0; color: var(--muted); }
+.service-focus:has(.personal-branding-portrait) h2 { scroll-margin-top: 128px; }
+.service-focus-image:has(.personal-branding-portrait) { width: min(100%, 390px); justify-self: center; }
+.service-focus-image .personal-branding-portrait { aspect-ratio: 9 / 16; object-position: center 30%; }
+.personal-branding-founder { margin-top: 18px; padding-top: 12px; border-top: 1px solid #51403b; }
+.personal-branding-founder p { margin: 0; color: #cdbdb5; }
+.personal-branding-founder strong { color: var(--paper); }
+.personal-branding-review { margin-top: 24px; padding-top: 16px; }
+.personal-branding-review ul { margin: 0 0 12px; color: var(--muted); font-size: .9rem; }
+.personal-branding-related { display: flex; flex-wrap: wrap; gap: 8px 32px; padding-block: 12px; }
+.personal-branding-related a { display: block; padding-block: 12px; font-weight: 700; text-underline-offset: 4px; }
+.personal-branding-related a:is(:hover, :focus-visible) { text-decoration: underline; }
+.personal-branding-related a span { display: block; color: var(--muted); font-size: .875rem; font-weight: 400; }
+@media (max-width: 900px) {
+  .service-focus-image:has(.personal-branding-portrait) { grid-row: 1; width: min(100%, 300px); justify-self: start; }
+}
+@media (max-width: 760px) {
+  .personal-branding-services .mp-grid, .personal-branding-platform-list { grid-template-columns: 1fr; }
+}

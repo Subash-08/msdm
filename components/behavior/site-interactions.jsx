@@ -1,8 +1,7 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useLayoutEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
-import { company } from '../../content/company';
 
 const previousHomeLinks = {
   '#studio': '/about/',
@@ -28,8 +27,22 @@ function mountInteractions() {
 
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const hero = document.querySelector('.hero');
-  const form = document.querySelector('#enquiry');
-  const interest = document.querySelector('#interest');
+  const attribution = new URLSearchParams(location.search);
+  try {
+    if (!sessionStorage.getItem('msdm-enquiry-source')) {
+      sessionStorage.setItem('msdm-enquiry-source', JSON.stringify({
+        path: location.pathname.slice(0, 250),
+        source: attribution.get('utm_source')?.slice(0, 100),
+        medium: attribution.get('utm_medium')?.slice(0, 100),
+        campaign: attribution.get('utm_campaign')?.slice(0, 100),
+      }));
+    }
+  } catch {}
+  document.querySelectorAll('[data-contact-method]').forEach(link => {
+    listen(link, 'click', () => window.dispatchEvent(new CustomEvent('msdm:contact-clicked', {
+      detail: { method: link.dataset.contactMethod },
+    })));
+  });
 
   function followPreviousHomeLink() {
     if (location.pathname === '/' && Object.hasOwn(previousHomeLinks, location.hash)) {
@@ -106,32 +119,6 @@ function mountInteractions() {
     });
   }
 
-
-  if (form && interest) {
-    const requestedService = new URLSearchParams(location.search).get('service');
-    if (requestedService && [...interest.options].some(option => option.value === requestedService)) {
-      interest.value = requestedService;
-    }
-    listen(form, 'submit', event => {
-      event.preventDefault();
-      const enquiry = new FormData(form);
-      const serviceName = interest.selectedOptions[0].textContent;
-      const subject = 'Free discovery call — ' + serviceName;
-      const body = [
-        'Hello MS Digital Media,',
-        '',
-        'I’d like to request a free discovery call.',
-        '',
-        'Name: ' + enquiry.get('name'),
-        'Email: ' + enquiry.get('email'),
-        'Interested in: ' + serviceName,
-        '',
-        enquiry.get('message')
-      ].join('\n');
-      location.href = 'mailto:' + company.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      document.querySelector('#form-note').textContent = 'Send the draft from your email app to complete your request. You can also reach us on WhatsApp.';
-    });
-  }
 
   const growth = document.querySelector('.growth-panel');
   if (growth) {
@@ -235,6 +222,14 @@ function mountInteractions() {
 
 export default function SiteInteractions() {
   const pathname = usePathname();
+  const previousPathname = useRef(pathname);
+
+  useLayoutEffect(() => {
+    if (previousPathname.current === pathname) return;
+    previousPathname.current = pathname;
+    if (!location.hash) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  }, [pathname]);
+
   useEffect(mountInteractions, [pathname]);
   return null;
 }

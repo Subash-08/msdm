@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { publishedEntries } from '../../../lib/public-content';
 import { entryMeta } from '../../../lib/seo';
@@ -30,7 +31,7 @@ export default async function Page({ params }) {
     <article className="case-detail">
       {!study.sample && <EntrySchema entry={study} />}
       <header className="story-container case-intro">
-        <a className="story-back" href="/case-study/">← All case studies</a>
+        <Link className="story-back" href="/case-study/">← All case studies</Link>
         <p className="story-kicker">{study.name}{study.sample && " / Sample case study"}</p>
         <h1>{study.title}</h1><p className="story-deck">{study.description}</p>
         <dl className="case-facts"><div><dt>Business</dt><dd>{study.name}</dd></div><div><dt>Scope</dt><dd>{study.scope}</dd></div><div><dt>Objective</dt><dd>{study.goal}</dd></div><div><dt>Project status</dt><dd>{study.sample ? "Fictional demonstration" : "Client project"}</dd></div></dl>
@@ -46,8 +47,8 @@ export default async function Page({ params }) {
             <h2 data-reveal="text">{study.sample ? 'How we would measure it' : 'Results'}</h2>
             <p data-reveal="text">{study.review}</p>
             {study.sample && <p className="sample-note">Illustrative project and measurement plan.</p>}
-            {service && !study.sample && <p>See what’s included in <a className="story-context-link" href={`/services/${service.slug}/`}>{service.title}</a>.</p>}
-            <a className="story-action" href={contactHref}>{company.discoveryCta}<span aria-hidden="true">↗</span></a>
+            {service && !study.sample && <p>See what’s included in <Link className="story-context-link" href={`/services/${service.slug}/`}>{service.title}</Link>.</p>}
+            <Link className="story-action" href={contactHref}>{company.discoveryCta}<span aria-hidden="true">↗</span></Link>
           </section>
           {study.evidenceImage && <section className="case-source" aria-labelledby="campaign-evidence-title">
             <h2 id="campaign-evidence-title">Project evidence</h2>

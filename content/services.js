@@ -25,6 +25,15 @@ export const services = [
     deliverables: ['Search campaign planning', 'Ad copy and landing-page review', 'Search terms and enquiry review'],
   },
   {
+    slug: 'chatgpt-ads',
+    title: 'ChatGPT Ads',
+    enquiry: { value: 'ai-advertising', label: 'ChatGPT Ads & AI Advertising Enquiry' },
+    navDescription: 'Emerging advertising opportunities',
+    icon: '✦',
+    description: 'Explore ChatGPT Ads and prepare your brand, website and measurement for AI advertising.',
+    deliverables: ['Conversational Discovery', 'Contextual Advertising', 'AI Advertising Readiness'],
+  },
+  {
     slug: 'social-media-management',
     navDescription: 'Content planning & publishing',
     title: 'Social Media Management',

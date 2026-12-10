@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { pageMeta } from '../../../lib/seo';
 import ServiceSections from '../../../components/services/service-sections';
 import ServiceHero from '../../../components/services/service-hero';
@@ -46,9 +47,9 @@ function Campaigns({ studies }) {
           return (
             <article className="service-project-layout paid-social-case" key={study.slug}>
               <div>
-                <a className="service-project-image service-project-evidence" data-reveal="image" href={study.href} aria-label={'View case study: ' + study.title}>
+                <Link className="service-project-image service-project-evidence" data-reveal="image" href={study.href} aria-label={'View case study: ' + study.title}>
                   <img src={study.image} alt={study.alt || ''} width={study.imageWidth || 640} height={study.imageHeight || 480} loading="lazy" />
-                </a>
+                </Link>
                 <a className="story-context-link" href={study.evidenceOriginalImage || study.evidenceImage}>View the original evidence</a>
               </div>
               <div data-stagger>
@@ -59,7 +60,7 @@ function Campaigns({ studies }) {
                   {figures.map(([value, label]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
                 </dl>
                 {study.evidenceNote && <p className="paid-social-source">{study.evidenceNote}</p>}
-                <a className="service-method-link" href={study.href}>View case study <span aria-hidden="true">↗</span></a>
+                <Link className="service-method-link" href={study.href}>View case study <span aria-hidden="true">↗</span></Link>
               </div>
             </article>
           );
@@ -107,8 +108,8 @@ export default async function Page() {
           <p className="service-section-label">Connected digital marketing</p>
           <h2 id="paid-social-related">Build a stronger digital presence.</h2>
           <div>
-            <a href="/services/social-media-management/">Social Media Management <span aria-hidden="true">↗</span></a>
-            <a href="/services/web-development/">Web Development <span aria-hidden="true">↗</span></a>
+            <Link href="/services/social-media-management/">Social Media Management <span aria-hidden="true">↗</span></Link>
+            <Link href="/services/web-development/">Web Development <span aria-hidden="true">↗</span></Link>
           </div>
         </div>
       </section>

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { company } from '../../content/company';
 import { services } from '../../content/services';
 
@@ -18,24 +19,24 @@ export default function Footer() {
         <div className="site-footer-grid">
           <div className="footer-updates" data-stagger>
             <h2 data-reveal="text">Stay up to date with MSDM</h2>
-            <a className="footer-read" href="/blog/" data-reveal="up">Read our latest articles <span aria-hidden="true">↗</span></a>
+            <Link className="footer-read" href="/blog/" data-reveal="up">Read our latest articles <span aria-hidden="true">↗</span></Link>
             <div className="footer-social" aria-label="Social links" data-reveal="fade">
               <a href="https://www.linkedin.com/in/malathy-m-suresh-27b00751/" aria-label="LinkedIn">in</a>
-              <a href="https://www.instagram.com/msdigitalmediamarketing/" aria-label="Instagram">ig</a>
+              <a href={company.instagram} aria-label="Instagram">ig</a>
               <a href="https://www.facebook.com/profile.php?id=61558578742946" aria-label="Facebook">f</a>
             </div>
           </div>
           {navigation.map(([label, links]) => (
             <nav key={label} aria-label={`Footer ${label}`} data-reveal="up">
               <h3>{label}</h3>
-              <ul>{links.map(([name, href]) => <li key={href}><a href={href}>{name}</a></li>)}</ul>
+              <ul>{links.map(([name, href]) => <li key={href}><Link href={href}>{name}</Link></li>)}</ul>
             </nav>
           ))}
         </div>
-        <a href="/" className="footer-wordmark" aria-label="MS Digital Media home" data-reveal="text">{company.name}</a>
+        <Link href="/" className="footer-wordmark" aria-label="MS Digital Media home" data-reveal="text">{company.name}</Link>
         <div className="site-footer-legal">
           <span>© {company.name}</span>
-          <a href="/privacy-policy/">Privacy policy</a>
+          <Link href="/privacy-policy/">Privacy policy</Link>
           <a href="#top">Back to top ↑</a>
         </div>
       </div>

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { company } from '../../content/company';
 import { legacyArticleServices, services } from '../../content/services';
 import { iso } from '../../lib/seo';
@@ -12,7 +13,7 @@ export default function ArticlePage({ article, related, editorialLinks = [] }) {
   return (
     <article className="journal-article">
       <header className="story-container article-intro">
-        <a className="story-back" href="/blog/">← Back to the journal</a>
+        <Link className="story-back" href="/blog/">← Back to the journal</Link>
         <p className="journal-meta"><span>{article.category}</span>{article.readTime}</p>
         <h1>{article.title}</h1><p className="story-deck">{article.description}</p>
         <div className="article-byline"><img src="/msdm-icon.png" alt="" width="156" height="177" /><span>By {article.author || company.name}<small>{iso(article.publishedAt) ? <time dateTime={iso(article.publishedAt)}>{new Intl.DateTimeFormat('en-IN', { dateStyle: 'medium', timeZone: 'Asia/Kolkata' }).format(new Date(article.publishedAt))}</time> : 'Practical marketing notes'}</small></span><a href="#article-body">Start reading ↓</a></div>
@@ -27,9 +28,9 @@ export default function ArticlePage({ article, related, editorialLinks = [] }) {
           <aside className="article-enquiry" data-stagger>
             <h2 data-reveal="text">Put the ideas to work.</h2>
             <p>{serviceHref
-              ? <>Explore our <a className="story-context-link" href={serviceHref}>{service.label}</a> to see what we can help with.</>
+              ? <>Explore our <Link className="story-context-link" href={serviceHref}>{service.label}</Link> to see what we can help with.</>
               : 'Talk through your website, audience and marketing priorities with our team.'}</p>
-            <a className="story-action" href="/contact/">{company.discoveryCta}<span aria-hidden="true">↗</span></a>
+            <Link className="story-action" href="/contact/">{company.discoveryCta}<span aria-hidden="true">↗</span></Link>
           </aside>
         </div>
       </div>

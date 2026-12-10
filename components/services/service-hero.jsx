@@ -1,9 +1,10 @@
+import Link from 'next/link';
 import { ServiceSchema } from '../seo/structured-data';
 import { services } from '../../content/services';
 import { serviceHeroes } from '../../content/service-heroes';
 import { company } from '../../content/company';
 
-export default function ServiceHero({ slug, actionHref = '#service-details', actionLabel }) {
+export default function ServiceHero({ slug, actionHref = '#service-details', actionLabel, primaryHref, primaryLabel }) {
   const service = services.find(item => item.slug === slug);
   const copy = serviceHeroes[slug];
   const highlights = copy.highlights || service.deliverables;
@@ -12,11 +13,11 @@ export default function ServiceHero({ slug, actionHref = '#service-details', act
       <div className="growth-visual">
         <img className="growth-photo" src={copy.image || `/services/${slug}.webp`} alt="" width={copy.imageWidth || 1536} height={copy.imageHeight || 1024} fetchPriority="high" decoding="async" />
         <div className="growth-copy">
-          <p className="service-breadcrumb"><a href="/services/">Services</a><span aria-hidden="true">/</span>{service.title}</p>
+          <p className="service-breadcrumb"><Link href="/services/">Services</Link><span aria-hidden="true">/</span>{service.title}</p>
           {copy.eyebrow && <p className="service-hero-eyebrow">{copy.eyebrow}</p>}
           <h1 id="service-title" className="growth-title"><span>{copy.opening}</span>{' '}<span>{copy.heading}</span></h1>
           <div className="growth-actions">
-            <a className="growth-button" href={`/contact/?service=${slug}#enquiry`}>{company.discoveryCta} <span aria-hidden="true">↗</span></a>
+            <Link className="growth-button" href={primaryHref || `/contact/?service=${slug}#enquiry`}>{primaryLabel || company.discoveryCta} <span aria-hidden="true">↗</span></Link>
             <p>{copy.description}</p>
           </div>
         </div>
@@ -41,7 +42,7 @@ export default function ServiceHero({ slug, actionHref = '#service-details', act
           </div>
         </div>
         <div className="growth-card growth-local" data-reveal="up">
-          <a className="growth-logo" href="/about/" aria-label="About MS Digital Media"><img src="/msdm-icon.png" alt="" width="156" height="177" loading="lazy" /></a>
+          <Link className="growth-logo" href="/about/" aria-label="About MS Digital Media"><img src="/msdm-icon.png" alt="" width="156" height="177" loading="lazy" /></Link>
           <div><h2>Chennai</h2><p>{company.reach}.</p><a href={company.whatsapp} target="_blank" rel="noopener noreferrer">Chat on WhatsApp <span aria-hidden="true">↗</span></a></div>
         </div>
       </div>

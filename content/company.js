@@ -7,9 +7,13 @@ export const company = {
   phone: '+91 93632 88733',
   phoneHref: 'tel:+919363288733',
   whatsapp: 'https://wa.me/message/WYW6B2GTORZZB1',
+  instagram: 'https://www.instagram.com/msdigitalmediamarketing/',
   address: [
-    'Workspro, 25 Lakshmi Talkies Road, 2nd Floor',
-    'Shenoy Nagar, Aminjikarai, Chennai 600030',
+    'Workspro, No. 25, 2nd Floor',
+    'Lakshmi Talkies Road, Shenoy Nagar, Aminjikarai',
+    'Chennai 600030',
+    'Above Canara Bank',
   ],
+  directions: 'https://maps.app.goo.gl/rDPhVFRiRRm5QSks6',
   discoveryCta: 'Book a Free Discovery Call',
 };

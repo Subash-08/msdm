@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { company } from '../../content/company';
 import { services } from '../../content/services';
 import { servicePlans } from '../../content/service-plans';
@@ -46,7 +47,7 @@ export default function ServiceReview({ slug }) {
         <p className="service-review-label" data-reveal="text">{service.title}</p>
         <h2 id="service-review-title" data-reveal="text">What we review together</h2>
         <p data-reveal="text">{review ? review[1] : 'Review search terms and recorded actions, then use sales feedback to decide what to adjust.'}</p>
-        <a href={'/contact/?service=' + slug} className="service-review-link" data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></a>
+        <Link href={'/contact/?service=' + slug} className="service-review-link" data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></Link>
       </div>
       <div className="service-review-board" data-stagger>
         <header data-reveal="text"><span>Review priorities</span><span className="service-review-mark" aria-hidden="true">↗</span></header>

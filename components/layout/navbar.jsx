@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 
@@ -48,9 +49,15 @@ export default function Navbar() {
     setMobileOpen(!mobileOpen);
   }
 
+  function closeNavigation() {
+    clearTimeout(hoverClose.current);
+    servicesMenu.current.open = false;
+    setMobileOpen(false);
+  }
+
   function pageLink(href, label) {
     const current = pathname === href || (['/blog/', '/case-study/'].includes(href) && pathname.startsWith(href));
-    return <a key={href} href={href} aria-current={current ? 'page' : undefined}>{label}</a>;
+    return <Link key={href} href={href} onNavigate={closeNavigation} aria-current={current ? 'page' : undefined}>{label}</Link>;
   }
 
   function openOnHover(event) {
@@ -71,10 +78,10 @@ export default function Navbar() {
   return (
     <div className="nav-shell">
       <header className="mp-header floating-nav" ref={header}>
-        <a className="nav-brand" href="/" aria-label="MS Digital Media home" aria-current={pathname === '/' ? 'page' : undefined}>
+        <Link className="nav-brand" href="/" onNavigate={closeNavigation} aria-label="MS Digital Media home" aria-current={pathname === '/' ? 'page' : undefined}>
           <img src="/msdm-icon.png" alt="" width="156" height="177" />
           <span>{company.name}</span>
-        </a>
+        </Link>
         <button ref={menu} className="mp-menu" type="button" onClick={toggleMobile} aria-expanded={mobileOpen} aria-controls="site-nav">
           Menu <span aria-hidden="true">{mobileOpen ? '×' : '☰'}</span>
         </button>
@@ -98,25 +105,25 @@ export default function Navbar() {
               <div className="mp-mega-intro">
                 <p>Digital marketing</p>
                 <strong>Find the right service.</strong>
-                <a href="/services/" aria-current={pathname === '/services/' ? 'page' : undefined}>View all services ↗</a>
+                <Link href="/services/" onNavigate={closeNavigation} aria-current={pathname === '/services/' ? 'page' : undefined}>View all services ↗</Link>
               </div>
               <div className="mp-mega-links">
                 {services.map(({ slug, title, navDescription }) => {
                   const href = '/services/' + slug + '/';
                   return (
-                    <a key={slug} className="mp-mega-item" href={href} aria-current={pathname === href ? 'page' : undefined}>
+                    <Link key={slug} className="mp-mega-item" href={href} onNavigate={closeNavigation} aria-current={pathname === href ? 'page' : undefined}>
                       <span><strong>{title}</strong><small>{navDescription}</small></span>
                       <span aria-hidden="true">↗</span>
-                    </a>
+                    </Link>
                   );
                 })}
               </div>
             </div>
           </details>
           {pages.map(([href, label]) => pageLink(href, label))}
-          <a className="nav-mobile-cta" href="/contact/">Get in Touch ↗</a>
+          <Link className="nav-mobile-cta" href="/contact/" onNavigate={closeNavigation}>Get in Touch ↗</Link>
         </nav>
-        <div className="mp-header-action"><a className="pill nav-cta" href="/contact/">Get in Touch <span aria-hidden="true">↗</span></a></div>
+        <div className="mp-header-action"><Link className="pill nav-cta" href="/contact/" onNavigate={closeNavigation}>Get in Touch <span aria-hidden="true">↗</span></Link></div>
       </header>
     </div>
   );

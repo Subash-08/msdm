@@ -1,30 +1,93 @@
-import { ConnectedServices } from '../../../components/services/service-map';
-import { pageMeta } from '../../../lib/seo';
-import ServiceSections from '../../../components/services/service-sections';
-import ServiceHero from '../../../components/services/service-hero';
+import Link from 'next/link';
 import { DiscoveryBanner, FrequentlyAsked } from '../../../components/home/closing-sections';
-import { serviceFaqs } from '../../../content/faqs';
+import ServiceHero from '../../../components/services/service-hero';
+import ServiceSections from '../../../components/services/service-sections';
+import { pageMeta } from '../../../lib/seo';
+import CreativeWork from './creative-work';
+import '../../../styles/organic-social.css';
+
+const slug = 'social-media-management';
+
 export const metadata = pageMeta({
   path: '/services/social-media-management/',
-  title: 'Social Media Management in Chennai',
-  description: 'Plan and publish organic social content with MS Digital Media. Get a calendar, agreed posts and reels, an approval process and reviews of how people respond.',
+  title: 'Social Media Management Services in Chennai',
+  description: 'Build your brand presence with MS Digital Media’s social media management services in Chennai. Content strategy, posts, reels, publishing and performance reviews.',
   image: '/services/social-media-management.webp',
-  alt: 'Social media content and publishing by MS Digital Media',
+  alt: 'Camera, phone and content calendar on a creative worktable',
+  imageWidth: 1536,
+  imageHeight: 1024,
 });
 
-export const dynamic = 'force-dynamic';
+const capabilities = [
+  ['Content Strategy & Planning', 'Build a calendar around the topics your customers care about. Each entry can show the format, publish date and material your team needs to share.'],
+  ['Creative Content Production', 'Create posts, captions, carousels and reels in the formats agreed for your brand.'],
+  ['Social Media Publishing', 'Review content with your team and schedule approved posts on the agreed channels.'],
+  ['Engagement & Content Insights', 'Look at the posts people save, share or respond to, then use those patterns to plan future content.'],
+];
+
+const goals = ['Brand awareness', 'Content consistency', 'Audience engagement', 'Customer trust'];
+const measurements = ['Organic reach', 'Audience engagement', 'Profile activity', 'Content performance'];
+
+const questions = [
+  ['What is included in your social media management services?', 'The agreed scope can include content strategy, a monthly calendar, creative production, captions, publishing and performance reviews.'],
+  ['How much does social media management cost in Chennai?', 'Pricing depends on the channels, publishing frequency, formats and how much creative work is needed. We agree on the scope before quoting.'],
+  ['Do I need to post on social media every day?', 'Choose a schedule your team can sustain and your audience can get value from. We review performance and adjust the frequency as we learn what works.'],
+  ['Do you create Instagram Reels and social media posts?', 'Yes. Instagram management can include posts, carousels and reels. We agree on the formats, assets and any filming requirements before production.'],
+  ['How do you use AI in social media content creation?', 'AI can support topic research, early ideas and performance analysis. Our team develops the content, checks the facts and tone, and shares it for your approval.'],
+  ['Will I retain ownership of my social media accounts?', 'Yes. Your business retains ownership and grants the access needed for the agreed work through the platform’s permissions.'],
+  ['What is the difference between social media management and social media marketing?', 'Social media management covers organic content planning, publishing and reviews. Our social media marketing service covers paid Facebook and Instagram campaigns.'],
+];
+
+const approachImage = {
+  src: '/studio-photo.webp',
+  alt: 'Laptop and printed materials on a worktable',
+  width: 1280,
+  height: 853,
+};
+
+const discoveryCopy = {
+  label: 'Let’s build your brand presence',
+  heading: 'Give Your Brand a Voice Worth Following.',
+  description: 'Tell us what you want your brand to be known for. We’ll discuss which channels, formats and publishing rhythm fit your business.',
+};
+
 export default function Page() {
-  return (
-    <>
-<ServiceHero slug="social-media-management" /><section className="wrap mp-body" id="service-details" aria-labelledby="service-scope">
-        <h2 id="service-scope" className="mp-section-title">From content calendar to approved posts</h2>
-        <div className="mp-grid">
-          <article className="mp-card reveal"><h3>Plan content around the services you want to grow</h3><p>We look at what’s on your profile today, the services you want to promote and the questions prospects ask before they buy. Then we agree on what to publish, which channels to focus on and how often to post.</p></article>
-          <article className="mp-card reveal"><h3>Know what to review each week</h3><p>A calendar entry can show the topic, format, channel, publish date and assets needed. For a project walkthrough, you might share photos and confirm the facts while we prepare the post for approval.</p></article>
-          <article className="mp-card reveal"><h3>Review what people respond to</h3><p>We look at which topics and formats get a response. When an enquiry can be traced to a post, we look at what prompted the question and use that to plan what to cover next.</p></article>
-        </div>
-      </section><ServiceSections slug="social-media-management" /><FrequentlyAsked items={serviceFaqs["social-media-management"]} service="social-media-management" /><ConnectedServices slug="social-media-management" />
-      <DiscoveryBanner service="social-media-management" />
-    </>
-  );
+  return <>
+    <ServiceHero slug={slug} />
+    <section className="wrap mp-body organic-social-services" id="service-details" aria-labelledby="organic-social-services">
+      <p className="service-section-label">What we manage</p>
+      <h2 id="organic-social-services" className="mp-section-title">More Than Posting. Building Your Brand Presence.</h2>
+      <p>As a social media management agency in Chennai, we bring content planning, creative production and publishing together so customers hear from your business regularly.</p>
+      <div className="mp-grid" data-stagger>
+        {capabilities.map(([title, description]) => <article className="mp-card" key={title} data-reveal="up">
+          <h3>{title}</h3>
+          <p>{description}</p>
+        </article>)}
+      </div>
+      <ul className="organic-social-goals" aria-label="Content goals">
+        {goals.map(goal => <li key={goal}>{goal}</li>)}
+      </ul>
+    </section>
+
+    <CreativeWork />
+
+    <ServiceSections
+      slug={slug}
+      approachOnly
+      approachImage={approachImage}
+      approachNote={<p>Technology supports our creativity. Your brand’s identity guides every piece of content.</p>}
+      processNote={<div className="organic-social-measurement">
+        <h3>What we measure</h3>
+        <ul>{measurements.map(metric => <li key={metric}>{metric}</li>)}</ul>
+      </div>}
+    />
+
+    <nav className="story-container organic-social-related" aria-label="Related services">
+      <Link href="/services/social-media-marketing/">Social Media Marketing <span>Reach new customers through paid advertising</span></Link>
+      <Link href="/services/personal-branding/">Personal Branding <span>Build a recognisable professional identity</span></Link>
+    </nav>
+
+    <FrequentlyAsked items={questions} service={slug} heading="Your Questions, Answered." />
+    <DiscoveryBanner service={slug} copy={discoveryCopy} showPhone showBenefits={false} />
+  </>;
 }

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { ServiceUseCases, ServicePreparation } from './service-guides';
 import ServiceReview from './service-review';
 import { ServiceScope } from './service-map';
@@ -9,13 +10,9 @@ const serviceGuides = {
     slug: 'before-running-social-ads',
     label: 'preparing to run social ads',
   },
-  'web-development': {
-    slug: 'better-website-copy',
-    label: 'turning customer questions into website copy',
-  },
 };
 
-export default async function ServiceSections({ slug, approachOnly = false, approachImage, approachNote, betweenApproachAndProcess }) {
+export default async function ServiceSections({ slug, approachOnly = false, approachImage, approachVisual, approachNote, betweenApproachAndProcess, processNote }) {
   const plan = servicePlans[slug];
   const guide = serviceGuides[slug];
   const [studies, articles] = await Promise.all([
@@ -31,17 +28,17 @@ export default async function ServiceSections({ slug, approachOnly = false, appr
       <section className="service-focus" aria-labelledby="service-focus-title">
         <div className="story-container service-focus-layout">
           <div className="service-focus-copy" data-stagger>
-            <p className="service-section-label" data-reveal="text">The thinking behind the work</p>
+            <p className="service-section-label" data-reveal="text">{plan.approachLabel || 'The thinking behind the work'}</p>
             <h2 id="service-focus-title" data-reveal="text">{plan.heading}</h2>
             <p data-reveal="text">{plan.intro}</p>
-            <dl className="service-focus-list">
+            {plan.focus?.length > 0 && <dl className="service-focus-list">
               {plan.focus.map(([title, description]) => (
                 <div key={title} data-reveal="up"><dt>{title}</dt><dd>{description}</dd></div>
               ))}
-            </dl>
+            </dl>}
             {approachNote}
           </div>
-          <figure className="service-focus-image" data-reveal="image">
+          {approachVisual ?? <figure className="service-focus-image" data-reveal="image">
             {approachImage
               ? <img {...approachImage} loading="lazy" decoding="async" />
               : slug === 'seo'
@@ -49,19 +46,20 @@ export default async function ServiceSections({ slug, approachOnly = false, appr
               : approachOnly
                 ? <img src="/services/social-campaign-team.webp" alt="People reviewing printed charts together around a laptop" width="1280" height="853" loading="lazy" decoding="async" />
                 : <img src={`/services/${slug}.webp`} alt="" width="1536" height="1024" loading="lazy" />}
-          </figure>
+          </figure>}
         </div>
       </section>
 
       {betweenApproachAndProcess}
 
-      <section className="story-container service-method" aria-labelledby="service-method-title">
+      {plan.process && <section className="story-container service-method" aria-labelledby="service-method-title">
         <div className="service-method-intro" data-stagger>
           <p className="service-section-label" data-reveal="text">How we work together</p>
           <h2 id="service-method-title" data-reveal="text">{plan.processHeading || <>A clear process.<br />Room for your input.</>}</h2>
           <p data-reveal="text">{plan.checkpoint}</p>
-          {article && <p>Read our guide on <a className="story-context-link" href={article.href}>{guide.label}</a>.</p>}
-          <a className="service-method-link" href={`/contact/?service=${slug}#enquiry`}>{plan.processAction || 'Discuss your brief'} <span aria-hidden="true">↗</span></a>
+          {article && <p>Read our guide on <Link className="story-context-link" href={article.href}>{guide.label}</Link>.</p>}
+          {processNote}
+          <Link className="service-method-link" href={`/contact/?service=${slug}#enquiry`}>{plan.processAction || 'Discuss your brief'} <span aria-hidden="true">↗</span></Link>
         </div>
         <div className="service-method-steps" data-stagger>
           {plan.process.map(([title, description], index) => (
@@ -71,7 +69,7 @@ export default async function ServiceSections({ slug, approachOnly = false, appr
             </details>
           ))}
         </div>
-      </section>
+      </section>}
 
       {slug !== 'seo' && !approachOnly && <>
         <ServiceScope slug={slug} />
@@ -81,15 +79,15 @@ export default async function ServiceSections({ slug, approachOnly = false, appr
 
       {study && <section className="service-project" aria-labelledby="service-project-title">
         <div className="story-container service-project-layout">
-          <a className={`service-project-image${study.evidenceImage ? ' service-project-evidence' : ''}`} href={study.href} data-reveal="image" aria-label={`Read case study: ${study.name}`}>
+          <Link className={`service-project-image${study.evidenceImage ? ' service-project-evidence' : ''}`} href={study.href} data-reveal="image" aria-label={`Read case study: ${study.name}`}>
             <img src={study.image} alt={study.alt} width={study.imageWidth || 640} height={study.imageHeight || 480} loading="lazy" decoding="async" />
             <span className="case-open" aria-hidden="true">↗</span>
-          </a>
+          </Link>
           <div className="service-project-copy" data-stagger>
             <p className="service-section-label" data-reveal="text">A related project</p>
             <h2 id="service-project-title" data-reveal="text">{study.title}</h2>
             <p data-reveal="text">{study.description}</p>
-            <a className="service-method-link" href={study.href}>Read the case study <span aria-hidden="true">↗</span></a>
+            <Link className="service-method-link" href={study.href}>Read the case study <span aria-hidden="true">↗</span></Link>
           </div>
         </div>
       </section>}

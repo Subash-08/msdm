@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { DiscoveryBanner, FrequentlyAsked } from '../../../components/home/closing-sections';
 import ServiceHero from '../../../components/services/service-hero';
 import ServiceSections from '../../../components/services/service-sections';
@@ -123,8 +124,9 @@ export default function Page() {
         ]} />
         <a className="service-method-link" href="https://help.openai.com/en/articles/20001245-ads-manager-availability-by-country">Check OpenAI Ads Manager availability</a>
         <nav className="google-ads-related" aria-label="Related services">
-          <a href="/services/seo/">SEO <span>Build long-term organic search visibility</span></a>
-          <a href="/services/social-media-marketing/">Social Media Marketing <span>Reach audiences through Facebook and Instagram advertising</span></a>
+          <Link href="/services/chatgpt-ads/">ChatGPT Ads <span>Explore readiness for a first campaign</span></Link>
+          <Link href="/services/seo/">SEO <span>Build long-term organic search visibility</span></Link>
+          <Link href="/services/social-media-marketing/">Social Media Marketing <span>Reach audiences through Facebook and Instagram advertising</span></Link>
         </nav>
       </div>
     </section>

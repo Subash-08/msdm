@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { services } from '../../content/services';
 
 const serviceQuestions = {
@@ -28,9 +29,9 @@ export function HomeServices({ enhanced = false }) {
               <ul>
                 {deliverables.map(deliverable => <li key={deliverable}>{deliverable}</li>)}
               </ul>
-              <a href={`/services/${slug}/`} aria-label={`Learn more about ${title}`}>
+              <Link href={`/services/${slug}/`} aria-label={`Learn more about ${title}`}>
                 Learn more <span aria-hidden="true">↗</span>
-              </a>
+              </Link>
             </article>
           ))}
         </div>

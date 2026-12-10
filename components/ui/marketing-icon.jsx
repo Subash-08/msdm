@@ -1,6 +1,7 @@
 const paths = {
   aeo: 'M4 4h16v12h-8l-5 4v-4H4V4Zm4 5h8m-8 3h5',
   geo: 'M12 3H4v18h16v-8M8 9h4m-4 4h6m-6 4h8M18 2l1.5 4.5L24 8l-4.5 1.5L18 14l-1.5-4.5L12 8l4.5-1.5L18 2Z',
+  'chatgpt-ads': 'M3 4h18v13H10l-5 4v-4H3V4Zm4 5h10m-10 4h6',
   seo: 'M10.5 3a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15ZM16 16l5 5',
   'google-ads': 'M9 18 15 5a3 3 0 0 1 5.3 2.8l-6 11a3 3 0 0 1-5.3-2.8ZM7 13 4 18a3 3 0 0 0 5 3M12 10l-3-5a3 3 0 0 0-5 3l3 5',
   'social-media-marketing': 'M4 14V9l12-4v14L4 15H2v-5h2m3 6 2 5h4l-2-4m8-8 3-2m-3 6h3m-3 4 3 2',

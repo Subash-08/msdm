@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { company } from '../../content/company';
 import { services } from '../../content/services';
 import { clientLogos, businessResults, testimonials, sampleTestimonials, team, certifications } from '../../content/homepage-proof';
@@ -72,7 +73,7 @@ export function HomepageAbout() {
         <h2 id="home-about-title" data-reveal="text">Meet {company.name}</h2>
         <p data-reveal="text">{company.name} is a digital marketing agency in Chennai. We help businesses reach new customers through Google Ads, Meta Ads and SEO.</p>
         <p data-reveal="text">Our founder, Malathy M Suresh, brings over 20 years of professional experience across customer service, human resources and entrepreneurship.</p>
-        <a className="home-about-link" href="/about/" data-reveal="up">Our story <span aria-hidden="true">→</span></a>
+        <Link className="home-about-link" href="/about/" data-reveal="up">Our story <span aria-hidden="true">→</span></Link>
       </div>
       <div className="hp-about-visual" data-stagger>
         <div className="hp-about-photo" data-reveal="image">
@@ -114,17 +115,17 @@ export async function FeaturedWork() {
       </SectionHeading>
       <div className="hp-case-features">
         {featured.map(study => <article className="hp-case-feature" key={study.slug}>
-          <a className={'hp-case-image' + (study.evidenceImage ? ' hp-case-image-evidence' : '')} href={study.href} aria-label={'Read case study: ' + study.title} data-reveal="image">
+          <Link className={'hp-case-image' + (study.evidenceImage ? ' hp-case-image-evidence' : '')} href={study.href} aria-label={'Read case study: ' + study.title} data-reveal="image">
             <img src={study.image} alt={study.alt || ''} width={study.imageWidth || 640} height={study.imageHeight || 480} loading="lazy" decoding="async" />
             <span>{study.sample ? 'Sample project' : study.category}</span>
-          </a>
+          </Link>
           <div className="hp-case-details">
             <div className="hp-case-intro" data-stagger>
               <p className="hp-case-client" data-reveal="text">{study.name}</p>
-              <h3 data-reveal="text"><a href={study.href}>{study.title}</a></h3>
+              <h3 data-reveal="text"><Link href={study.href}>{study.title}</Link></h3>
               <p data-reveal="text">{study.description}</p>
               {study.scope && <p className="hp-case-scope" data-reveal="text"><strong>Scope</strong>{study.scope}</p>}
-              <a className="hp-case-link" href={study.href} data-reveal="up">Read case study <span aria-hidden="true">↗</span></a>
+              <Link className="hp-case-link" href={study.href} data-reveal="up">Read case study <span aria-hidden="true">↗</span></Link>
             </div>
             <div className="hp-case-evidence" data-stagger>
               <h4 data-reveal="text">{study.resultValue ? 'What we measured' : study.sample ? 'What we would measure' : 'Results & review'}</h4>
@@ -138,7 +139,7 @@ export async function FeaturedWork() {
           </div>
         </article>)}
       </div>
-      <div className="hp-case-more"><a className="pill primary" href="/case-study/">View more case studies <span aria-hidden="true">↗</span></a></div>
+      <div className="hp-case-more"><Link className="pill primary" href="/case-study/">View more case studies <span aria-hidden="true">↗</span></Link></div>
     </div>
   </section>;
 }
@@ -181,7 +182,7 @@ export function HomepageDiscovery() {
       <div className="hp-discovery-copy" data-stagger>
         <p data-reveal="text">Bring a goal, a campaign you’re already running or a question about where to start. We’ll talk through your audience, offer and next steps.</p>
         <div className="hp-discovery-actions" data-reveal="up">
-          <a className="story-action" href="/contact/">{company.discoveryCta} <span aria-hidden="true">↗</span></a>
+          <Link className="story-action" href="/contact/">{company.discoveryCta} <span aria-hidden="true">↗</span></Link>
           <a className="hp-whatsapp" href={company.whatsapp} target="_blank" rel="noopener noreferrer">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
         </div>
         <p className="hp-contact-options" data-reveal="text"><a href={company.phoneHref}>{company.phone}</a><a href={'mailto:' + company.email}>{company.email}</a></p>

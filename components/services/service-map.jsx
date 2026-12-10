@@ -1,13 +1,15 @@
+import Link from 'next/link';
 import MarketingIcon from '../ui/marketing-icon';
 import { company } from '../../content/company';
 import { services } from '../../content/services';
 import '../../styles/service-map.css';
 
 // AEO and GEO are SEO capabilities, not separate service routes.
+const chatgptAds = services.find(service => service.slug === 'chatgpt-ads');
 const homepageServices = [
-  ...services,
-  { slug: 'aeo', title: 'AEO', navDescription: 'Answer engine optimisation', href: '/services/seo/#aeo' },
-  { slug: 'geo', title: 'GEO', navDescription: 'Generative engine optimisation', href: '/services/seo/#geo' },
+  ...services.filter(service => service.slug !== 'chatgpt-ads'),
+  { slug: 'aeo', title: 'AEO & GEO', navDescription: 'Answer engines & AI search', href: '/services/seo/#aeo' },
+  chatgptAds,
 ];
 
 export function ServiceMap() {
@@ -16,14 +18,14 @@ export function ServiceMap() {
       <header data-stagger>
         <p className="service-map-label" data-reveal="text">Explore our services</p>
         <h2 id="service-map-title" data-reveal="text">Paid campaigns, search and content together under one plan.</h2>
-        <a className="service-map-cta" href="/contact/" data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></a>
+        <Link className="service-map-cta" href="/contact/" data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></Link>
       </header>
       <div className="service-map-links" data-stagger>{homepageServices.map((service, index) =>
-        <a className={[1, 3, 4, 6].includes(index) ? 'service-map-light' : undefined} key={service.slug} href={service.href || '/services/' + service.slug + '/'} data-reveal="up">
+        <Link className={[1, 3, 4, 6].includes(index) ? 'service-map-light' : undefined} key={service.slug} href={service.href || '/services/' + service.slug + '/'} data-reveal="up">
           <MarketingIcon className="service-map-icon" name={service.slug} />
           <strong>{service.title}</strong>
           <span className="service-map-caption">{service.navDescription}</span>
-        </a>
+        </Link>
       )}</div>
     </div>
   </section>;
@@ -41,7 +43,7 @@ export function ServiceScope({ slug }) {
         <p className="service-map-label" data-reveal="text">Project scope</p>
         <h2 id="service-scope-title" data-reveal="text">{service.description}</h2>
         <ol>{service.deliverables.map((item, index) => <li key={item} data-reveal="up"><span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><h3>{item}</h3></li>)}</ol>
-        <a className="service-scope-cta" href={'/contact/?service=' + slug} data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></a>
+        <Link className="service-scope-cta" href={'/contact/?service=' + slug} data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></Link>
       </div>
     </div>
   </section>;
@@ -52,9 +54,9 @@ export function ConnectedServices({ slug }) {
     <div className="connected-services-inner">
       <h2 id="connected-services-title" data-reveal="text">Explore more services</h2>
       <div data-stagger>{services.filter(service => service.slug !== slug).map(service =>
-        <a href={'/services/' + service.slug + '/'} key={service.slug} data-reveal="up">
+        <Link href={'/services/' + service.slug + '/'} key={service.slug} data-reveal="up">
           <span>{service.title}</span><span aria-hidden="true">↗</span>
-        </a>
+        </Link>
       )}</div>
     </div>
   </section>;

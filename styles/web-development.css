@@ -1,0 +1,34 @@
+.web-development-services > p:not(.service-section-label),
+.web-development-priorities h2 + p { max-width: 65ch; color: var(--muted); }
+.web-development-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 26px 0 0; padding: 0; list-style: none; }
+.web-development-cards > li { min-width: 0; padding: clamp(16px, 2vw, 26px); border: 1px solid var(--line); border-radius: 12px; background: var(--paper); }
+.web-development-cards h3, .web-development-strip h3 { margin: 0 0 8px; }
+.web-development-cards p, .web-development-strip p { margin: 0; color: var(--muted); }
+.web-development-strip, .web-development-related { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); }
+.web-development-strip ul { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 0; margin: 12px 0 0; list-style: none; }
+.web-development-journey { margin: 0; padding: clamp(16px, 3vw, 36px); border: 1px solid #51403b; border-radius: 12px; background: #25201e; }
+.web-development-journey figcaption { margin-bottom: 14px; color: #ffb6a4; font-weight: 650; }
+.web-development-journey ol { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: customer-step; }
+.web-development-journey li { display: grid; grid-template-columns: 34px minmax(0, 1fr); column-gap: 12px; align-items: center; padding: 10px 12px; border: 1px solid #51403b; border-radius: 8px; counter-increment: customer-step; }
+.web-development-journey li::before { content: counter(customer-step); grid-row: span 2; display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid #ffb6a4; border-radius: 50%; color: #ffb6a4; }
+.web-development-journey span { display: block; color: #cdbdb5; font-size: .9rem; }
+.web-development-philosophy { max-width: 48ch; margin-top: 22px; padding-inline-start: 16px; border-inline-start: 2px solid #ffb6a4; }
+.web-development-philosophy p { margin: 0 0 8px; color: #cdbdb5; }
+.web-development-philosophy strong { color: var(--paper); }
+.web-development-strip .web-development-stack { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 115px), 1fr)); gap: 0; }
+.web-development-stack li { display: grid; justify-items: center; align-content: start; gap: 9px; padding: 14px 8px; text-align: center; font-size: .875rem; }
+.web-development-stack img { display: block; object-fit: contain; }
+.web-development-portfolio { padding-block: clamp(40px, 6vw, 80px); }
+.web-development-screens { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 8px; align-items: end; margin-bottom: 12px; }
+.web-development-screens img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+#web-development-projects { scroll-margin-top: 112px; }
+.web-development-related { display: flex; flex-wrap: wrap; gap: 8px 32px; padding-bottom: 12px; }
+.web-development-related a { display: block; padding-block: 12px; font-weight: 700; text-underline-offset: 4px; }
+.web-development-related a:is(:hover, :focus-visible) { text-decoration: underline; }
+.web-development-related span { display: block; color: var(--muted); font-size: .875rem; font-weight: 400; }
+@media (max-width: 900px) {
+  .web-development-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .web-development-cards { grid-template-columns: 1fr; }
+}

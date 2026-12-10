@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { pageMeta } from '../../lib/seo';
 import { company } from '../../content/company';
 import { BreadcrumbSchema } from '../../components/seo/structured-data';
@@ -21,7 +22,7 @@ export default function Page() {
         <div className="story-container about-hero-inner">
           <p>About MS Digital Media</p>
           <h1 id="about-title">Built on experience.<br />Driven by performance.</h1>
-          <div className="about-hero-bottom"><p>MS Digital Media is a digital marketing agency in Chennai, bringing together strategy, creativity and technology to help businesses strengthen their brands, reach the right audiences and achieve meaningful growth.</p><nav className="about-hero-actions" aria-label="Explore our agency"><a href="#our-founder">Meet Our Founder ↓</a><a href="/case-study/">Explore Our Work ↗</a></nav></div>
+          <div className="about-hero-bottom"><p>MS Digital Media is a digital marketing agency in Chennai, bringing together strategy, creativity and technology to help businesses strengthen their brands, reach the right audiences and achieve meaningful growth.</p><nav className="about-hero-actions" aria-label="Explore our agency"><a href="#our-founder">Meet Our Founder ↓</a><Link href="/case-study/">Explore Our Work ↗</Link></nav></div>
         </div>
       </section>
 
@@ -44,7 +45,7 @@ export default function Page() {
 
       <section className="story-container about-location" aria-labelledby="location-title">
         <div className="about-location-art" aria-hidden="true" data-reveal="image"><div className="about-location-rings" /><span className="about-location-dot" /><p>Chennai<span>Working across India</span></p></div>
-        <div className="about-location-copy" data-stagger><p className="story-kicker" data-reveal="text">Let’s connect</p><h2 id="location-title" data-reveal="text">Good business relationships start with a conversation.</h2><p data-reveal="text">Whether you&apos;re building your brand, reaching new customers or exploring your next growth opportunity, let&apos;s talk about what digital marketing can do for your business.</p><a className="about-discovery-cta" href="/contact/" data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></a><address data-reveal="text">{company.address.map(line => <span key={line}>{line}</span>)}</address><div className="about-contact-links"><a href={company.phoneHref}>{company.phone}</a><a href={`mailto:${company.email}`}>{company.email}</a><a href={company.whatsapp} target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a></div></div>
+        <div className="about-location-copy" data-stagger><p className="story-kicker" data-reveal="text">Let’s connect</p><h2 id="location-title" data-reveal="text">Good business relationships start with a conversation.</h2><p data-reveal="text">Whether you&apos;re building your brand, reaching new customers or exploring your next growth opportunity, let&apos;s talk about what digital marketing can do for your business.</p><Link className="about-discovery-cta" href="/contact/" data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></Link><address data-reveal="text">{company.address.map(line => <span key={line}>{line}</span>)}</address><div className="about-contact-links"><a href={company.phoneHref}>{company.phone}</a><a href={`mailto:${company.email}`}>{company.email}</a><a href={company.whatsapp} target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a></div></div>
       </section>
     </>
   );

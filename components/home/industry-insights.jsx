@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import useTabs from '../behavior/use-tabs';
 import { industryInsights } from '../../content/industry-insights';
 
@@ -36,7 +37,7 @@ export default function IndustryInsights() {
                   <div><dt>Where we start</dt><dd>{approach}</dd></div>
                   <div><dt>What we measure</dt><dd>{measure}</dd></div>
                 </dl>
-                <a href={`/services/${service}/`}>{action} <span aria-hidden="true">↗</span></a>
+                <Link href={`/services/${service}/`}>{action} <span aria-hidden="true">↗</span></Link>
               </div>
               <div className="industry-panel-image">
                 <img src={image} alt={alt || heading} loading="lazy" />

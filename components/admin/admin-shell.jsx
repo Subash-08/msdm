@@ -5,6 +5,7 @@ import Link from 'next/link';
 
 const navigation = [
   { label: 'Overview', href: '/admin/', icon: '⌂' },
+  { label: 'Enquiries', href: '/admin/enquiries/', icon: '✉' },
   { label: 'Blog posts', href: '/admin/content/blog/', kind: 'blog', icon: '≡' },
   { label: 'Case studies', href: '/admin/content/case-study/', kind: 'case-study', icon: '◇' },
 ];
