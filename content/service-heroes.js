@@ -9,12 +9,16 @@ export const serviceHeroes = {
     "highlights": ["Organic & Local Search Visibility", "Website Content & Technical SEO", "Answer Engines & AI Search"]
   },
   "social-media-marketing": {
-    "eyebrow": "Paid social · Chennai",
-    "opening": "Meta Ads for enquiries",
-    "heading": "your team can follow up on.",
-    "description": "We manage Facebook and Instagram ads around your offer and service area. We agree on what a useful response looks like and review campaign results alongside sales feedback.",
-    "start": "Start with the offer.",
-    "action": "See how we run campaigns"
+    "eyebrow": "Social Media Marketing Company in Chennai",
+    "opening": "Reach the right people.",
+    "heading": "Turn attention into action.",
+    "description": "Reach the audiences that matter to your business. We plan and manage Facebook and Instagram advertising to build awareness, generate enquiries and support sales or bookings where tracking is in place.",
+    "start": "See what a campaign can do.",
+    "action": "Explore our work",
+    "highlights": ["Audience research", "Creative strategy", "Campaign optimisation"],
+    "image": "/studio-photo.webp",
+    "imageWidth": 1280,
+    "imageHeight": 853
   },
   "social-media-management": {
     "eyebrow": "Organic social · Chennai",
@@ -41,12 +45,13 @@ export const serviceHeroes = {
     "action": "See what we build"
   },
   "google-ads": {
-    "eyebrow": "Paid search · Chennai",
-    "opening": "Google Ads management",
-    "heading": "built around search intent.",
-    "description": "We plan Google Search campaigns for the searches and locations that fit your services. We review what people searched for, what they did next and which enquiries fit your business.",
+    "eyebrow": "Google Ads Management in Chennai",
+    "opening": "Be There When Customers",
+    "heading": "Are Ready to Search.",
+    "description": "Reach customers actively searching for your products and services. We manage Google Search Ads around the terms customers use, the locations you serve and the actions you want visitors to take.",
     "start": "Start with search intent.",
-    "action": "See how we manage Search Ads",
+    "action": "Explore Google Ads Services",
+    "highlights": ["Search Intent", "Campaign Strategy", "Performance Optimisation"],
     "image": "/services/seo.webp"
   }
 };

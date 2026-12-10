@@ -95,8 +95,8 @@
 .about-story-founder-link:focus-visible { outline: 2px solid #bd261a; outline-offset: 4px; }
 .about-founder { position: relative; background: #191514; color: #f8f5ef; padding: clamp(24px,3.8vw,52px); margin-top: 8px; margin-bottom: clamp(48px,6vw,80px); grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); gap: clamp(28px,5vw,64px); border: 0; border-radius: 6px; }
 .about-founder .story-kicker { color: #ff9d87; }
-.about-founder-portrait { border-radius: 3px; background: #f8f5ef; }
-.about-founder-portrait img { aspect-ratio: auto; object-fit: contain; }
+.about-founder-portrait { width: min(100%, 460px); justify-self: center; border-radius: 3px; background: #f8f5ef; }
+.about-founder-portrait img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; }
 .about-founder-portrait figcaption { border-top: 1px solid #6a5148; padding: 18px 0 0; background: #191514; font-size: 16px; }
 .about-founder-copy > p:not(.story-kicker) { color: #e0d1c9; font-size: 16px; line-height: 1.7; }
 .about-founder-background { margin-bottom: 0; gap: 8px 18px; }
@@ -125,7 +125,6 @@
 @media(max-width:600px) { .about-purpose-grid { grid-template-columns: 1fr; } .about-purpose-grid article + article { padding-left: 0; border-left: 0; border-top: 1px solid #bca99c; } .about-hero-actions a { font-size: 13px; padding: 12px 16px; } }
 @media (max-width: 850px) {
   .about-founder { grid-template-columns: 1fr; }
-  .about-founder-portrait { max-width: 600px; }
   .about-origin, .about-approach-layout, .about-ai, .about-location { grid-template-columns: 1fr; gap: 30px; }
   .about-ai-flow { grid-template-columns: 1fr; }
   .about-ai-flow li + li { border-left: 0; }

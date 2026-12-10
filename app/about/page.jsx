@@ -2,7 +2,7 @@ import { pageMeta } from '../../lib/seo';
 import { company } from '../../content/company';
 import { BreadcrumbSchema } from '../../components/seo/structured-data';
 
-export const metadata = pageMeta({ path: '/about/', title: 'About Our Chennai Digital Marketing Agency', description: 'Meet founder Malathy M Suresh and learn how MS Digital Media brings research, creative communication and digital marketing together for businesses across India.', image: '/msdm-founder.webp', alt: 'Malathy M Suresh, founder of MS Digital Media' });
+export const metadata = pageMeta({ path: '/about/', title: 'About Our Chennai Digital Marketing Agency', description: 'Meet founder Malathy M Suresh and learn how MS Digital Media brings research, creative communication and digital marketing together for businesses across India.', image: '/msdm-founder-home.webp', alt: 'Malathy M Suresh, founder of MS Digital Media', imageWidth: 716, imageHeight: 1600 });
 
 const principles = [
   ['Customer understanding', 'We believe better marketing begins with understanding the people behind every enquiry.'],
@@ -32,7 +32,7 @@ export default function Page() {
       </section>
 
       <section className="story-container about-founder" id="our-founder" aria-labelledby="founder-title">
-        <figure className="about-founder-portrait" data-reveal="image"><img src="/msdm-founder.webp" alt="Malathy M Suresh, founder of MS Digital Media" width="1280" height="1042" loading="lazy" decoding="async" /><figcaption>Malathy M Suresh<span>Founder · MS Digital Media</span></figcaption></figure>
+        <figure className="about-founder-portrait" data-reveal="image"><img src="/msdm-founder-home.webp" alt="Malathy M Suresh, founder of MS Digital Media" width="716" height="1600" loading="lazy" decoding="async" /><figcaption>Malathy M Suresh<span>Founder · MS Digital Media</span></figcaption></figure>
         <div className="about-founder-copy" data-stagger><p className="story-kicker" data-reveal="text">Meet our founder</p><h2 id="founder-title" data-reveal="text">Malathy M Suresh</h2><p className="about-founder-role" data-reveal="text">Founder, MS Digital Media</p><div className="about-founder-experience" data-reveal="up"><strong>20+ Years</strong><span>Professional experience</span></div><p data-reveal="text">With over two decades of professional experience across customer service, human resources and entrepreneurship, Malathy brings a people-first perspective to digital marketing.</p><p data-reveal="text">Her diverse professional background shapes MSDM’s approach to understanding customers, building business relationships and developing meaningful marketing strategies.</p><ul className="about-founder-background" aria-label="Professional background" data-reveal="up"><li>Customer service</li><li>Human resources</li><li>Entrepreneurship</li></ul></div>
       </section>
 

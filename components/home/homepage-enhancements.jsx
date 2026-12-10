@@ -76,7 +76,7 @@ export function HomepageAbout() {
       </div>
       <div className="hp-about-visual" data-stagger>
         <div className="hp-about-photo" data-reveal="image">
-          <img src="/msdm-founder.webp" alt="Malathy M Suresh, founder of MS Digital Media" width="1280" height="1042" loading="lazy" decoding="async" />
+          <img src="/msdm-founder-home.webp" alt="Malathy M Suresh, founder of MS Digital Media" width="716" height="1600" loading="lazy" decoding="async" />
         </div>
       </div>
       {!!people.length && <div className="hp-team">{people.map(person => <article key={person.name}>

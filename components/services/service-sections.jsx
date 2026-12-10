@@ -15,11 +15,11 @@ const serviceGuides = {
   },
 };
 
-export default async function ServiceSections({ slug }) {
+export default async function ServiceSections({ slug, approachOnly = false, approachImage, approachNote, betweenApproachAndProcess }) {
   const plan = servicePlans[slug];
   const guide = serviceGuides[slug];
   const [studies, articles] = await Promise.all([
-    slug === 'seo' ? [] : publishedEntries('case-study'),
+    slug === 'seo' || approachOnly ? [] : publishedEntries('case-study'),
     guide ? publishedEntries('blog') : [],
   ]);
   const study = studies.find(item => item.service === slug && !item.sample && !item.noindex);
@@ -27,7 +27,7 @@ export default async function ServiceSections({ slug }) {
 
   return (
     <>
-      <ServiceUseCases slug={slug} />
+      {!approachOnly && <ServiceUseCases slug={slug} />}
       <section className="service-focus" aria-labelledby="service-focus-title">
         <div className="story-container service-focus-layout">
           <div className="service-focus-copy" data-stagger>
@@ -39,14 +39,21 @@ export default async function ServiceSections({ slug }) {
                 <div key={title} data-reveal="up"><dt>{title}</dt><dd>{description}</dd></div>
               ))}
             </dl>
+            {approachNote}
           </div>
           <figure className="service-focus-image" data-reveal="image">
-            {slug === 'seo'
+            {approachImage
+              ? <img {...approachImage} loading="lazy" decoding="async" />
+              : slug === 'seo'
               ? <img src="/about-story-workspace.webp" alt="Illustrative workspace with a search performance dashboard and campaign reports" width="1000" height="848" loading="lazy" />
-              : <img src={`/services/${slug}.webp`} alt="" width="1536" height="1024" loading="lazy" />}
+              : approachOnly
+                ? <img src="/services/social-campaign-team.webp" alt="People reviewing printed charts together around a laptop" width="1280" height="853" loading="lazy" decoding="async" />
+                : <img src={`/services/${slug}.webp`} alt="" width="1536" height="1024" loading="lazy" />}
           </figure>
         </div>
       </section>
+
+      {betweenApproachAndProcess}
 
       <section className="story-container service-method" aria-labelledby="service-method-title">
         <div className="service-method-intro" data-stagger>
@@ -66,7 +73,7 @@ export default async function ServiceSections({ slug }) {
         </div>
       </section>
 
-      {slug !== 'seo' && <>
+      {slug !== 'seo' && !approachOnly && <>
         <ServiceScope slug={slug} />
         <ServiceReview slug={slug} />
         <ServicePreparation slug={slug} />

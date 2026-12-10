@@ -1,4 +1,22 @@
 export const servicePlans = {
+  "google-ads": {
+    "heading": "Human Strategy. Intelligent Optimisation.",
+    "intro": "We start with what customers are looking for and what makes your offer relevant. Campaign data helps us review which searches are worth paying for and where the budget could work harder.",
+    "focus": [
+      ["Search Intelligence", "Review customer search terms to find relevant opportunities and identify searches that fall outside the campaign scope."],
+      ["Intelligent Bidding", "Google Smart Bidding can optimise for conversions or conversion value. Its fit depends on your campaign goals and the quality of your tracking."],
+      ["Performance Intelligence", "Review conversion data, campaign costs and customer responses before changing bids, search targets or landing pages."]
+    ],
+    "process": [
+      ["Discover", "Understand your business, target customers, locations and advertising budget."],
+      ["Plan", "Research keywords, organise campaigns and agree on the customer actions to track."],
+      ["Launch", "Set up the campaigns, review the ads and landing pages, and check the agreed tracking."],
+      ["Optimise", "Review actual search terms, campaign costs and lead quality with your team before deciding what to change."]
+    ],
+    "checkpoint": "We agree on the budget, conversion goals and review schedule before launch.",
+    "processHeading": "From Search Strategy to Continuous Improvement.",
+    "processAction": "Discuss Your Advertising Requirements"
+  },
   "seo": {
     "heading": "Visibility matters. Relevance makes the difference.",
     "intro": "Effective SEO connects your business with relevant searches, gives customers useful information and helps them make decisions.",
@@ -39,41 +57,43 @@ export const servicePlans = {
     "processAction": "Discuss your SEO requirements"
   },
   "social-media-marketing": {
-    "heading": "Give the campaign a clear job to do.",
-    "intro": "A paid campaign works as a connected journey, from the first creative a person sees to the enquiry your team receives.",
+    "heading": "Human-led strategy. AI-assisted marketing.",
+    "intro": "Better advertising starts with understanding people. AI can help explore creative options and interpret patterns in campaign data. Our team reviews the findings and makes decisions around your business and brand.",
     "focus": [
       [
-        "A specific offer",
-        "Explain who the offer is for and why someone should take the next step."
+        "Audience research",
+        "Use customer questions, response patterns and business insights to decide who the campaign should reach."
       ],
       [
-        "A connected journey",
-        "Keep the promise consistent across the ad, destination page and follow-up."
+        "Creative strategy",
+        "Explore messages and formats, then review the facts, tone and offer before anything goes live."
       ],
       [
-        "Useful feedback",
-        "Review campaign data alongside feedback from the people handling enquiries."
+        "Performance review",
+        "Use campaign data and sales feedback to decide what to test, keep or change."
       ]
     ],
     "process": [
       [
-        "Define the campaign",
+        "Discover",
         "Clarify the audience, offer, service area, enquiry action and budget before choosing channels."
       ],
       [
-        "Prepare creative and tracking",
-        "Develop the agreed messages and formats, check destination pages and set up the required measurement."
+        "Plan and create",
+        "Develop the audience strategy, write the ad, and decide where someone lands after clicking."
       ],
       [
-        "Review and launch",
-        "Confirm creative, copy, spend and the follow-up process before approved campaigns go live."
+        "Launch",
+        "Configure agreed tracking and confirm creative, budget and follow-up before launching approved ads."
       ],
       [
-        "Learn from the response",
+        "Measure and improve",
         "Review the data and lead quality, then choose which audiences, messages or pages to test next."
       ]
     ],
-    "checkpoint": "We agree on management scope, ad spend, the offer and how your team will handle new enquiries."
+    "checkpoint": "From the first brief to the campaign review, you know what we’re testing and how we’ll decide what to improve.",
+    "processHeading": "A clear strategy. Continuous improvement.",
+    "processAction": "Discuss your campaign"
   },
   "social-media-management": {
     "heading": "A consistent presence with something to say.",

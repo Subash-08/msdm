@@ -69,12 +69,12 @@ export async function LatestInsights() {
   );
 }
 
-export function FrequentlyAsked({ items = faqs, service }) {
+export function FrequentlyAsked({ items = faqs, service, heading = 'Frequently asked questions' }) {
   return (
     <section className="closing-wrap closing-faq" id="faq" aria-labelledby="faq-title">
       <div className="faq-intro" data-stagger>
         <p className="closing-label" data-reveal="text">FAQ</p>
-        <h2 id="faq-title" data-reveal="text">Frequently asked questions</h2>
+        <h2 id="faq-title" data-reveal="text">{heading}</h2>
         <p data-reveal="text">What to expect before starting a project with MS Digital Media.</p>
         <aside className="faq-support" data-reveal="up">
           <span aria-hidden="true">↗</span>
@@ -95,25 +95,26 @@ export function FrequentlyAsked({ items = faqs, service }) {
   );
 }
 
-export function DiscoveryBanner({ service }) {
+export function DiscoveryBanner({ service, copy }) {
+  const paidSocial = service === 'social-media-marketing';
   return (
     <section className="discovery-banner" aria-labelledby="discovery-title">
       <div className="closing-wrap">
         <div className="discovery-copy" data-stagger>
-          <p className="discovery-label" data-reveal="text">{service === 'seo' ? 'Improve your search presence' : 'Start with a conversation'}</p>
-          <h2 id="discovery-title" data-reveal="text">{service === 'seo' ? 'Your customers are searching. Can they find you?' : <>Get found.<br /><em>Turn attention</em> into enquiries.</>}</h2>
-          <p data-reveal="text">{service === 'seo' ? 'Let’s review your current search presence and identify where improvements could help more customers find you.' : 'Tell us where you want to grow. We’ll help you choose a starting point across paid ads, SEO, content and your website.'}</p>
+          <p className="discovery-label" data-reveal="text">{copy?.label ?? (paidSocial ? 'Let’s plan your next campaign' : service === 'seo' ? 'Improve your search presence' : 'Start with a conversation')}</p>
+          <h2 id="discovery-title" data-reveal="text">{copy?.heading ?? (paidSocial ? 'Your next customer could be one campaign away.' : service === 'seo' ? 'Your customers are searching. Can they find you?' : <>Get found.<br /><em>Turn attention</em> into enquiries.</>)}</h2>
+          <p data-reveal="text">{copy?.description ?? (paidSocial ? 'Tell us what you want to achieve. We’ll discuss what to advertise, who to reach and how to measure the response.' : service === 'seo' ? 'Let’s review your current search presence and identify where improvements could help more customers find you.' : 'Tell us where you want to grow. We’ll help you choose a starting point across paid ads, SEO, content and your website.')}</p>
           <div className="discovery-actions" data-reveal="up">
             <a className="closing-button" href={service ? `/contact/?service=${service}#enquiry` : '/contact/'}>{company.discoveryCta} <span aria-hidden="true">↗</span></a>
-            {service === 'seo' && <a className="closing-button alternate" href={company.phoneHref}>{company.phone}</a>}
+            {(service === 'seo' || service === 'google-ads' || paidSocial) && <a className="closing-button alternate" href={company.phoneHref}>{company.phone}</a>}
             <a className="closing-button alternate" href={company.whatsapp} target="_blank" rel="noopener">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <ul className="discovery-benefits" data-stagger>
+        {!paidSocial && service !== 'google-ads' && <ul className="discovery-benefits" data-stagger>
           <li data-reveal="up"><strong>Clear priorities</strong><span>Know where to start.</span></li>
           <li data-reveal="up"><strong>Connected campaigns</strong><span>Bring ads, search and content together.</span></li>
           <li data-reveal="up"><strong>Measurable progress</strong><span>Review what leads to enquiries.</span></li>
-        </ul>
+        </ul>}
       </div>
     </section>
   );

@@ -1,46 +1,135 @@
-import { ServiceUseCases, ServicePreparation } from '../../../components/services/service-guides';
-import ServiceReview from '../../../components/services/service-review';
-import { ServiceScope, ConnectedServices } from '../../../components/services/service-map';
-import ServiceHero from '../../../components/services/service-hero';
 import { DiscoveryBanner, FrequentlyAsked } from '../../../components/home/closing-sections';
+import ServiceHero from '../../../components/services/service-hero';
+import ServiceSections from '../../../components/services/service-sections';
 import { pageMeta } from '../../../lib/seo';
+import '../../../styles/google-ads.css';
 
 export const metadata = pageMeta({
-  path: '/services/google-ads/', title: 'Google Ads Management in Chennai',
-  description: 'Manage Google Search Ads with MS Digital Media. Plan keywords and budgets, review search terms and landing pages, and track the enquiries that fit your business.',
+  path: '/services/google-ads/',
+  title: 'Google Ads Management Company in Chennai',
+  description: 'Reach customers with Google Ads management in Chennai. MS Digital Media plans Search campaigns, tracks conversions and reviews performance with your team.',
   image: '/services/seo.webp',
   alt: 'Illustration of local search results on a laptop',
+  imageWidth: 1536,
+  imageHeight: 1024,
 });
 
-const questions = [
-  ['Can you take over an existing Google Ads account?', 'We can review your current account and discuss taking over management. Keep ownership and grant access through Google Ads permissions.'],
-  ['Is ad spend included in the management fee?', 'We discuss the management scope and the budget paid to Google separately before work starts.'],
-  ['Do I need a new landing page?', 'We review the existing page against what the ad promises and what customers need to do next. A new page may be useful if the current page serves a different purpose.'],
-  ['Which Google Ads campaigns do you manage?', 'This service focuses on Google Search campaigns for people actively searching for your products or services. We agree on the account scope before setup.'],
-  ['How do we check whether ads lead to enquiries?', 'We agree on which actions to track, such as calls or completed forms, and review how they are recorded. Your team’s follow-up helps distinguish relevant enquiries from the total number of tracked actions.'],
+const capabilities = [
+  ['Keyword & Market Research', 'Identify the terms customers use when they are ready to compare products, book a service or make an enquiry.'],
+  ['Campaign Strategy & Management', 'Plan and manage Google Search campaigns around your products, services, locations and budget.'],
+  ['Ad Copy & Landing Page Review', 'Match each ad to a page that explains the offer and gives visitors a clear next step.'],
+  ['Tracking & Optimisation', 'Review actual search terms, bids, recorded conversions and campaign costs to decide what to adjust.'],
 ];
+
+const objectives = ['Relevant traffic', 'Lead generation', 'Sales and bookings', 'Customer acquisition'];
+
+const formats = [
+  ['Google Search Ads', 'Show ads in search results when people look for relevant products or services. This is the focus of our Google Ads management.'],
+  ['Google Shopping Ads', 'Show product listings to shoppers comparing items and prices.'],
+  ['Display & YouTube Ads', 'Reach people with visual and video ads as they browse websites or watch videos.'],
+  ['Performance Max', 'Use a goal-based campaign to reach people across Google channels with AI-supported optimisation.'],
+];
+
+const measurements = [
+  ['Search Relevance', 'Compare campaign keywords with the actual searches that triggered ads.'],
+  ['Customer Response', 'Review clicks, calls and other actions recorded as conversions.'],
+  ['Conversion Quality', 'Use your team’s feedback to see which enquiries fit your business and which resulted in sales or bookings.'],
+  ['Budget Efficiency', 'Track cost per click and cost per conversion. Review return on ad spend where revenue can be measured.'],
+];
+
+const questions = [
+  ['How do I choose a Google Ads agency in Chennai?', 'Ask how the agency researches search terms, sets conversion goals and reports spending. Look for relevant Google Ads evidence and make sure your business keeps access to its account.'],
+  ['How much does Google Ads management cost in Chennai?', 'The fee depends on the campaign scope, locations and tracking requirements. We discuss the management fee and the ad budget paid to Google separately.'],
+  ['Can you manage my existing Google Ads account?', 'We can review your existing Search campaigns and discuss taking over management. Your business keeps ownership and can grant access through Google Ads permissions.'],
+  ['How is AI used in Google Ads campaigns?', 'Google Smart Bidding can adjust bids in each auction to optimise for conversions or conversion value. The strategy depends on the goal and whether tracking reliably captures the actions you value.'],
+  ['Do I need a new landing page for Google Ads?', 'An existing page can work if it matches the ad, explains the offer and gives customers a clear next step. We review the page before recommending changes.'],
+  ['What is the difference between Google Ads and SEO?', 'Google Search Ads pay for placement in search results. SEO improves how people find your site through organic search. The two can support different parts of the same search strategy.'],
+  ['How are ChatGPT Ads different from Google Ads?', 'ChatGPT Ads are sponsored placements in ChatGPT. Google Search Ads appear in Google search results. Each runs through its own advertising platform.'],
+];
+
+const approachImage = {
+  src: '/studio-photo.webp',
+  alt: 'Laptop and printed materials on a worktable',
+  width: 1280,
+  height: 853,
+};
+
+const discoveryCopy = {
+  label: 'Let’s plan your next campaign',
+  heading: 'Your Customers Are Searching. Let’s Help Them Find You.',
+  description: 'Tell us about your business, your target customers and your advertising goals. We’ll discuss where to start and what to measure.',
+};
+
+function AdsCards({ items }) {
+  return <div className="mp-grid google-ads-grid" data-stagger>
+    {items.map(([title, description]) => <article className="mp-card" key={title} data-reveal="up">
+      <h3>{title}</h3>
+      <p>{description}</p>
+    </article>)}
+  </div>;
+}
+
+function CampaignPerformance() {
+  return <section className="service-project" aria-labelledby="google-ads-performance">
+    <div className="story-container google-ads-copy">
+      <p className="service-section-label">Performance that matters</p>
+      <h2 id="google-ads-performance">Understand What Your Advertising Delivers.</h2>
+      <p>We review campaign activity alongside customer actions, lead quality and the cost of reaching your goals.</p>
+      <AdsCards items={measurements} />
+    </div>
+  </section>;
+}
 
 export default function Page() {
   return <>
     <ServiceHero slug="google-ads" />
-    <section className="wrap mp-body" id="service-details" aria-labelledby="search-ads-scope">
-      <h2 id="search-ads-scope" className="mp-section-title">What Google Ads management covers</h2>
-      <div className="mp-grid" data-stagger>
-        <article className="mp-card" data-reveal="up"><h3>Compare keywords with actual searches</h3><p>We organise keywords around your services and locations. Once the campaign runs, we review the terms people actually searched for. For example, a service provider might exclude job searches if the campaign is only for customer enquiries.</p></article>
-        <article className="mp-card" data-reveal="up"><h3>Connect each ad to the right page</h3><p>Match the ad to a page that explains the offer and gives visitors a clear way to enquire.</p></article>
-        <article className="mp-card" data-reveal="up"><h3>Review enquiries alongside costs</h3><p>Review search terms and recorded actions, then use sales feedback to decide what to adjust.</p></article>
+    <section className="wrap mp-body google-ads-copy" id="service-details" aria-labelledby="google-ads-services">
+      <p className="service-section-label">Our Google Ads services</p>
+      <h2 id="google-ads-services" className="mp-section-title">Make Your Advertising Budget Work Smarter.</h2>
+      <p>As a Google Ads agency in Chennai, we build Search campaigns around your business goals, how customers search and what you can spend.</p>
+      <AdsCards items={capabilities} />
+      <div className="google-ads-objectives">
+        <h3>Campaign objectives</h3>
+        <ul>{objectives.map(objective => <li key={objective}>{objective}</li>)}</ul>
       </div>
     </section>
-    <section className="service-project google-ads-example" id="office-catering-example"><div className="story-container service-project-layout">
-      <div className="service-project-copy" data-stagger><p className="service-section-label" data-reveal="text">Illustrative example</p><h2 data-reveal="text">Find businesses looking for office catering.</h2><p data-reveal="text">A Chennai caterer could focus on office lunch searches, send visitors to a page about that service and ask for date, location and headcount. Job-related queries could be reviewed for exclusion.</p></div>
-      <img src="/services/catering-buffet.webp" alt="Rice and other dishes served in stainless-steel buffet trays" width="1120" height="1493" loading="lazy" decoding="async" />
-    </div></section>
-    <ServiceUseCases slug="google-ads" />
-    <ServiceScope slug="google-ads" />
-    <ServiceReview slug="google-ads" />
-    <ServicePreparation slug="google-ads" />
-    <ConnectedServices slug="google-ads" />
-    <FrequentlyAsked items={questions} service="google-ads" />
-    <DiscoveryBanner service="google-ads" />
+
+    <section className="service-project" aria-labelledby="google-ads-formats">
+      <div className="story-container google-ads-copy">
+        <p className="service-section-label">The right campaign for your business</p>
+        <h2 id="google-ads-formats">Different Goals. Different Advertising Opportunities.</h2>
+        <p>Google offers several campaign formats for different stages of a customer’s search and buying journey.</p>
+        <AdsCards items={formats} />
+        <a className="service-method-link" href="https://support.google.com/google-ads/answer/2567043">Explore campaign types in Google Ads Help</a>
+      </div>
+    </section>
+
+    <ServiceSections
+      slug="google-ads"
+      approachOnly
+      approachImage={approachImage}
+      approachNote={<p className="google-ads-approach-note">Technology supports our decisions. Business understanding guides our strategy. <a href="https://support.google.com/google-ads/answer/7065882">Read how Google Smart Bidding works.</a></p>}
+      betweenApproachAndProcess={<CampaignPerformance />}
+    />
+
+    <section className="service-project" aria-labelledby="google-ads-emerging">
+      <div className="story-container google-ads-copy">
+        <p className="service-section-label">The evolving advertising landscape</p>
+        <h2 id="google-ads-emerging">Beyond Search. Into Conversations.</h2>
+        <p>Customers research and compare options in search results and AI conversations. Each gives advertisers a different way to reach them.</p>
+        <AdsCards items={[
+          ['Google Ads', 'An established advertising platform for reaching customers in search results and across other Google channels.'],
+          ['ChatGPT Ads', 'An emerging advertising opportunity within ChatGPT. OpenAI lists India for self-service Ads Manager access.'],
+        ]} />
+        <a className="service-method-link" href="https://help.openai.com/en/articles/20001245-ads-manager-availability-by-country">Check OpenAI Ads Manager availability</a>
+        <nav className="google-ads-related" aria-label="Related services">
+          <a href="/services/seo/">SEO <span>Build long-term organic search visibility</span></a>
+          <a href="/services/social-media-marketing/">Social Media Marketing <span>Reach audiences through Facebook and Instagram advertising</span></a>
+        </nav>
+      </div>
+    </section>
+
+    <FrequentlyAsked items={questions} service="google-ads" heading="Your Questions, Answered." />
+    <DiscoveryBanner service="google-ads" copy={discoveryCopy} />
   </>;
 }
