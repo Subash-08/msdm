@@ -15,7 +15,7 @@ function SectionHeading({ id, label, children }) {
   </header>;
 }
 
-const logos = clientLogos.filter(item => item.published && item.name && item.image && item.width > 0 && item.height > 0);
+const logos = clientLogos.filter(item => item.published && item.name && (item.textOnly || (item.image && item.width > 0 && item.height > 0)));
 
 export function ClientLogos() {
   if (!logos.length) return null;
@@ -29,8 +29,10 @@ export function ClientLogos() {
         <div className="hp-logo-track">
           {[false, ...(logos.length >= 8 ? [true] : [])].map(duplicate =>
             <ul className="hp-logos" key={String(duplicate)} aria-hidden={duplicate || undefined}>
-              {logos.map(logo => <li key={logo.name}>
-                <img src={logo.image} alt={duplicate ? '' : logo.name} width={logo.width} height={logo.height} loading="lazy" />
+              {logos.map(logo => <li key={logo.name} data-logo-fit={logo.fit}>
+                {logo.textOnly
+                  ? <span className="hp-client-wordmark">{logo.name}</span>
+                  : <img src={logo.image} alt={duplicate ? '' : logo.name} width={logo.width} height={logo.height} loading="lazy" />}
               </li>)}
             </ul>
           )}

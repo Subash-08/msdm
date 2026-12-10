@@ -12,6 +12,7 @@
 .hp-about-visual { position: relative; min-width: 0; }
 .hp-about-photo { overflow: hidden; aspect-ratio: 10 / 7; border-radius: 28px 8px 100px 28px; }
 .hp-about-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+.hp-client-wordmark { display: block; max-width: 11ch; color: var(--ink); font: 700 1.1rem/1.2 var(--font-display); text-align: center; }
 .hp-location { display: flex; gap: 13px; align-items: center; position: absolute; left: 14px; bottom: 0; background: var(--ink); color: var(--paper); padding: 13px 18px; border-radius: 12px; }
 .hp-location span { display: block; color: #e5ccc0; font-size: 13px; margin-top: 5px; }
 .hp-team, .hp-credentials { grid-column: 1 / -1; }
@@ -97,7 +98,9 @@
 .hp-logo-viewport { order: -1; }
 .hp-logos { list-style: none; margin: 0; padding: 12px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 112px), 1fr)); gap: 12px; }
 .hp-logos li { display: grid; place-items: center; min-height: 90px; padding: 8px; }
-.hp-logos img { display: block; width: min(100%, 120px); height: clamp(70px, 7vw, 120px); object-fit: contain; }
+.hp-logos img { display: block; width: min(100%, var(--client-art-width, 120px)); height: clamp(70px, 7vw, 120px); object-fit: contain; }
+.hp-logos [data-logo-fit="wide"] { --client-art-width: 144px; }
+.hp-logos [data-logo-fit="compact"] { --client-art-width: 96px; }
 .hp-logo-track .hp-logos[aria-hidden=true] { display: none; }
 
 .hp-facts {
@@ -190,7 +193,9 @@
 @media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
   .hp-logo-display.hp-logo-motion { width: 94%; }
   .hp-logo-motion .hp-logos li { width: 184px; min-height: 148px; padding: 12px; flex-shrink: 0; }
-  .hp-logo-motion .hp-logos img { width: 144px; height: 120px; max-width: 100%; object-fit: contain; }
+  .hp-logo-motion .hp-logos img { width: min(100%, var(--client-art-width, 144px)); height: 120px; }
+  .hp-logo-motion .hp-logos [data-logo-fit="wide"] { --client-art-width: 158px; }
+  .hp-logo-motion .hp-logos [data-logo-fit="compact"] { --client-art-width: 112px; }
   .hp-logo-motion .hp-logo-viewport { mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent); }
 }
 
