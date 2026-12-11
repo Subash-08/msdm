@@ -1,18 +1,27 @@
 .paid-social-services .mp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 24px; }
 .paid-social-services .mp-section-title { margin-bottom: 18px; }
-.paid-social-work { scroll-margin-top: 110px; }
-.paid-social-case { margin-top: 30px; }
-.paid-social-case .service-project-image { margin-bottom: 12px; }
-.paid-social-case h3, .paid-social-measurement h3 { margin: 0 0 10px; }
-.paid-social-figures { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 20px 0; }
-.paid-social-figures > div { display: flex; flex-direction: column-reverse; max-width: 14ch; }
-.paid-social-figures dd { margin: 0; color: var(--accent); font: 700 1.7rem/1.15 var(--font-display); }
+.paid-social-measurement h3 { margin: 0 0 10px; }
+.paid-social-campaigns { display: grid; gap: 16px; }
+.paid-social-campaigns .paid-social-campaign { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.45fr); gap: clamp(20px, 4vw, 60px); }
+.paid-social-campaign-copy .story-context-link { display: inline-block; margin-top: 16px; }
+.paid-social-campaign-evidence { min-width: 0; }
+.paid-social-campaign-evidence .service-proof-image { margin: 0; }
+.paid-social-campaign-evidence .service-proof-image > span { border-top: 1px solid var(--line); }
+.paid-social-figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 16px; margin: 16px 0 0; }
+.paid-social-figures > div { display: flex; flex-direction: column-reverse; }
+.paid-social-figures > div + div { border-inline-start: 1px solid var(--line); padding-inline-start: 12px; }
+.paid-social-figures dd { margin: 0; color: var(--accent); font: 700 clamp(1.15rem, 2.4vw, 1.7rem)/1.15 var(--font-display); }
 .paid-social-figures dt { color: var(--muted); font-size: .875rem; }
-.paid-social-source { color: var(--muted); font-size: .875rem; }
+.paid-social-screenshots { padding-block: clamp(52px, 6vw, 88px); background: var(--paper); }
+.paid-social-screenshot-list { display: grid; gap: clamp(20px, 4vw, 40px); max-width: 1060px; }
+.paid-social-screenshot { margin: 0; scroll-margin-top: 110px; }
+.paid-social-screenshot figcaption { max-width: 68ch; }
+.paid-social-screenshot .service-proof-image > span { border-top: 1px solid var(--line); }
 .paid-social-measurement { padding-top: 18px; margin-top: 24px; border-top: 1px solid var(--line); }
 .paid-social-measurement ul { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; padding: 0; list-style: none; }
 .paid-social-measurement li { font-size: .9rem; }
 .discovery-banner:has(.discovery-copy:only-child) .closing-wrap { grid-template-columns: minmax(0, 1fr); }
 @media (max-width: 700px) {
   .paid-social-services .mp-grid { grid-template-columns: 1fr; }
+  .paid-social-campaigns .paid-social-campaign { grid-template-columns: 1fr; }
 }

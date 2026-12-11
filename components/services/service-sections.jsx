@@ -12,7 +12,7 @@ const serviceGuides = {
   },
 };
 
-export default async function ServiceSections({ slug, approachOnly = false, approachImage, approachVisual, approachNote, betweenApproachAndProcess, processNote }) {
+export default async function ServiceSections({ slug, approachOnly = false, approachImage, approachVisual, approachCaption, approachNote, betweenApproachAndProcess, processNote }) {
   const plan = servicePlans[slug];
   const guide = serviceGuides[slug];
   const [studies, articles] = await Promise.all([
@@ -46,6 +46,7 @@ export default async function ServiceSections({ slug, approachOnly = false, appr
               : approachOnly
                 ? <img src="/services/social-campaign-team.webp" alt="People reviewing printed charts together around a laptop" width="1280" height="853" loading="lazy" decoding="async" />
                 : <img src={`/services/${slug}.webp`} alt="" width="1536" height="1024" loading="lazy" />}
+            {approachCaption && <figcaption>{approachCaption}</figcaption>}
           </figure>}
         </div>
       </section>

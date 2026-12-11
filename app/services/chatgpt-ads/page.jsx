@@ -77,11 +77,11 @@ export default function Page() {
       </div>
     </section>
     <ServiceSections slug={slug} approachOnly approachImage={{
-      src: '/services/chatgpt-ads-planning.webp',
-      alt: 'A hand arranging paper cards to plan a campaign',
-      width: 900,
-      height: 1200,
-    }} />
+      src: '/services/chatgpt-conversation-approach.webp',
+      alt: 'Illustrative ChatGPT conversation about comparing interior designers in Chennai',
+      width: 1312,
+      height: 1199,
+    }} approachCaption="Illustration of a customer researching options in ChatGPT." />
     <nav className="story-container chatgpt-ads-related" aria-label="Related services">
       <Link href="/services/seo/#aeo">SEO, AEO &amp; GEO <span aria-hidden="true">↗</span></Link>
       <Link href="/services/web-development/">Website and Landing Page Development <span aria-hidden="true">↗</span></Link>

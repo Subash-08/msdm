@@ -3,7 +3,8 @@ import ServiceSections from '../../../components/services/service-sections';
 import ServiceHero from '../../../components/services/service-hero';
 import { DiscoveryBanner, FrequentlyAsked } from '../../../components/home/closing-sections';
 import { serviceFaqs } from '../../../content/faqs';
-import { SeoServices, SearchEvolution, SearchMeasurement, SeoRelatedServices } from '../../../components/services/seo-discovery';
+import { SeoServices, SearchEvolution, SeoProof, SeoRelatedServices } from '../../../components/services/seo-discovery';
+import '../../../styles/service-proof.css';
 export const metadata = pageMeta({
   path: '/services/seo/',
   title: 'SEO Company in Chennai',
@@ -20,7 +21,7 @@ export default function Page() {
         <SeoServices />
         <SearchEvolution />
         <ServiceSections slug="seo" />
-        <SearchMeasurement />
+        <SeoProof />
         <SeoRelatedServices />
         <FrequentlyAsked items={serviceFaqs.seo} service="seo" />
       </div>

@@ -15,6 +15,8 @@
 .service-focus-image { position: relative; margin: 0; padding: clamp(12px, 2vw, 24px) 0 0 clamp(12px, 2vw, 24px); }
 .service-focus-image::before { position: absolute; content: ''; inset: 0 12% 12% 0; border: 1px solid var(--lime); }
 .service-focus-image img { position: relative; display: block; width: 100%; aspect-ratio: 3 / 4; height: auto; object-fit: cover; object-position: 70% center; }
+.service-focus-image:has(figcaption) img { aspect-ratio: auto; }
+.service-focus-image figcaption { position: relative; margin-top: 10px; color: #cdbdb5; font-size: .875rem; }
 .service-method { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(35px, 6vw, 100px); padding-block: clamp(55px, 7.5vw, 115px); align-items: start; }
 .service-method-intro { position: sticky; top: 120px; }
 .service-method-intro > p:not(.service-section-label) { font-size: 17px; line-height: 1.7; color: var(--muted); }

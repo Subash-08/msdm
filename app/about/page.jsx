@@ -34,14 +34,42 @@ export default function Page() {
 
       <section className="story-container about-founder" id="our-founder" aria-labelledby="founder-title">
         <figure className="about-founder-portrait" data-reveal="image"><img src="/msdm-founder-home.webp" alt="Malathy M Suresh, founder of MS Digital Media" width="716" height="1600" loading="lazy" decoding="async" /><figcaption>Malathy M Suresh<span>Founder · MS Digital Media</span></figcaption></figure>
-        <div className="about-founder-copy" data-stagger><p className="story-kicker" data-reveal="text">Meet our founder</p><h2 id="founder-title" data-reveal="text">Malathy M Suresh</h2><p className="about-founder-role" data-reveal="text">Founder, MS Digital Media</p><div className="about-founder-experience" data-reveal="up"><strong>20+ Years</strong><span>Professional experience</span></div><p data-reveal="text">With over two decades of professional experience across customer service, human resources and entrepreneurship, Malathy brings a people-first perspective to digital marketing.</p><p data-reveal="text">Her diverse professional background shapes MSDM’s approach to understanding customers, building business relationships and developing meaningful marketing strategies.</p><ul className="about-founder-background" aria-label="Professional background" data-reveal="up"><li>Customer service</li><li>Human resources</li><li>Entrepreneurship</li></ul></div>
+        <div className="about-founder-copy" data-stagger>
+          <p className="story-kicker" data-reveal="text">Meet our founder</p>
+          <h2 id="founder-title" data-reveal="text">Malathy M Suresh</h2>
+          <p className="about-founder-role" data-reveal="text">Founder, MS Digital Media</p>
+          <div className="about-founder-experience" data-reveal="up"><strong>20+ Years</strong><span>Professional experience</span></div>
+          <p data-reveal="text">With over two decades of professional experience across customer service, human resources and entrepreneurship, Malathy brings a people-first perspective to digital marketing.</p>
+          <p data-reveal="text">Her diverse professional background shapes MSDM’s approach to understanding customers, building business relationships and developing meaningful marketing strategies.</p>
+          <ul className="about-founder-background" aria-label="Professional background" data-reveal="up"><li>Customer service</li><li>Human resources</li><li>Entrepreneurship</li></ul>
+          <a className="about-founder-social" href={company.founderInstagram} data-reveal="up">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
+            <span>Malathy on Instagram</span>
+          </a>
+        </div>
       </section>
 
       <section className="about-purpose" aria-labelledby="purpose-title"><div className="story-container"><header data-stagger><p className="story-kicker" data-reveal="text">Our vision &amp; mission</p><h2 id="purpose-title" data-reveal="text">A Shared Direction.<br />A Purposeful Ambition.</h2></header><div className="about-purpose-grid" data-stagger><article data-reveal="up"><span aria-hidden="true">↗</span><h3>Our Vision</h3><p>To become a trusted digital marketing partner for businesses across industries, helping them build stronger brands and achieve sustainable growth in an evolving digital world.</p></article><article data-reveal="up"><span aria-hidden="true">◎</span><h3>Our Mission</h3><p>To deliver purposeful digital marketing by combining business insights, creativity, technology and performance data to create measurable value for our clients.</p></article></div></div></section>
 
       <section className="about-approach" id="our-approach" aria-labelledby="approach-title"><div className="story-container about-approach-layout"><div className="about-approach-heading" data-stagger><p className="story-kicker" data-reveal="text">Our core values</p><h2 id="approach-title" data-reveal="text">The principles behind everything we do.</h2><p data-reveal="text">Our commitments to the people and businesses we work with.</p></div><div className="about-principles" data-stagger>{principles.map(([title, detail], index) => <details key={title} name="about-principles" open={index === 0} data-reveal="up"><summary><h3>{title}</h3><span aria-hidden="true">+</span></summary><p>{detail}</p></details>)}</div></div></section>
 
-      <section className="story-container about-people" aria-labelledby="people-title"><div className="about-people-image" data-reveal="image"><img src="/studio-photo.webp" alt="A general workspace with a laptop and planning materials" width="1280" height="853" loading="lazy" /><span>Ideas into meaningful work.</span></div><div data-stagger><p className="story-kicker" data-reveal="text">Our people</p><h2 id="people-title" data-reveal="text">Different expertise.<br />One shared purpose.</h2><p data-reveal="text">Strategy, creativity, technology and performance come together at MSDM.</p><p data-reveal="text">We bring these capabilities together to develop marketing solutions that reflect the needs of your business and your customers.</p><div className="about-people-disciplines" aria-label="Our capabilities" data-reveal="up"><span>Strategy</span><span>Creativity</span><span>Technology</span><span>Performance</span></div></div></section>
+      <section className="story-container about-people" aria-labelledby="people-title">
+        <figure className="about-people-image" data-reveal="image">
+          <img src="/about-people-workspace.webp" alt="A laptop with a marketing dashboard beside a strategy notebook and digital growth plan" width="1536" height="1024" loading="lazy" />
+          <figcaption>Illustration with sample figures</figcaption>
+        </figure>
+        <div data-stagger>
+          <p className="story-kicker" data-reveal="text">Our people</p>
+          <h2 id="people-title" data-reveal="text">Different expertise.<br />One shared purpose.</h2>
+          <p data-reveal="text">Strategy, creativity, technology and performance come together at MSDM.</p>
+          <p data-reveal="text">We bring these capabilities together to develop marketing solutions that reflect the needs of your business and your customers.</p>
+          <div className="about-people-disciplines" aria-label="Our capabilities" data-reveal="up"><span>Strategy</span><span>Creativity</span><span>Technology</span><span>Performance</span></div>
+        </div>
+      </section>
 
       <section className="story-container about-location" aria-labelledby="location-title">
         <div className="about-location-art" aria-hidden="true" data-reveal="image"><div className="about-location-rings" /><span className="about-location-dot" /><p>Chennai<span>Working across India</span></p></div>

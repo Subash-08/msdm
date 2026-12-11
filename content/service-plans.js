@@ -59,7 +59,7 @@ export const servicePlans = {
       ],
       [
         "Measure & Improve",
-        "Check organic visibility, website visits and agreed customer actions to set the next priorities."
+        "Review search queries, impressions, clicks and organic visits. Where tracking is available, review Google Business Profile interactions, calls and forms, and compare confirmed bookings or sales against your records."
       ]
     ],
     "checkpoint": "We connect research and implementation with ongoing performance reviews.",
@@ -68,19 +68,19 @@ export const servicePlans = {
   },
   "social-media-marketing": {
     "heading": "Human-led strategy. AI-assisted marketing.",
-    "intro": "Better advertising starts with understanding people. AI can help explore creative options and interpret patterns in campaign data. Our team reviews the findings and makes decisions around your business and brand.",
+    "intro": "We combine human understanding, creative thinking and AI-assisted insights to make smarter advertising decisions for your business.",
     "focus": [
       [
-        "Audience research",
-        "Use customer questions, response patterns and business insights to decide who the campaign should reach."
+        "Audience Research",
+        "Understand customer behaviour and identify the right audiences for your campaigns."
       ],
       [
-        "Creative strategy",
-        "Explore messages and formats, then review the facts, tone and offer before anything goes live."
+        "Creative Strategy",
+        "Develop relevant messages and creative variations that encourage customer action."
       ],
       [
-        "Performance review",
-        "Use campaign data and sales feedback to decide what to test, keep or change."
+        "Performance Optimisation",
+        "Use campaign data and customer feedback to continuously improve advertising performance."
       ]
     ],
     "process": [
@@ -98,7 +98,7 @@ export const servicePlans = {
       ],
       [
         "Measure and improve",
-        "Review the data and lead quality, then choose which audiences, messages or pages to test next."
+        "Review reach, engagement, customer responses and cost per result. Where tracking supports it, review conversions and return on ad spend, then use lead quality and sales feedback to decide what to test next."
       ]
     ],
     "checkpoint": "From the first brief to the campaign review, you know what we’re testing and how we’ll decide what to improve.",

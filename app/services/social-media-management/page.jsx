@@ -39,10 +39,10 @@ const questions = [
 ];
 
 const approachImage = {
-  src: '/studio-photo.webp',
-  alt: 'Laptop and printed materials on a worktable',
-  width: 1280,
-  height: 853,
+  src: '/services/social-media-management-approach.webp',
+  alt: 'Content planning desk with a post design, a reels recording setup and a content calendar',
+  width: 1278,
+  height: 1230,
 };
 
 const discoveryCopy = {
@@ -75,6 +75,7 @@ export default function Page() {
       slug={slug}
       approachOnly
       approachImage={approachImage}
+      approachCaption="Illustrative content planning and production setup."
       approachNote={<p>Technology supports our creativity. Your brand’s identity guides every piece of content.</p>}
       processNote={<div className="organic-social-measurement">
         <h3>What we measure</h3>

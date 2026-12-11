@@ -34,7 +34,7 @@ const formats = [
 const measurements = [
   ['Search Relevance', 'Compare campaign keywords with the actual searches that triggered ads.'],
   ['Customer Response', 'Review clicks, calls and other actions recorded as conversions.'],
-  ['Conversion Quality', 'Use your team’s feedback to see which enquiries fit your business and which resulted in sales or bookings.'],
+  ['Enquiry Quality', 'Use your team’s feedback to see which enquiries fit your business and which resulted in sales or bookings.'],
   ['Budget Efficiency', 'Track cost per click and cost per conversion. Review return on ad spend where revenue can be measured.'],
 ];
 
@@ -49,10 +49,10 @@ const questions = [
 ];
 
 const approachImage = {
-  src: '/studio-photo.webp',
-  alt: 'Laptop and printed materials on a worktable',
-  width: 1280,
-  height: 853,
+  src: '/services/google-ads-approach.webp',
+  alt: 'Example Google Ads dashboard beside a campaign planning checklist',
+  width: 1312,
+  height: 1199,
 };
 
 const discoveryCopy = {
@@ -73,9 +73,9 @@ function AdsCards({ items }) {
 function CampaignPerformance() {
   return <section className="service-project" aria-labelledby="google-ads-performance">
     <div className="story-container google-ads-copy">
-      <p className="service-section-label">Performance that matters</p>
-      <h2 id="google-ads-performance">Understand What Your Advertising Delivers.</h2>
-      <p>We review campaign activity alongside customer actions, lead quality and the cost of reaching your goals.</p>
+      <p className="service-section-label">What We Measure</p>
+      <h2 id="google-ads-performance">Make Every Advertising Rupee Count.</h2>
+      <p>Understand where your advertising budget goes, how customers respond and what you can improve.</p>
       <AdsCards items={measurements} />
     </div>
   </section>;
@@ -95,6 +95,8 @@ export default function Page() {
       </div>
     </section>
 
+    <CampaignPerformance />
+
     <section className="service-project" aria-labelledby="google-ads-formats">
       <div className="story-container google-ads-copy">
         <p className="service-section-label">The right campaign for your business</p>
@@ -109,8 +111,8 @@ export default function Page() {
       slug="google-ads"
       approachOnly
       approachImage={approachImage}
+      approachCaption="Illustrative Google Ads dashboard with sample figures."
       approachNote={<p className="google-ads-approach-note">Technology supports our decisions. Business understanding guides our strategy. <a href="https://support.google.com/google-ads/answer/7065882">Read how Google Smart Bidding works.</a></p>}
-      betweenApproachAndProcess={<CampaignPerformance />}
     />
 
     <section className="service-project" aria-labelledby="google-ads-emerging">

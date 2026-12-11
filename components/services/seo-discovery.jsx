@@ -32,28 +32,39 @@ export function SearchEvolution() {
   </div></section>;
 }
 
-const measurements = [
-  ['Search visibility', 'Impressions, clicks and the queries that lead people to your pages.'],
-  ['Organic traffic', 'Visits from search and the pages where those visits begin.'],
-  ['Local search presence', 'Google Business Profile visibility and interactions, where applicable.'],
-  ['Customer actions', 'Calls, forms and other agreed actions, with confirmed bookings or sales checked against your records when available.'],
+const searchCaptures = [
+  { type: 'Organic Search Visibility', query: 'brahmin wedding caterers in chennai', date: '4 November 2026', dateTime: '2026-11-04',
+    summary: 'Suvee Wedding Caterers’ website appeared in the organic results for this search.',
+    image: '/services/seo-suvee-organic.webp', height: 896 },
+  { type: 'Local Search Visibility', query: 'brahmin wedding caterer in chennai', date: '9 October 2026', dateTime: '2026-10-09',
+    summary: 'Suvee Wedding Caterers appeared in the local business listings within Google Search.',
+    image: '/services/seo-suvee-local.webp', height: 838 },
 ];
 
-export function SearchMeasurement() {
+export function SeoProof() {
   return (
-    <section className="seo-services" aria-labelledby="seo-measurement-title">
-      <div className="story-container seo-services-layout">
-        <header data-stagger>
-          <p className="service-section-label" data-reveal="text">SEO in action</p>
-          <h2 id="seo-measurement-title" data-reveal="text">What we measure</h2>
-          <p data-reveal="text">We review how people find your business and what they do next. The measures depend on your goals, available data and tracking setup.</p>
-          <Link className="service-method-link" href="/contact/?service=seo#enquiry">Discuss your SEO goals ↗</Link>
+    <section className="service-project service-proof" id="seo-in-action" aria-labelledby="seo-proof-title">
+      <div className="story-container">
+        <header className="service-proof-header">
+          <p className="service-section-label">SEO in action</p>
+          <h2 id="seo-proof-title">Be Visible Where Customers Search.</h2>
+          <p>See examples of how customers could find Suvee Wedding Caterers through organic results and local listings on Google.</p>
         </header>
-        <dl className="seo-service-grid seo-measurement-grid" data-stagger>
-          {measurements.map(([title, detail]) => (
-            <div key={title} data-reveal="up"><dt>{title}</dt><dd>{detail}</dd></div>
+        <div className="service-proof-grid">
+          {searchCaptures.map(capture => (
+            <article className="service-proof-card" key={capture.type}>
+              <h3>{capture.type}</h3>
+              <p>{capture.summary}</p>
+              <p className="service-proof-caption">Search query · “{capture.query}”</p>
+              <a className="service-proof-image" href={capture.image} aria-label={`View full-size Google screenshot for ${capture.type}`}>
+                <img src={capture.image} alt={`Google Search results for “${capture.query}” showing Suvee Wedding Caterers`}
+                  width="1280" height={capture.height} loading="lazy" decoding="async" />
+              </a>
+              <p className="service-proof-caption">Captured <time dateTime={capture.dateTime}>{capture.date}</time></p>
+            </article>
           ))}
-        </dl>
+        </div>
+        <p className="service-proof-note">Source: Google Search screenshots. Results reflect the searches at the time of capture and can vary by location and date.</p>
       </div>
     </section>
   );
