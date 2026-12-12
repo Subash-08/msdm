@@ -36,7 +36,7 @@ export default async function Page({ params }) {
         <h1>{study.title}</h1><p className="story-deck">{study.description}</p>
         <dl className="case-facts"><div><dt>Business</dt><dd>{study.name}</dd></div><div><dt>Scope</dt><dd>{study.scope}</dd></div><div><dt>Objective</dt><dd>{study.goal}</dd></div><div><dt>Project status</dt><dd>{study.sample ? "Fictional demonstration" : "Client project"}</dd></div></dl>
       </header>
-      <figure className={'case-cover story-container' + (study.evidenceImage ? ' case-cover-evidence' : '')} data-reveal="image"><img src={study.image} alt={study.alt} width={study.imageWidth || 640} height={study.imageHeight || 480} fetchPriority="high" />{study.sample && <figcaption>Illustrative imagery for a fictional project brief.</figcaption>}</figure>
+      <figure className={'case-cover story-container' + (study.evidenceImage ? ' case-cover-evidence' : '')} data-reveal="image"><img src={study.image} alt={study.alt} width={study.imageWidth || 640} height={study.imageHeight || 480} fetchPriority="high" /></figure>
       <div className="story-container case-narrative">
         <aside className="story-contents"><nav aria-label="Case study contents"><p>Inside this project</p><a href="#challenge">The challenge</a><a href="#approach">Our approach</a><a href="#deliverables">{study.sample ? "The proposed work" : "The work"}</a><a href="#review">{study.sample ? "How we would measure it" : "Results"}</a></nav></aside>
         <div className="case-chapters">
@@ -46,7 +46,6 @@ export default async function Page({ params }) {
           <section id="review" data-stagger>
             <h2 data-reveal="text">{study.sample ? 'How we would measure it' : 'Results'}</h2>
             <p data-reveal="text">{study.review}</p>
-            {study.sample && <p className="sample-note">Illustrative project and measurement plan.</p>}
             {service && !study.sample && <p>See what’s included in <Link className="story-context-link" href={`/services/${service.slug}/`}>{service.title}</Link>.</p>}
             <Link className="story-action" href={contactHref}>{company.discoveryCta}<span aria-hidden="true">↗</span></Link>
           </section>

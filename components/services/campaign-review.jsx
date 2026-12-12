@@ -29,7 +29,7 @@ export default function CampaignReview() {
             <strong>Paid social review</strong>
             <div className="showcase-bars" aria-hidden="true"><i /><i /><i /><i /></div>
             <span>Measure · Learn · Refine</span>
-            <small>Illustrative review</small>
+            <small>Review</small>
           </div>
         </div>
 

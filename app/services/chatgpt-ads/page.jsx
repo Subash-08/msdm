@@ -60,20 +60,20 @@ export default function Page() {
     </section>
     <section className="service-project chatgpt-ads-services" aria-labelledby="chatgpt-ads-services">
       <div className="story-container">
-      <p className="service-section-label">AI advertising readiness</p>
-      <h2 id="chatgpt-ads-services">Is Your Business Ready for AI-Powered Advertising?</h2>
-      <div className="mp-grid" data-stagger>
-        {capabilities.map(([title, description]) => <article className="mp-card" key={title} data-reveal="up">
-          <h3>{title}</h3><p>{description}</p>
-        </article>)}
-      </div>
-      <aside className="chatgpt-ads-availability" aria-labelledby="chatgpt-ads-india">
-        <h3 id="chatgpt-ads-india">Availability in India</h3>
-        <p>OpenAI currently lists self-service Ads Manager access for eligible India-based billing entities. The platform is in beta, and its features and availability can change.</p>
-        <a className="service-method-link" href={availability}>Check country availability <span aria-hidden="true">↗</span></a>
-        <a className="service-method-link" href={advertiserGuide}>Read OpenAI’s advertiser FAQ <span aria-hidden="true">↗</span></a>
-        <a className="service-method-link" href={answerIndependence}>How OpenAI separates ads and answers <span aria-hidden="true">↗</span></a>
-      </aside>
+        <p className="service-section-label">AI advertising readiness</p>
+        <h2 id="chatgpt-ads-services">Is Your Business Ready for AI-Powered Advertising?</h2>
+        <div className="mp-grid" data-stagger>
+          {capabilities.map(([title, description]) => <article className="mp-card" key={title} data-reveal="up">
+            <h3>{title}</h3><p>{description}</p>
+          </article>)}
+        </div>
+        <aside className="chatgpt-ads-availability" aria-labelledby="chatgpt-ads-india">
+          <h3 id="chatgpt-ads-india">Availability in India</h3>
+          <p>OpenAI currently lists self-service Ads Manager access for eligible India-based billing entities. The platform is in beta, and its features and availability can change.</p>
+          <a className="service-method-link" href={availability}>Check country availability <span aria-hidden="true">↗</span></a>
+          <a className="service-method-link" href={advertiserGuide}>Read OpenAI’s advertiser FAQ <span aria-hidden="true">↗</span></a>
+          <a className="service-method-link" href={answerIndependence}>How OpenAI separates ads and answers <span aria-hidden="true">↗</span></a>
+        </aside>
       </div>
     </section>
     <ServiceSections slug={slug} approachOnly approachImage={{
@@ -81,7 +81,7 @@ export default function Page() {
       alt: 'Illustrative ChatGPT conversation about comparing interior designers in Chennai',
       width: 1312,
       height: 1199,
-    }} approachCaption="Illustration of a customer researching options in ChatGPT." />
+    }} approachCaption="Customer researching options in ChatGPT." />
     <nav className="story-container chatgpt-ads-related" aria-label="Related services">
       <Link href="/services/seo/#aeo">SEO, AEO &amp; GEO <span aria-hidden="true">↗</span></Link>
       <Link href="/services/web-development/">Website and Landing Page Development <span aria-hidden="true">↗</span></Link>

@@ -144,7 +144,7 @@
   color: var(--lime);
 }
 .hp-fact dt { grid-area: label; color: #efddd4; font-size: clamp(.84rem, 1.1vw, 1.2rem); line-height: 1.35; }
-.hp-fact dd { grid-area: value; margin: 0; font: 780 clamp(2rem, 4.65vw, 5.5rem)/.9 var(--font-display); letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
+.hp-fact dd { grid-area: value; margin: 0; font: 780 clamp(2rem, 3.6vw, 4.5rem)/.9 var(--font-display); letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
 
 @media (prefers-reduced-motion: no-preference) {
   .hp-logo-motion .hp-logo-viewport { overflow: hidden; mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); padding-block: clamp(20px, 2.5vw, 48px); }
@@ -152,7 +152,7 @@
   .hp-logo-motion .hp-logos, .hp-logo-motion .hp-logos[aria-hidden=true] { display: flex; flex: 0 0 auto; gap: 0; }
   .hp-logo-motion .hp-logos li { width: clamp(156px, 12.1vw, 230px); }
 }
-@media (max-width: 960px) {
+@media (max-width: 1120px) {
   .hp-fact-grid { width: min(88%, 740px); grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hp-fact:nth-child(3) { border-inline-start: 0; }
   .hp-fact:nth-child(n + 3) { border-top: 1px solid #fff2; }
@@ -161,7 +161,7 @@
   .hp-logo-display { padding-bottom: 22px; }
 }
 @media (max-width: 450px) {
-  .hp-fact { padding: 20px 10px; gap: 12px 4px; }
+  .hp-fact { grid-template: "icon" auto "value" auto "label" auto / minmax(0, 1fr); padding: 20px 10px; gap: 12px; }
 }
 @keyframes hp-logo-scroll { to { transform: translateX(-50%); } }
 

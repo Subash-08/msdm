@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { company } from '../../content/company';
-import { services } from '../../content/services';
 import { clientLogos, businessResults, testimonials, sampleTestimonials, team, certifications } from '../../content/homepage-proof';
 import { publishedEntries } from '../../lib/public-content';
 
@@ -44,10 +43,10 @@ export function ClientLogos() {
 }
 
 const companyFacts = [
-  { value: company.founded, label: 'Year founded', icon: 'M4 7h16v13H4zM4 11h16M8 4v5m8-5v5m-7 7 2 2 4-4' },
+  { value: '250+', label: 'Campaigns handled', icon: 'M4 7h16v13H4zM4 11h16M8 4v5m8-5v5m-7 7 2 2 4-4' },
+  { value: '15,000+', label: 'Leads generated', icon: 'M4 4h16v12h-7l-5 4v-4H4zM8 8h8m-8 4h5' },
+  { value: company.founded, label: 'Year founded', icon: 'M4 7h16v13H4zM4 11h16M8 4v5m8-5v5' },
   { value: logos.length, label: 'Client brands featured', icon: 'M8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm8 0a3 3 0 1 0 0-6m3 15v-2a4 4 0 0 0-4-4M4 21v-2a4 4 0 0 1 4-4h1a4 4 0 0 1 4 4v2' },
-  { value: services.length, label: 'Digital marketing services', icon: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z' },
-  { value: 'India', label: 'Serving businesses across India', icon: 'M12 22s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12Zm0-9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z' },
 ];
 
 export function CompanyFacts() {
@@ -110,7 +109,7 @@ export async function FeaturedWork() {
   if (!featured.length) return null;
   return <section className="hp-work hp-band" aria-labelledby="hp-work-title">
     <div className="hp-width">
-      <SectionHeading id="hp-work-title" label={actual.length ? 'Case studies' : 'Illustrative case studies'}>
+      <SectionHeading id="hp-work-title" label={actual.length ? 'Case studies' : 'Case studies'}>
         {actual.length ? 'A closer look at the work.' : 'From a business challenge to a clear plan.'}
       </SectionHeading>
       <div className="hp-case-features">

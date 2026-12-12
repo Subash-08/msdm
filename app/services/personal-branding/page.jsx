@@ -1,3 +1,5 @@
+import { existsSync } from 'node:fs';
+import path from 'node:path';
 import Link from 'next/link';
 import { DiscoveryBanner, FrequentlyAsked } from '../../../components/home/closing-sections';
 import ServiceHero from '../../../components/services/service-hero';
@@ -45,13 +47,7 @@ const questions = [
   ['Will I have control over my personal brand content?', 'Yes. We agree on your review and approval process, including the examples you’re comfortable sharing and the topics you want to keep private.'],
 ];
 
-const founderPortrait = {
-  className: 'personal-branding-portrait',
-  src: '/msdm-founder-home.webp',
-  alt: 'Malathy M Suresh, founder of MS Digital Media',
-  width: 716,
-  height: 1600,
-};
+const brandingVideoPath = '/videos/personal-branding.mp4';
 
 const discoveryCopy = {
   label: 'Let’s build your personal brand',
@@ -60,6 +56,8 @@ const discoveryCopy = {
 };
 
 export default function Page() {
+  const hasBrandingVideo = existsSync(path.join(process.cwd(), 'public', brandingVideoPath));
+
   return <>
     <ServiceHero slug={slug} actionHref="#service-focus-title" />
     <section className="wrap mp-body personal-branding-services" id="service-details" aria-labelledby="personal-branding-services">
@@ -94,7 +92,19 @@ export default function Page() {
     <ServiceSections
       slug={slug}
       approachOnly
-      approachImage={founderPortrait}
+      approachVisual={hasBrandingVideo ? (
+        <figure className="personal-branding-reel">
+          <video
+            controls
+            playsInline
+            preload="metadata"
+            poster="/videos/personal-branding-poster.webp"
+            aria-label="Personal branding in action"
+          >
+            <source src={brandingVideoPath} type="video/mp4" />
+          </video>
+        </figure>
+      ) : <></>}
       approachNote={<div className="personal-branding-founder">
         <p><strong>Malathy M Suresh</strong><br />Founder, MS Digital Media</p>
         <a className="service-method-link" href={company.instagram}>Explore Our Instagram <span aria-hidden="true">↗</span></a>

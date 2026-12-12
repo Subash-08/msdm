@@ -9,6 +9,7 @@ export const company = {
   whatsapp: 'https://wa.me/message/WYW6B2GTORZZB1',
   instagram: 'https://www.instagram.com/msdigitalmediamarketing/',
   founderInstagram: 'https://www.instagram.com/malathymsuresh/',
+  founderLinkedIn: 'https://in.linkedin.com/in/malathy-m-suresh-27b00751',
   address: [
     'Workspro, No. 25, 2nd Floor',
     'Lakshmi Talkies Road, Shenoy Nagar, Aminjikarai',

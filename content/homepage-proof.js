@@ -2,7 +2,7 @@
 export const clientLogos = [
   {"published":true,"name":"Suvee Wedding Caterers","image":"/clients/suvee-wedding-caterers.webp","width":301,"height":300},
   {"published":true,"name":"Suvee Trendy Photography","image":"/clients/suvee-trendy-photography.webp","width":301,"height":300},
-  {"published":true,"name":"Rahul Associates","textOnly":true},
+  {"published":true,"name":"Rahul Flat Developers, a unit of Rahul Associate","image":"/clients/rahul-flat-developers.webp","width":249,"height":400},
   {"published":true,"name":"UK Murali Orchestra","image":"/clients/uk-murali-orchestra.webp","width":440,"height":293},
   {"published":true,"name":"Rahul Atelier","image":"/clients/raahuls-atelier-balanced.webp","width":265,"height":144},
   {"published":true,"name":"Suvee Wedding Planners & Eventz","image":"/clients/suvee-wedding-planners.webp","width":299,"height":300},

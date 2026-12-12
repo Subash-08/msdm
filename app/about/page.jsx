@@ -18,7 +18,7 @@ export default function Page() {
     <>
       <BreadcrumbSchema items={[['About us', '/about/']]} />
       <section className="about-hero" aria-labelledby="about-title">
-        <div className="about-hero-image"><img src="/studio-photo.webp" alt="" width="1280" height="853" fetchPriority="high" /></div>
+        <div className="about-hero-image"><img src="/about-hero-office.webp" alt="" width="1600" height="733" fetchPriority="high" /></div>
         <div className="story-container about-hero-inner">
           <p>About MS Digital Media</p>
           <h1 id="about-title">Built on experience.<br />Driven by performance.</h1>
@@ -42,14 +42,24 @@ export default function Page() {
           <p data-reveal="text">With over two decades of professional experience across customer service, human resources and entrepreneurship, Malathy brings a people-first perspective to digital marketing.</p>
           <p data-reveal="text">Her diverse professional background shapes MSDM’s approach to understanding customers, building business relationships and developing meaningful marketing strategies.</p>
           <ul className="about-founder-background" aria-label="Professional background" data-reveal="up"><li>Customer service</li><li>Human resources</li><li>Entrepreneurship</li></ul>
-          <a className="about-founder-social" href={company.founderInstagram} data-reveal="up">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" focusable="false">
-              <rect x="3" y="3" width="18" height="18" rx="5" />
-              <circle cx="12" cy="12" r="4" />
-              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-            </svg>
-            <span>Malathy on Instagram</span>
-          </a>
+          <div className="about-founder-socials" data-reveal="up">
+            <a className="about-founder-social" href={company.founderInstagram}>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" focusable="false">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              <span>Malathy on Instagram</span>
+            </a>
+            <a className="about-founder-social" href={company.founderLinkedIn}>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" focusable="false">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M8 10v7m4 0v-7m0 3a2.5 2.5 0 0 1 5 0v4" strokeLinecap="round" />
+                <circle cx="8" cy="7" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              <span>Malathy on LinkedIn</span>
+            </a>
+          </div>
         </div>
       </section>
 
@@ -60,7 +70,7 @@ export default function Page() {
       <section className="story-container about-people" aria-labelledby="people-title">
         <figure className="about-people-image" data-reveal="image">
           <img src="/about-people-workspace.webp" alt="A laptop with a marketing dashboard beside a strategy notebook and digital growth plan" width="1536" height="1024" loading="lazy" />
-          <figcaption>Illustration with sample figures</figcaption>
+
         </figure>
         <div data-stagger>
           <p className="story-kicker" data-reveal="text">Our people</p>

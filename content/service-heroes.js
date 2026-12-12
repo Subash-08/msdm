@@ -6,7 +6,11 @@ export const serviceHeroes = {
     "description": "Reach customers actively searching for your products, services and expertise. Our SEO services help businesses improve search visibility, attract relevant visitors and turn online discovery into business opportunities.",
     "start": "Build a Stronger Search Presence.",
     "action": "Explore SEO Services",
-    "highlights": ["Organic & Local Search Visibility", "Website Content & Technical SEO", "Answer Engines & AI Search"]
+    "highlights": ["Organic & Local Search Visibility", "Website Content & Technical SEO", "Answer Engines & AI Search"],
+    "image": "/services/seo-hero-search.webp",
+    "imageWidth": 1600,
+    "imageHeight": 743,
+    "mobileImage": { "src": "/services/seo-hero-search-mobile.webp", "width": 840, "height": 582 }
   },
   "social-media-marketing": {
     "eyebrow": "Social Media Marketing Company in Chennai",
@@ -16,9 +20,10 @@ export const serviceHeroes = {
     "start": "See what a campaign can do.",
     "action": "Explore our work",
     "highlights": ["Audience research", "Creative strategy", "Campaign optimisation"],
-    "image": "/studio-photo.webp",
-    "imageWidth": 1280,
-    "imageHeight": 853
+    "image": "/services/social-media-marketing-hero.webp",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "mobileImage": { "src": "/services/social-media-marketing-hero-mobile.webp", "width": 840, "height": 805 }
   },
   "social-media-management": {
     "eyebrow": "Social Media Management Services in Chennai",
@@ -27,7 +32,12 @@ export const serviceHeroes = {
     "description": "Give your audience a reason to keep following. We plan content around your brand, create posts and reels, and publish approved work on a schedule you can sustain.",
     "start": "Find your content direction.",
     "action": "Explore Our Services",
-    "highlights": ["Content Strategy", "Creative Storytelling", "Audience Engagement"]
+    "highlights": ["Content Strategy", "Creative Storytelling", "Audience Engagement"],
+    "image": "/services/social-media-management-hero-art.webp",
+    "imageWidth": 1800,
+    "imageHeight": 836,
+    "mobileImage": { "src": "/services/social-media-management-hero-art-mobile.webp", "width": 900, "height": 590 },
+    "artTheme": "light"
   },
   "personal-branding": {
     "eyebrow": "Personal Branding Agency in Chennai",
@@ -36,7 +46,12 @@ export const serviceHeroes = {
     "description": "We help you communicate your expertise in a way people can understand and remember. Build a credible personal brand around the work you do and the people you want to reach.",
     "start": "Start with your positioning.",
     "action": "Explore Our Approach",
-    "highlights": ["Brand Positioning", "Thought Leadership", "Professional Visibility"]
+    "highlights": ["Brand Positioning", "Thought Leadership", "Professional Visibility"],
+    "image": "/services/personal-branding-hero-art.webp",
+    "imageWidth": 1800,
+    "imageHeight": 837,
+    "mobileImage": { "src": "/services/personal-branding-hero-art-mobile.webp", "width": 900, "height": 653 },
+    "artTheme": "light"
   },
   "web-development": {
     "eyebrow": "Web Development Company in Chennai",
@@ -45,7 +60,12 @@ export const serviceHeroes = {
     "description": "Build or redesign a website around what your customers need to do. If your project calls for an online store, a web application or a SaaS platform, we’ll work through the features and integrations with you before agreeing on scope.",
     "start": "Plan the customer journey.",
     "action": "Explore Our Solutions",
-    "highlights": ["Strategic Design", "Custom Development", "Scalable Technology"]
+    "highlights": ["Strategic Design", "Custom Development", "Scalable Technology"],
+    "image": "/services/web-development-hero-art.webp",
+    "imageWidth": 1800,
+    "imageHeight": 836,
+    "mobileImage": { "src": "/services/web-development-hero-art-mobile.webp", "width": 900, "height": 633 },
+    "artTheme": "light"
   },
   "chatgpt-ads": {
     "eyebrow": "ChatGPT Ads & AI Advertising",
@@ -53,7 +73,12 @@ export const serviceHeroes = {
     "heading": "Into Conversations.",
     "description": "Customers are turning to AI conversations to research products and services. Explore where ChatGPT Ads fits and what your business can prepare today.",
     "start": "Explore conversational advertising.",
-    "action": "Discover the Opportunity"
+    "action": "Discover the Opportunity",
+    "image": "/services/chatgpt-ads-hero-art.webp",
+    "imageWidth": 1800,
+    "imageHeight": 836,
+    "mobileImage": { "src": "/services/chatgpt-ads-hero-art-mobile.webp", "width": 900, "height": 579 },
+    "artTheme": "light"
   },
   "google-ads": {
     "eyebrow": "Google Ads Management in Chennai",
@@ -63,6 +88,10 @@ export const serviceHeroes = {
     "start": "Start with search intent.",
     "action": "Explore Google Ads Services",
     "highlights": ["Search Intent", "Campaign Strategy", "Performance Optimisation"],
-    "image": "/services/seo.webp"
+    "image": "/services/google-ads-hero-art.webp",
+    "imageWidth": 1800,
+    "imageHeight": 837,
+    "mobileImage": { "src": "/services/google-ads-hero-art-mobile.webp", "width": 900, "height": 634 },
+    "artTheme": "navy"
   }
 };
