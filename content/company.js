@@ -8,8 +8,9 @@ export const company = {
   phoneHref: 'tel:+919363288733',
   whatsapp: 'https://wa.me/message/WYW6B2GTORZZB1',
   instagram: 'https://www.instagram.com/msdigitalmediamarketing/',
+  linkedin: 'https://www.linkedin.com/company/ms-digital-media-chennai/',
   founderInstagram: 'https://www.instagram.com/malathymsuresh/',
-  founderLinkedIn: 'https://in.linkedin.com/in/malathy-m-suresh-27b00751',
+  founderLinkedIn: 'https://www.linkedin.com/company/ms-digital-media-chennai/',
   address: [
     'Workspro, No. 25, 2nd Floor',
     'Lakshmi Talkies Road, Shenoy Nagar, Aminjikarai',

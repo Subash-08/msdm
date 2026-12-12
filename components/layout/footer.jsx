@@ -21,7 +21,7 @@ export default function Footer() {
             <h2 data-reveal="text">Stay up to date with MSDM</h2>
             <Link className="footer-read" href="/blog/" data-reveal="up">Read our latest articles <span aria-hidden="true">↗</span></Link>
             <div className="footer-social" aria-label="Social links" data-reveal="fade">
-              <a href="https://www.linkedin.com/in/malathy-m-suresh-27b00751/" aria-label="LinkedIn">in</a>
+              <a href={company.linkedin} aria-label="LinkedIn">in</a>
               <a href={company.instagram} aria-label="Instagram">ig</a>
               <a href="https://www.facebook.com/profile.php?id=61558578742946" aria-label="Facebook">f</a>
             </div>
