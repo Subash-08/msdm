@@ -49,7 +49,7 @@ export default function Page() {
                 <circle cx="12" cy="12" r="4" />
                 <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
               </svg>
-              <span>Malathy on Instagram</span>
+              <span>Instagram</span>
             </a>
             <a className="about-founder-social" href={company.founderLinkedIn}>
               <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" focusable="false">
@@ -57,7 +57,7 @@ export default function Page() {
                 <path d="M8 10v7m4 0v-7m0 3a2.5 2.5 0 0 1 5 0v4" strokeLinecap="round" />
                 <circle cx="8" cy="7" r="1" fill="currentColor" stroke="none" />
               </svg>
-              <span>Malathy on LinkedIn</span>
+              <span>LinkedIn</span>
             </a>
           </div>
         </div>
