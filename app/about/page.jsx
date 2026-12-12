@@ -28,7 +28,7 @@ export default function Page() {
 
       <section className="story-container about-origin about-origin-editorial" id="our-story" aria-labelledby="origin-title">
         <div className="about-origin-copy" data-stagger><p className="story-kicker" data-reveal="text">Our story</p><h2 id="origin-title" data-reveal="text">Understanding People.<br />Understanding Business.</h2><p data-reveal="text">MS Digital Media was established in {company.founded} with a belief that effective marketing begins with understanding the business behind the brand.</p><p data-reveal="text">Every business has its own ambitions, challenges and customers. We bring together research, creative communication and digital expertise to develop marketing strategies that reflect those differences.</p><p data-reveal="text">From our base in Chennai, we work with businesses across India, helping them build their digital presence, connect with customers and explore new growth opportunities.</p></div>
-        <figure className="about-story-visual" data-reveal="image"><img src="/about-story-workspace.webp" alt="Illustrative digital marketing workspace with a laptop dashboard and campaign planning reports" width="1000" height="848" loading="lazy" decoding="async" /><figcaption><span>Founded in Chennai</span><strong>{company.founded}</strong></figcaption></figure>
+        <figure className="about-story-visual" data-reveal="image"><img src="/about-story-workspace.webp" alt="Digital marketing workspace with a laptop dashboard and campaign planning reports" width="1000" height="848" loading="lazy" decoding="async" /><figcaption><span>Founded in Chennai</span><strong>{company.founded}</strong></figcaption></figure>
         <a className="about-story-founder-link" href="#our-founder">Meet the Person Behind MSDM <span aria-hidden="true">↓</span></a>
       </section>
 
@@ -51,7 +51,7 @@ export default function Page() {
               </svg>
               <span>Instagram</span>
             </a>
-            <a className="about-founder-social" href={company.founderLinkedIn}>
+            <a className="about-founder-social" href={company.linkedin} aria-label="MS Digital Media on LinkedIn">
               <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" focusable="false">
                 <rect x="3" y="3" width="18" height="18" rx="3" />
                 <path d="M8 10v7m4 0v-7m0 3a2.5 2.5 0 0 1 5 0v4" strokeLinecap="round" />

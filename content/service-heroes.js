@@ -61,10 +61,11 @@ export const serviceHeroes = {
     "start": "Plan the customer journey.",
     "action": "Explore Our Solutions",
     "highlights": ["Strategic Design", "Custom Development", "Scalable Technology"],
-    "image": "/services/web-development-hero-art.webp",
+    "image": "/services/web-development-hero-detail.webp",
     "imageWidth": 1800,
-    "imageHeight": 836,
-    "mobileImage": { "src": "/services/web-development-hero-art-mobile.webp", "width": 900, "height": 633 },
+    "imageHeight": 818,
+    "mobileImage": { "src": "/services/web-development-hero-detail-mobile.webp", "width": 900, "height": 618 },
+    "fitDesktopArt": true,
     "artTheme": "light"
   },
   "chatgpt-ads": {
@@ -74,10 +75,11 @@ export const serviceHeroes = {
     "description": "Customers are turning to AI conversations to research products and services. Explore where ChatGPT Ads fits and what your business can prepare today.",
     "start": "Explore conversational advertising.",
     "action": "Discover the Opportunity",
-    "image": "/services/chatgpt-ads-hero-art.webp",
+    "image": "/services/chatgpt-ads-hero-detail.webp",
     "imageWidth": 1800,
-    "imageHeight": 836,
-    "mobileImage": { "src": "/services/chatgpt-ads-hero-art-mobile.webp", "width": 900, "height": 579 },
+    "imageHeight": 819,
+    "mobileImage": { "src": "/services/chatgpt-ads-hero-detail-mobile.webp", "width": 900, "height": 589 },
+    "fitDesktopArt": true,
     "artTheme": "light"
   },
   "google-ads": {

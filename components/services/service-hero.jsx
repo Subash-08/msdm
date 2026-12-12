@@ -12,6 +12,7 @@ export default function ServiceHero({ slug, actionHref = '#service-details', act
   const heroClass = [
     'growth-panel service-hero',
     mobileImage && 'service-hero--responsive-art',
+    copy.fitDesktopArt && 'service-hero--fit-desktop-art',
   ].filter(Boolean).join(' ');
   const photo = <img className="growth-photo" src={copy.image || `/services/${slug}.webp`} alt="" width={copy.imageWidth || 1536} height={copy.imageHeight || 1024} fetchPriority="high" decoding="async" />;
   return (

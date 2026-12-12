@@ -86,6 +86,10 @@
 }
 
 @media (min-width: 901px) {
+  .service-hero--fit-desktop-art .growth-photo { object-fit: contain; object-position: right bottom; }
+  .service-hero--fit-desktop-art .growth-visual::after {
+    background: linear-gradient(90deg, rgb(var(--hero-backdrop)) 0%, rgb(var(--hero-backdrop) / .88) 30%, transparent 57%);
+  }
   .service-hero--responsive-art .growth-title { font-size: clamp(42px, 4.3vw, 72px); }
   .service-hero[data-art-theme] .growth-title { max-width: min(50%, 16ch); }
   .service-hero[data-art-theme] .growth-actions { flex-direction: column; }

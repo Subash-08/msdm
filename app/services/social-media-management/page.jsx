@@ -75,7 +75,7 @@ export default function Page() {
       slug={slug}
       approachOnly
       approachImage={approachImage}
-      approachCaption="Illustrative content planning and production setup."
+      approachCaption="Planning posts, reels and stories around a shared content calendar."
       approachNote={<p>Technology supports our creativity. Your brand’s identity guides every piece of content.</p>}
       processNote={<div className="organic-social-measurement">
         <h3>What we measure</h3>

@@ -42,10 +42,10 @@ export default async function ServiceSections({ slug, approachOnly = false, appr
             {approachImage
               ? <img {...approachImage} loading="lazy" decoding="async" />
               : slug === 'seo'
-              ? <img src="/about-story-workspace.webp" alt="Illustrative workspace with a search performance dashboard and campaign reports" width="1000" height="848" loading="lazy" />
-              : approachOnly
-                ? <img src="/services/social-campaign-team.webp" alt="People reviewing printed charts together around a laptop" width="1280" height="853" loading="lazy" decoding="async" />
-                : <img src={`/services/${slug}.webp`} alt="" width="1536" height="1024" loading="lazy" />}
+                ? <img src="/about-story-workspace.webp" alt="Workspace with a search performance dashboard and campaign reports" width="1000" height="848" loading="lazy" />
+                : approachOnly
+                  ? <img src="/services/social-campaign-team.webp" alt="People reviewing printed charts together around a laptop" width="1280" height="853" loading="lazy" decoding="async" />
+                  : <img src={`/services/${slug}.webp`} alt="" width="1536" height="1024" loading="lazy" />}
             {approachCaption && <figcaption>{approachCaption}</figcaption>}
           </figure>}
         </div>

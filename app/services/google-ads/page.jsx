@@ -111,7 +111,7 @@ export default function Page() {
       slug="google-ads"
       approachOnly
       approachImage={approachImage}
-      approachCaption="Illustrative Google Ads dashboard with sample figures."
+      approachCaption="A sample Google Ads dashboard for reviewing clicks, conversions and campaign costs."
       approachNote={<p className="google-ads-approach-note">Technology supports our decisions. Business understanding guides our strategy. <a href="https://support.google.com/google-ads/answer/7065882">Read how Google Smart Bidding works.</a></p>}
     />
 

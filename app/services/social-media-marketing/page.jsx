@@ -33,19 +33,25 @@ const questions = [
 ];
 
 const campaigns = [
-  { id: 'catering', category: 'Catering & hospitality', title: 'Customer Conversations', name: 'Brahmin Catering campaign TNKLKA',
+  {
+    id: 'catering', category: 'Catering & hospitality', title: 'Customer Conversations', name: 'Brahmin Catering campaign TNKLKA',
     image: '/services/meta-catering-proof.webp', width: 998, height: 88,
     summary: 'Meta recorded 89 messaging conversations on ₹4,361.26 in ad spend, at an average cost of ₹49.00 per conversation.',
     figures: [['89', 'Messaging conversations'], ['₹49.00', 'Cost per conversation'], ['48,296', 'Impressions']],
-    href: `/case-study/${cateringCaseStudy.slug}/` },
-  { id: 'nellai', category: 'Lead form campaign', title: 'Lead Generation', name: 'Nellai Emirates Lead Campaign',
+    href: `/case-study/${cateringCaseStudy.slug}/`
+  },
+  {
+    id: 'nellai', category: 'Lead form campaign', title: 'Lead Generation', name: 'Nellai Emirates Lead Campaign',
     image: '/services/meta-nellai-proof.webp', width: 1230, height: 97,
     summary: 'Meta recorded 112 form leads on ₹6,643.51 in ad spend, at an average cost of ₹59.32 per form lead.',
-    figures: [['112', 'Form leads'], ['₹59.32', 'Cost per form lead'], ['77,878', 'Impressions']] },
-  { id: 'orchestra', category: 'Orchestra & events', title: 'Audience Response', name: 'U K Murali Orchestra · Video lead campaign, 28 September 2026',
+    figures: [['112', 'Form leads'], ['₹59.32', 'Cost per form lead'], ['77,878', 'Impressions']]
+  },
+  {
+    id: 'orchestra', category: 'Orchestra & events', title: 'Audience Response', name: 'U K Murali Orchestra · Video lead campaign, 28 September 2026',
     image: '/services/meta-orchestra-proof.webp', width: 1161, height: 96,
     summary: 'Meta recorded 330 messaging conversations on ₹4,096.07 in ad spend, at an average cost of ₹12.41 per conversation.',
-    figures: [['330', 'Messaging conversations'], ['₹12.41', 'Cost per conversation'], ['86,992', 'Impressions']] },
+    figures: [['330', 'Messaging conversations'], ['₹12.41', 'Cost per conversation'], ['86,992', 'Impressions']]
+  },
 ];
 
 function Campaigns() {
@@ -106,7 +112,6 @@ function CampaignScreenshots() {
                 <a className="service-proof-image" href={image} aria-label={`Open full-size Meta Ads Manager screenshot for ${campaign.name}`}>
                   <img src={image} alt={`Full Meta Ads Manager dashboard showing the ${campaign.name} row. Account identifiers are masked.`}
                     width="1600" height="852" loading="lazy" decoding="async" />
-                  <span>Open full-size screenshot <span aria-hidden="true">↗</span></span>
                 </a>
               </figure>
             );
@@ -141,7 +146,7 @@ export default function Page() {
         alt: 'People planning a Meta campaign with an example dashboard and printed reports',
         width: 1122,
         height: 1402,
-      }} approachCaption="Illustrative workspace with sample campaign figures." />
+      }} approachCaption="An example of how we review campaign results and cost per enquiry in Meta Ads Manager." />
       <section className="connected-services" aria-labelledby="paid-social-related">
         <div className="connected-services-inner">
           <p className="service-section-label">Connected digital marketing</p>

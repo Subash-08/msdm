@@ -20,7 +20,7 @@ export default function CampaignReview() {
         <div className="showcase-stage" data-stagger>
           <div className="showcase-window" data-reveal="image">
             <div className="showcase-window-bar" aria-hidden="true"><i /><i /><i /></div>
-            <img src="/campaign-review.webp" alt="Illustrative campaign review dashboard showing enquiry sources, lead quality and next actions" width="1600" height="981" loading="lazy" decoding="async" />
+            <img src="/campaign-review.webp" alt="Campaign review dashboard showing enquiry sources, lead quality and next actions" width="1600" height="981" loading="lazy" decoding="async" />
           </div>
           <div className="showcase-float showcase-float-photo" data-reveal="left" aria-hidden="true">
             <img src="/campaign-planning.webp" alt="" width="640" height="674" loading="lazy" decoding="async" />

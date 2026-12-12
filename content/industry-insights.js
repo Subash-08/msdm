@@ -1,6 +1,6 @@
 export const industryInsights = [
   {
-    name: 'Retail',
+    name: 'Retail & e-commerce',
     icon: '◇',
     heading: 'Help shoppers find what they came for',
     approach: 'Build searchable product and category pages. Use paid social to put offers in front of people likely to need them.',
