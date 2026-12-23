@@ -86,17 +86,35 @@
 }
 
 @media (min-width: 901px) {
+  .service-hero .growth-copy {
+    box-sizing: border-box;
+    width: min(46vw, 650px);
+    max-width: none;
+    margin-left: max(var(--pad), calc((100% - 1380px) / 2));
+    padding: 110px 0 70px;
+  }
+  .service-hero .growth-title,
+  .service-hero[data-art-theme] .growth-title { max-width: 15ch; }
+  .service-hero .growth-actions { flex-direction: column; }
+  .service-hero--photo-art .growth-visual::after {
+    background: linear-gradient(90deg, rgb(var(--hero-backdrop)) 0%, rgb(var(--hero-backdrop) / .96) 23%, rgb(var(--hero-backdrop) / .82) 40%, rgb(var(--hero-backdrop) / .28) 62%, transparent 78%);
+  }
+  .service-hero--photo-art .growth-copy { max-width: none; }
+  .service-hero--photo-art .growth-title { max-width: 15ch; }
+  .service-hero--photo-art .growth-actions { flex-direction: column; }
   .service-hero--fit-desktop-art .growth-photo { object-fit: contain; object-position: right bottom; }
   .service-hero--fit-desktop-art .growth-visual::after {
     background: linear-gradient(90deg, rgb(var(--hero-backdrop)) 0%, rgb(var(--hero-backdrop) / .88) 30%, transparent 57%);
   }
   .service-hero--responsive-art .growth-title { font-size: clamp(42px, 4.3vw, 72px); }
-  .service-hero[data-art-theme] .growth-title { max-width: min(50%, 16ch); }
+  .service-hero[data-art-theme] .growth-title { max-width: 15ch; }
   .service-hero[data-art-theme] .growth-actions { flex-direction: column; }
+  .service-hero--photo-art[data-art-theme] .growth-title { max-width: 15ch; }
 }
 
 @media (min-width: 1600px) {
   .service-hero--responsive-art .growth-photo { object-fit: contain; }
+  .service-hero--photo-art .growth-photo { object-fit: cover; }
 }
 
 @media (max-width: 900px) {
@@ -118,4 +136,18 @@
     height: auto;
   }
   .service-hero.service-hero--responsive-art .growth-copy { padding-top: 22px; }
+  .service-hero--photo-art .service-hero-art {
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    mask-image: linear-gradient(#000 88%, transparent);
+  }
+  .service-hero--photo-art .growth-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+  .service-hero.service-hero--photo-art .growth-copy { padding-top: 12px; }
 }

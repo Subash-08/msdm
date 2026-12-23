@@ -7,6 +7,11 @@
 .chatgpt-ads-availability a { margin-right: 24px; }
 .chatgpt-ads-related { display: flex; flex-wrap: wrap; gap: 8px 24px; padding-block: 12px; border-top: 1px solid var(--line); }
 .chatgpt-ads-related a { padding-block: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.chatgpt-manager-example p { max-width: 68ch; }
+.chatgpt-manager-capture { margin: 26px 0 0; }
+.chatgpt-manager-capture a { display: block; border: 1px solid #dfd4cc; border-radius: 14px; overflow: hidden; background: #fff; }
+.chatgpt-manager-capture img { display: block; width: 100%; height: auto; }
+.chatgpt-manager-capture figcaption { margin-top: 12px; color: var(--muted); font-size: 14px; line-height: 1.5; }
 @media (max-width: 760px) {
   .chatgpt-ads-services .mp-grid { grid-template-columns: 1fr; }
 }

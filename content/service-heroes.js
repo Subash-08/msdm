@@ -7,10 +7,10 @@ export const serviceHeroes = {
     "start": "Build a Stronger Search Presence.",
     "action": "Explore SEO Services",
     "highlights": ["Organic & Local Search Visibility", "Website Content & Technical SEO", "Answer Engines & AI Search"],
-    "image": "/services/seo-hero-search.webp",
-    "imageWidth": 1600,
-    "imageHeight": 743,
-    "mobileImage": { "src": "/services/seo-hero-search-mobile.webp", "width": 840, "height": 582 }
+    "image": "/services/seo-hero-2026.webp",
+    "imageWidth": 1920,
+    "imageHeight": 893,
+    "mobileImage": { "src": "/services/seo-hero-2026-mobile.webp", "width": 900, "height": 926 }
   },
   "social-media-marketing": {
     "eyebrow": "Social Media Marketing Company in Chennai",
@@ -20,10 +20,10 @@ export const serviceHeroes = {
     "start": "See what a campaign can do.",
     "action": "Explore our work",
     "highlights": ["Audience research", "Creative strategy", "Campaign optimisation"],
-    "image": "/services/social-media-marketing-hero.webp",
-    "imageWidth": 1600,
-    "imageHeight": 900,
-    "mobileImage": { "src": "/services/social-media-marketing-hero-mobile.webp", "width": 840, "height": 805 }
+    "image": "/services/social-media-marketing-hero-generated.webp",
+    "imageWidth": 1800,
+    "imageHeight": 835,
+    "mobileImage": { "src": "/services/social-media-marketing-hero-generated-mobile.webp", "width": 1000, "height": 682 }
   },
   "social-media-management": {
     "eyebrow": "Social Media Management Services in Chennai",
@@ -33,11 +33,10 @@ export const serviceHeroes = {
     "start": "Find your content direction.",
     "action": "Explore Our Services",
     "highlights": ["Content Strategy", "Creative Storytelling", "Audience Engagement"],
-    "image": "/services/social-media-management-hero-art.webp",
+    "image": "/services/social-media-management-hero-generated.webp",
     "imageWidth": 1800,
-    "imageHeight": 836,
-    "mobileImage": { "src": "/services/social-media-management-hero-art-mobile.webp", "width": 900, "height": 590 },
-    "artTheme": "light"
+    "imageHeight": 858,
+    "mobileImage": { "src": "/services/social-media-management-hero-generated-mobile.webp", "width": 1000, "height": 701 }
   },
   "personal-branding": {
     "eyebrow": "Personal Branding Agency in Chennai",
@@ -60,12 +59,10 @@ export const serviceHeroes = {
     "start": "Plan the customer journey.",
     "action": "Explore Our Solutions",
     "highlights": ["Strategic Design", "Custom Development", "Scalable Technology"],
-    "image": "/services/web-development-hero-detail.webp",
+    "image": "/services/web-development-hero-generated.webp",
     "imageWidth": 1800,
-    "imageHeight": 818,
-    "mobileImage": { "src": "/services/web-development-hero-detail-mobile.webp", "width": 900, "height": 618 },
-    "fitDesktopArt": true,
-    "artTheme": "light"
+    "imageHeight": 836,
+    "mobileImage": { "src": "/services/web-development-hero-generated-mobile.webp", "width": 1000, "height": 683 }
   },
   "chatgpt-ads": {
     "eyebrow": "ChatGPT Ads & AI Advertising",
@@ -89,10 +86,9 @@ export const serviceHeroes = {
     "start": "Start with search intent.",
     "action": "Explore Google Ads Services",
     "highlights": ["Search Intent", "Campaign Strategy", "Performance Optimisation"],
-    "image": "/services/google-ads-hero-art.webp",
+    "image": "/services/google-ads-hero-generated.webp",
     "imageWidth": 1800,
-    "imageHeight": 837,
-    "mobileImage": { "src": "/services/google-ads-hero-art-mobile.webp", "width": 900, "height": 634 },
-    "artTheme": "navy"
+    "imageHeight": 856,
+    "mobileImage": { "src": "/services/google-ads-hero-generated-mobile.webp", "width": 1000, "height": 700 }
   }
 };

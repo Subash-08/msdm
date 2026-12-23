@@ -80,6 +80,19 @@ export default function Page() {
         </aside>
       </div>
     </section>
+    <section className="service-project chatgpt-manager-example" aria-labelledby="chatgpt-manager-title">
+      <div className="story-container">
+        <p className="service-section-label">Inside Ads Manager</p>
+        <h2 id="chatgpt-manager-title">A Look at ChatGPT Ads Manager.</h2>
+        <p>Ads Manager brings campaign setup and reporting together. This screenshot shows a campaign overview and the available navigation.</p>
+        <figure className="chatgpt-manager-capture">
+          <a href="/services/chatgpt-ads-manager-capture.webp" aria-label="Open the full-size ChatGPT Ads Manager screenshot">
+            <img src="/services/chatgpt-ads-manager-capture.webp" width="1600" height="769" alt="ChatGPT Ads Manager campaign overview showing campaign status, impressions, reach and clicks" loading="lazy" decoding="async" />
+          </a>
+          <figcaption>Ads Manager screenshot supplied by MS Digital Media. The account identifier is obscured.</figcaption>
+        </figure>
+      </div>
+    </section>
     <section className="service-project" aria-labelledby="chatgpt-business-hub">
       <div className="story-container">
         <p className="service-section-label">ChatGPT Business Hub</p>
