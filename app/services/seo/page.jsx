@@ -19,6 +19,16 @@ export default function Page() {
       <div className="seo-page">
         <ServiceHero slug="seo" />
         <SeoServices />
+        <section className="service-project" aria-labelledby="google-business-profile">
+          <div className="story-container">
+            <p className="service-section-label">Local SEO</p>
+            <h2 id="google-business-profile">Help Nearby Customers Find the Right Details.</h2>
+            <p>Google Business Profile, previously called Google My Business, helps eligible businesses show their details on Google Search and Maps. A useful profile tells customers what you do, where you work and how to contact you.</p>
+            <p>We review business categories, services, contact details, opening hours and website links. We also help plan genuine business photos and replies to customer reviews, with your business keeping ownership of its profile.</p>
+            <p>Eligibility and verification depend on Google’s rules. Local results depend on relevance, distance and how well known the business is, so a profile update cannot promise a particular position.</p>
+            <a className="service-method-link" href="https://support.google.com/business/answer/7091">Read Google’s local ranking guidance ↗</a>
+          </div>
+        </section>
         <SearchEvolution />
         <ServiceSections slug="seo" />
         <SeoProof />

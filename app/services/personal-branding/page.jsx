@@ -16,7 +16,7 @@ export const metadata = pageMeta({
   title: 'Personal Branding Agency in Chennai',
   description: 'Build your professional identity with MS Digital Media in Chennai. Explore personal brand strategy, LinkedIn branding and Instagram content for founders and professionals.',
   image: '/services/personal-branding.webp',
-  alt: 'Workspace for planning a professional profile and personal brand',
+  alt: 'Red photography studio with a camera, portrait stool and lighting',
   imageWidth: 1536,
   imageHeight: 1024,
 });
@@ -29,8 +29,9 @@ const capabilities = [
 ];
 
 const platforms = [
-  ['personal-branding', 'LinkedIn Branding', 'Explain your expertise in your profile and share ideas that can start conversations with peers and potential clients.'],
   ['social-media-management', 'Instagram Personal Branding', 'Use posts, reels or carousels to show your work, share practical lessons and tell the story behind your experience.'],
+  ['social-media-management', 'YouTube Personal Branding', 'Share useful videos that explain your work, answer common questions and let people hear your point of view.'],
+  ['personal-branding', 'LinkedIn Branding', 'Make your profile clear and share lessons that help peers and potential clients understand your expertise.'],
   ['web-development', 'Personal Website', 'Give people one place to understand your work, see relevant examples and contact you.'],
 ];
 

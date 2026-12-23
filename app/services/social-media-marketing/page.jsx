@@ -34,20 +34,20 @@ const questions = [
 
 const campaigns = [
   {
-    id: 'catering', category: 'Catering & hospitality', title: 'Customer Conversations', name: 'Brahmin Catering campaign TNKLKA',
+    id: 'catering', category: 'Catering & hospitality', title: 'Customer Conversations', name: 'Catering enquiries campaign',
     image: '/services/meta-catering-proof.webp', width: 998, height: 88,
     summary: 'Meta recorded 89 messaging conversations on ₹4,361.26 in ad spend, at an average cost of ₹49.00 per conversation.',
     figures: [['89', 'Messaging conversations'], ['₹49.00', 'Cost per conversation'], ['48,296', 'Impressions']],
     href: `/case-study/${cateringCaseStudy.slug}/`
   },
   {
-    id: 'nellai', category: 'Lead form campaign', title: 'Lead Generation', name: 'Nellai Emirates Lead Campaign',
-    image: '/services/meta-nellai-proof.webp', width: 1230, height: 97,
+    id: 'property', category: 'Property & real estate', title: 'Lead Generation', name: 'Property enquiries campaign',
+    image: '/services/meta-property-proof.webp', width: 1230, height: 97,
     summary: 'Meta recorded 112 form leads on ₹6,643.51 in ad spend, at an average cost of ₹59.32 per form lead.',
     figures: [['112', 'Form leads'], ['₹59.32', 'Cost per form lead'], ['77,878', 'Impressions']]
   },
   {
-    id: 'orchestra', category: 'Orchestra & events', title: 'Audience Response', name: 'U K Murali Orchestra · Video lead campaign, 28 September 2026',
+    id: 'orchestra', category: 'Orchestra & events', title: 'Audience Response', name: 'Live music enquiries campaign · 28 September 2026',
     image: '/services/meta-orchestra-proof.webp', width: 1161, height: 96,
     summary: 'Meta recorded 330 messaging conversations on ₹4,096.07 in ad spend, at an average cost of ₹12.41 per conversation.',
     figures: [['330', 'Messaging conversations'], ['₹12.41', 'Cost per conversation'], ['86,992', 'Impressions']]
@@ -98,7 +98,7 @@ function CampaignScreenshots() {
         <header className="service-proof-header">
           <p className="service-section-label">Meta Ads Manager</p>
           <h2 className="mp-section-title" id="campaign-screenshots-title">Inside the Campaigns</h2>
-          <p>See the full dashboard captures behind these results. Account identifiers are masked, and each summary refers to the named campaign row.</p>
+          <p>See the full dashboard captures behind these results. Client names, campaign names and account identifiers are hidden for privacy. Each summary refers to the results shown in its campaign capture.</p>
         </header>
         <div className="paid-social-screenshot-list">
           {campaigns.map(campaign => {
@@ -110,7 +110,7 @@ function CampaignScreenshots() {
                   <p>{campaign.summary}</p>
                 </figcaption>
                 <a className="service-proof-image" href={image} aria-label={`Open full-size Meta Ads Manager screenshot for ${campaign.name}`}>
-                  <img src={image} alt={`Full Meta Ads Manager dashboard showing the ${campaign.name} row. Account identifiers are masked.`}
+                  <img src={image} alt={`Full Meta Ads Manager dashboard showing the ${campaign.name} row. Client names, campaign names and account identifiers are hidden.`}
                     width="1600" height="852" loading="lazy" decoding="async" />
                 </a>
               </figure>

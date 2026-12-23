@@ -29,10 +29,13 @@ const capabilities = [
   ['Tracking & Analytics Readiness', 'Decide which actions to measure, such as completed enquiries or purchases, and check how your website records them.'],
 ];
 
+const businessHub = 'https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt';
+
 const channels = [
-  ['social-media-marketing', 'Meta Ads', 'Social discovery', 'Reach people as they discover content, products and brands on Facebook and Instagram.'],
-  ['google-ads', 'Google Ads', 'Search discovery', 'Reach customers as they actively search for products and services.'],
-  ['chatgpt-ads', 'ChatGPT Ads', 'Conversational discovery', 'Explore paid placements in eligible ChatGPT experiences as people research and compare options.'],
+  ['chatgpt-ads', 'ChatGPT Ads', 'When people ask and compare', 'Reach eligible ChatGPT users with sponsored placements while they explore products or services. Ads are labelled and kept separate from answers.'],
+  ['google-ads', 'Google Search Ads', 'When people search', 'Reach people searching Google for the products or services you offer.'],
+  ['social-media-marketing', 'Meta Ads', 'When people browse', 'Introduce your offer to people browsing Facebook and Instagram.'],
+
 ];
 
 const questions = [
@@ -42,6 +45,7 @@ const questions = [
   ['What is the difference between ChatGPT Ads and GEO?', 'ChatGPT Ads are paid placements. Generative engine optimisation, or GEO, focuses on making your public content useful and accessible to AI search systems.'],
   ['Can businesses pay to influence ChatGPT recommendations?', 'No. OpenAI runs ads separately from ChatGPT’s answers. Ads are labelled, and advertisers cannot shape, rank or change the answers.'],
   ['How can my business prepare for AI advertising?', 'Start with a clear offer, useful website content, a relevant landing page and tracking for customer actions you care about.'],
+  ['What is ChatGPT Business Hub?', 'Business Hub lets eligible businesses claim and verify their profile, update business and product information, and review available insights. Some businesses can also publish an agent that answers customer questions. Profile approval does not guarantee recommendations or ad delivery.'],
   ['Does MSDM currently manage ChatGPT Ads campaigns?', 'Our current service covers AI advertising readiness. We help you assess the opportunity and identify what to prepare before considering a campaign.'],
 ];
 
@@ -50,7 +54,7 @@ export default function Page() {
     <ServiceHero slug={slug} primaryHref={`/contact/?service=${enquiry}#enquiry`} primaryLabel="Explore AI Advertising" />
     <section className="wrap mp-body chatgpt-ads-channels" id="service-details" aria-labelledby="chatgpt-ads-channels">
       <p className="service-section-label">Understanding ChatGPT Ads</p>
-      <h2 className="mp-section-title" id="chatgpt-ads-channels">Different Channels. Different Customer Moments.</h2>
+      <h2 className="mp-section-title" id="chatgpt-ads-channels">Reach People While They Explore Their Options.</h2>
       <div className="mp-grid" data-stagger>
         {channels.map(([icon, title, label, description]) => <article className="mp-card" key={icon} data-reveal="up">
           <MarketingIcon name={icon} className="chatgpt-ads-channel-icon" />
@@ -61,7 +65,7 @@ export default function Page() {
     <section className="service-project chatgpt-ads-services" aria-labelledby="chatgpt-ads-services">
       <div className="story-container">
         <p className="service-section-label">AI advertising readiness</p>
-        <h2 id="chatgpt-ads-services">Is Your Business Ready for AI-Powered Advertising?</h2>
+        <h2 id="chatgpt-ads-services">What Should You Prepare Before Spending on Ads?</h2>
         <div className="mp-grid" data-stagger>
           {capabilities.map(([title, description]) => <article className="mp-card" key={title} data-reveal="up">
             <h3>{title}</h3><p>{description}</p>
@@ -69,11 +73,21 @@ export default function Page() {
         </div>
         <aside className="chatgpt-ads-availability" aria-labelledby="chatgpt-ads-india">
           <h3 id="chatgpt-ads-india">Availability in India</h3>
-          <p>OpenAI currently lists self-service Ads Manager access for eligible India-based billing entities. The platform is in beta, and its features and availability can change.</p>
+          <p>OpenAI currently lists self-service Ads Manager access for eligible India-based billing entities. Account eligibility, ad review and the features available to your business still need checking before launch.</p>
           <a className="service-method-link" href={availability}>Check country availability <span aria-hidden="true">↗</span></a>
           <a className="service-method-link" href={advertiserGuide}>Read OpenAI’s advertiser FAQ <span aria-hidden="true">↗</span></a>
           <a className="service-method-link" href={answerIndependence}>How OpenAI separates ads and answers <span aria-hidden="true">↗</span></a>
         </aside>
+      </div>
+    </section>
+    <section className="service-project" aria-labelledby="chatgpt-business-hub">
+      <div className="story-container">
+        <p className="service-section-label">ChatGPT Business Hub</p>
+        <h2 id="chatgpt-business-hub">Keep Your Business Information Ready for Customer Questions.</h2>
+        <p>Business Hub lets eligible businesses claim a profile in ChatGPT and manage details such as business information and product data. OpenAI checks that you are authorised to represent the business.</p>
+        <p>Available features can include insights into mentions and website clicks, plus a business agent that answers questions using information you provide. Your location, business type and verification options affect what you can use.</p>
+        <p>You can claim an eligible profile without buying ads. Keep your services, website, policies and contact details accurate before starting verification.</p>
+        <a className="service-method-link" href={businessHub}>Read OpenAI’s Business Hub setup guide <span aria-hidden="true">↗</span></a>
       </div>
     </section>
     <ServiceSections slug={slug} approachOnly approachImage={{
@@ -86,12 +100,12 @@ export default function Page() {
       <Link href="/services/seo/#aeo">SEO, AEO &amp; GEO <span aria-hidden="true">↗</span></Link>
       <Link href="/services/web-development/">Website and Landing Page Development <span aria-hidden="true">↗</span></Link>
     </nav>
-    <FrequentlyAsked items={questions} service={enquiry} heading="Your Questions About AI Advertising, Answered." />
+    <FrequentlyAsked items={questions} service={enquiry} heading="Questions About ChatGPT Ads and Business Hub" />
     <DiscoveryBanner service={enquiry} showPhone showBenefits={false} copy={{
       label: 'AI advertising strategy',
-      heading: 'Prepare Your Business for AI Advertising.',
+      heading: 'Work Out Whether ChatGPT Ads Fits Your Business.',
       description: 'Tell us about your audience and your current marketing. We’ll discuss where AI advertising might fit and what to prepare first.',
-      action: 'Discuss Your AI Advertising Strategy',
+      action: 'Discuss Your ChatGPT Ads Readiness',
     }} />
   </>;
 }

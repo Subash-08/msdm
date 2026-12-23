@@ -1,6 +1,7 @@
 import { siteUrl, indexable } from '../lib/seo';
 import Navbar from '../components/layout/navbar';
 import Footer from '../components/layout/footer';
+import WhatsAppShortcut from '../components/layout/whatsapp-shortcut';
 import SiteInteractions from '../components/behavior/site-interactions';
 import { company } from '../content/company';
 import '@fontsource-variable/bricolage-grotesque';
@@ -18,6 +19,7 @@ import '../styles/service-hero.css';
 import '../styles/service-sections.css';
 import '../styles/about.css';
 import '../styles/stories.css';
+import '../styles/whatsapp-shortcut.css';
 
 export const metadata = {
   title: { default: company.name, template: `%s | ${company.name}` },
@@ -37,6 +39,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         <main id="main">{children}</main>
         <Footer />
+        <WhatsAppShortcut />
         <SiteInteractions />
       </body>
     </html>

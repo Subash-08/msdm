@@ -8,7 +8,7 @@ export const metadata = pageMeta({ path: '/about/', title: 'About Our Chennai Di
 const principles = [
   ['Customer understanding', 'We believe better marketing begins with understanding the people behind every enquiry.'],
   ['Integrity', 'We value honest communication, realistic commitments and transparent business relationships.'],
-  ['Accountability', 'We take responsibility for the work we deliver and the decisions we make.'],
+  ['Accountability', 'We agree on the work, keep you informed and explain the results. If something needs attention, we discuss it with you and take action.'],
   ['Continuous improvement', 'We stay curious, learn from experience and adapt as businesses and markets evolve.'],
   ['Long-term relationships', 'We believe lasting business relationships are built through consistency, trust and shared progress.'],
 ];
@@ -28,7 +28,7 @@ export default function Page() {
 
       <section className="story-container about-origin about-origin-editorial" id="our-story" aria-labelledby="origin-title">
         <div className="about-origin-copy" data-stagger><p className="story-kicker" data-reveal="text">Our story</p><h2 id="origin-title" data-reveal="text">Understanding People.<br />Understanding Business.</h2><p data-reveal="text">MS Digital Media was established in {company.founded} with a belief that effective marketing begins with understanding the business behind the brand.</p><p data-reveal="text">Every business has its own ambitions, challenges and customers. We bring together research, creative communication and digital expertise to develop marketing strategies that reflect those differences.</p><p data-reveal="text">From our base in Chennai, we work with businesses across India, helping them build their digital presence, connect with customers and explore new growth opportunities.</p></div>
-        <figure className="about-story-visual" data-reveal="image"><img src="/about-story-workspace.webp" alt="Digital marketing workspace with a laptop dashboard and campaign planning reports" width="1000" height="848" loading="lazy" decoding="async" /><figcaption><span>Founded in Chennai</span><strong>{company.founded}</strong></figcaption></figure>
+        <figure className="about-story-visual" data-reveal="image"><img src="/about-story-collaboration.webp" alt="Two people discussing ideas over a laptop" width="640" height="480" loading="lazy" decoding="async" /><figcaption><span>Founded in Chennai</span><strong>{company.founded}</strong></figcaption></figure>
         <a className="about-story-founder-link" href="#our-founder">Meet the Person Behind MSDM <span aria-hidden="true">↓</span></a>
       </section>
 
@@ -82,7 +82,10 @@ export default function Page() {
       </section>
 
       <section className="story-container about-location" aria-labelledby="location-title">
-        <div className="about-location-art" aria-hidden="true" data-reveal="image"><div className="about-location-rings" /><span className="about-location-dot" /><p>Chennai<span>Working across India</span></p></div>
+        <div className="about-location-art" data-reveal="image">
+          <iframe title="Map search for MS Digital Media office in Shenoy Nagar, Chennai" src={'https://maps.google.com/maps?q=' + encodeURIComponent(company.address.join(', ')) + '&output=embed'} width="600" height="450" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+          <a href={company.directions} target="_blank" rel="noopener noreferrer">Open office directions ↗</a>
+        </div>
         <div className="about-location-copy" data-stagger><p className="story-kicker" data-reveal="text">Let’s connect</p><h2 id="location-title" data-reveal="text">Good business relationships start with a conversation.</h2><p data-reveal="text">Whether you&apos;re building your brand, reaching new customers or exploring your next growth opportunity, let&apos;s talk about what digital marketing can do for your business.</p><Link className="about-discovery-cta" href="/contact/" data-reveal="up">{company.discoveryCta}<span aria-hidden="true">↗</span></Link><address data-reveal="text">{company.address.map(line => <span key={line}>{line}</span>)}</address><div className="about-contact-links"><a href={company.phoneHref}>{company.phone}</a><a href={`mailto:${company.email}`}>{company.email}</a><a href={company.whatsapp} target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a></div></div>
       </section>
     </>

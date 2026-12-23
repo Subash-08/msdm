@@ -33,12 +33,12 @@ const stack = [
 ];
 
 const developmentPriorities = [
-  ['Strategic UI/UX Design', 'Design page layouts, navigation and forms around the tasks customers come to complete.'],
-  ['Speed & Responsiveness', 'Review how pages load and behave on mobile, tablet and desktop, with attention to images, scripts and layout.'],
-  ['SEO, AEO & GEO Readiness', 'Build around clear headings, crawlable pages, internal links and relevant structured data so people and search systems can understand the content.'],
-  ['Marketing & Advertising Readiness', 'Match landing pages to the campaign offer and agree which Google Ads or Meta Ads events need tracking.'],
-  ['Analytics & Business Insights', 'Agree on the actions to measure and where your team will review them before selecting the analytics integration.'],
-  ['Scalability & Security', 'Plan access, updates, hosting and maintenance around the needs of the project.'],
+  ['Clear Design & Navigation', 'Help visitors find the right page, understand your offer and complete forms with less effort.'],
+  ['Speed & Mobile Usability', 'Keep images and scripts light, reserve space for media and check the main pages on phones, tablets and computers.'],
+  ['Search-Friendly Pages', 'Use clear headings, useful page content, crawlable links and relevant structured data. These foundations also help search systems understand your site.'],
+  ['Useful Landing Pages', 'Give each offer a clear page with the details a customer needs, a working contact form and an agreed way to record enquiries.'],
+  ['Measurement That Matters', 'Choose the actions worth tracking, such as form submissions, purchases or booking requests, and agree where your team will review them.'],
+  ['Access, Updates & Maintenance', 'Plan account permissions, backups, software updates and hosting around the site and the people who maintain it.'],
 ];
 
 const journey = [
@@ -136,16 +136,22 @@ export default function Page() {
         <section className="service-project web-development-priorities" aria-labelledby="web-development-priorities">
           <div className="story-container">
             <p className="service-section-label">Built beyond design</p>
-            <h2 id="web-development-priorities">Designed for People. Developed for Performance.</h2>
-            <p>As a web design agency in Chennai, we bring usability, development and marketing together so the site is ready for the work it needs to do.</p>
+            <h2 id="web-development-priorities">Easy to Use. Ready for Your Business.</h2>
+            <p>A useful website needs more than a good layout. We plan how people find information, how your team updates it and how you measure the actions that matter.</p>
             <DevelopmentCards items={developmentPriorities} />
             <div className="web-development-strip">
               <h3>Technologies &amp; Integrations</h3>
-              <p>We choose the stack and integrations to suit each project.</p>
+              <p>These are tools we can discuss for your build. We choose them after agreeing on your content, features, budget and who will maintain the site.</p>
               <ul className="web-development-stack">{stack.map(([tool, icon]) => <li key={icon}>
                 <img src={`/platforms/${icon}.png`} alt="" width="32" height="32" loading="lazy" decoding="async" />
                 <span>{tool}</span>
               </li>)}</ul>
+              <dl className="web-development-tool-guide">
+                <div><dt>Website and application development</dt><dd>React and Next.js support page layouts and interactive features. Node.js can handle server tasks and connections to other systems.</dd></div>
+                <div><dt>Content and business records</dt><dd>PostgreSQL or MongoDB can store the data an application needs. A CMS or admin panel gives your team an agreed way to update content.</dd></div>
+                <div><dt>Online stores</dt><dd>Shopify is one option for a product catalogue and checkout. Payment gateways, stock updates and delivery tools depend on your store’s needs.</dd></div>
+                <div><dt>Measurement and integrations</dt><dd>Google Analytics and Tag Manager can support agreed events. We review consent requirements and discuss CRM, payment or booking connections before adding them.</dd></div>
+              </dl>
             </div>
           </div>
         </section>
@@ -154,8 +160,8 @@ export default function Page() {
     />
 
     <nav className="story-container web-development-related" aria-label="Related services">
-      <Link href="/services/seo/">SEO <span>Improve search visibility and discoverability</span></Link>
-      <Link href="/services/google-ads/">Google Ads <span>Connect your ads to relevant landing pages</span></Link>
+      <Link href="/services/seo/">SEO for your website <span>Plan useful content, local visibility and ongoing search improvements</span></Link>
+      <Link href="/services/personal-branding/">Personal websites for professionals <span>Bring your expertise, work and contact details together</span></Link>
     </nav>
 
     <FrequentlyAsked items={questions} service={slug} heading="Your Questions, Answered." />

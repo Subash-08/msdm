@@ -11,11 +11,10 @@ export const company = {
   linkedin: 'https://www.linkedin.com/company/ms-digital-media-chennai/',
   founderInstagram: 'https://www.instagram.com/malathymsuresh/',
   address: [
-    'Workspro, No. 25, 2nd Floor',
-    'Lakshmi Talkies Road, Shenoy Nagar, Aminjikarai',
-    'Chennai 600030',
-    'Above Canara Bank',
+    'MS Digital Media, 2nd Floor, CDS Works Pro',
+    'No. 25, Lakshmi Talkies Road, Shenoy Nagar, Aminjikarai',
+    'Chennai, Tamil Nadu 600030',
   ],
-  directions: 'https://maps.app.goo.gl/rDPhVFRiRRm5QSks6',
+  directions: 'https://maps.app.goo.gl/oUCWnWQS1F7WhPmr7',
   discoveryCta: 'Book a Free Discovery Call',
 };

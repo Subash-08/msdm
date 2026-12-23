@@ -117,18 +117,18 @@ export default function Page() {
 
     <section className="service-project" aria-labelledby="google-ads-emerging">
       <div className="story-container google-ads-copy">
-        <p className="service-section-label">The evolving advertising landscape</p>
-        <h2 id="google-ads-emerging">Beyond Search. Into Conversations.</h2>
-        <p>Customers research and compare options in search results and AI conversations. Each gives advertisers a different way to reach them.</p>
+        <p className="service-section-label">When customers compare their options</p>
+        <h2 id="google-ads-emerging">Search Ads and ChatGPT Ads Serve Different Moments.</h2>
+        <p>Start with where your customers look for help. Google Search Ads can reach people searching for a service now. ChatGPT Ads adds another place to consider when customers ask questions and compare options.</p>
         <AdsCards items={[
-          ['Google Ads', 'An established advertising platform for reaching customers in search results and across other Google channels.'],
-          ['ChatGPT Ads', 'An emerging advertising opportunity within ChatGPT. OpenAI lists India for self-service Ads Manager access.'],
+          ['Google Ads', 'Use Google Search Ads to reach people searching for your products or services, with keywords, locations and conversion goals agreed before launch.'],
+          ['ChatGPT Ads', 'Sponsored placements in eligible ChatGPT experiences. OpenAI lists India for self-service Ads Manager access, subject to its account and advertising requirements.'],
         ]} />
         <a className="service-method-link" href="https://help.openai.com/en/articles/20001245-ads-manager-availability-by-country">Check OpenAI Ads Manager availability</a>
         <nav className="google-ads-related" aria-label="Related services">
           <Link href="/services/chatgpt-ads/">ChatGPT Ads <span>Explore readiness for a first campaign</span></Link>
           <Link href="/services/seo/">SEO <span>Build long-term organic search visibility</span></Link>
-          <Link href="/services/social-media-marketing/">Social Media Marketing <span>Reach audiences through Facebook and Instagram advertising</span></Link>
+          <Link href="/services/web-development/">Landing Page Development <span>Give visitors a page that matches the ad and makes enquiries easy</span></Link>
         </nav>
       </div>
     </section>

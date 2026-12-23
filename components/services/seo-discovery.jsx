@@ -12,8 +12,8 @@ const areas = [
 ];
 const discovery = [
   { icon: 'seo', acronym: 'SEO', name: 'Search Engine Optimisation', description: 'Help customers discover your website through relevant organic search results and accurate local business information.', examples: 'Google Search · Bing · Google Maps' },
-  { icon: 'aeo', acronym: 'AEO', name: 'Answer Engine Optimisation', description: 'Make your content easier to understand and more useful when customers ask specific questions.', examples: 'Direct answers · Featured snippets · Voice search' },
-  { icon: 'geo', acronym: 'GEO', name: 'Generative Engine Optimisation', description: 'Improve opportunities for your brand to be discovered and referenced through credible, accessible content in AI-powered search experiences.', examples: 'ChatGPT · Gemini · Perplexity · Google AI Overviews' },
+  { icon: 'aeo', acronym: 'AEO', name: 'Answer Engine Optimisation', description: 'Make your content easier to understand and more useful when customers ask specific questions.', examples: 'Customer questions · Clear answers · Featured snippets' },
+  { icon: 'geo', acronym: 'GEO', name: 'Generative Engine Optimisation', description: 'Make your public content clear, useful and easy to access so AI search tools can find and reference it.', examples: 'ChatGPT · Gemini · Perplexity · Google AI Overviews' },
 ];
 
 export function SeoServices() {
@@ -28,17 +28,17 @@ export function SearchEvolution() {
     <header data-stagger><p className="service-section-label" data-reveal="text">The evolution of search</p><h2 id="seo-evolution-title" data-reveal="text">Be visible wherever your customers search.</h2><p data-reveal="text">Customers discover businesses through traditional search results, direct answers and AI-powered platforms. SEO, AEO and GEO bring these ways of finding your business into one strategy.</p></header>
     <div className="seo-discovery-grid" data-stagger>{discovery.map(item=><article id={item.icon} key={item.acronym} data-reveal="up"><div className="seo-discovery-mark"><MarketingIcon name={item.icon} /><strong>{item.acronym}</strong></div><h3>{item.name}</h3><p>{item.description}</p><span>{item.examples}</span></article>)}</div>
     <p>GEO focuses on discovery through public content. <Link className="story-context-link" href="/services/chatgpt-ads/">ChatGPT Ads</Link> are paid placements that OpenAI displays separately from its answers.</p>
-    <footer data-stagger><strong data-reveal="text">One search strategy. Multiple ways to be discovered.</strong><p data-reveal="text">Useful content, accessible pages and established SEO practices underpin this work. Each platform decides which sites to show or cite.</p><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Read Google’s guidance on generative AI search ↗</a></footer>
+    <footer data-stagger><strong data-reveal="text">One search strategy. Multiple ways to be discovered.</strong><p data-reveal="text">Start with useful content, pages search engines can read and clear links between related topics. These steps support search and AI discovery. Each platform decides what to show or cite.</p><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">Read Google’s guidance on generative AI search ↗</a></footer>
   </div></section>;
 }
 
 const searchCaptures = [
   { type: 'Organic Search Visibility', query: 'brahmin wedding caterers in chennai', date: '4 November 2026', dateTime: '2026-11-04',
-    summary: 'Suvee Wedding Caterers’ website appeared in the organic results for this search.',
-    image: '/services/seo-suvee-organic.webp', height: 896 },
+    summary: 'A catering business website appeared in the organic results for this search.',
+    image: '/services/seo-catering-organic.webp', height: 896 },
   { type: 'Local Search Visibility', query: 'brahmin wedding caterer in chennai', date: '9 October 2026', dateTime: '2026-10-09',
-    summary: 'Suvee Wedding Caterers appeared in the local business listings within Google Search.',
-    image: '/services/seo-suvee-local.webp', height: 838 },
+    summary: 'A catering business appeared in the local business listings within Google Search.',
+    image: '/services/seo-catering-local.webp', height: 838 },
 ];
 
 export function SeoProof() {
@@ -48,7 +48,7 @@ export function SeoProof() {
         <header className="service-proof-header">
           <p className="service-section-label">SEO in action</p>
           <h2 id="seo-proof-title">Be Visible Where Customers Search.</h2>
-          <p>See examples of how customers could find Suvee Wedding Caterers through organic results and local listings on Google.</p>
+          <p>See captured examples of a catering business appearing in Google organic results and local listings.</p>
         </header>
         <div className="service-proof-grid">
           {searchCaptures.map(capture => (
@@ -57,7 +57,7 @@ export function SeoProof() {
               <p>{capture.summary}</p>
               <p className="service-proof-caption">Search query · “{capture.query}”</p>
               <a className="service-proof-image" href={capture.image} aria-label={`View full-size Google screenshot for ${capture.type}`}>
-                <img src={capture.image} alt={`Google Search results for “${capture.query}” showing Suvee Wedding Caterers`}
+                <img src={capture.image} alt={`Google Search results for “${capture.query}” showing a catering business`}
                   width="1280" height={capture.height} loading="lazy" decoding="async" />
               </a>
               <p className="service-proof-caption">Captured <time dateTime={capture.dateTime}>{capture.date}</time></p>

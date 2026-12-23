@@ -47,11 +47,10 @@ export const serviceHeroes = {
     "start": "Start with your positioning.",
     "action": "Explore Our Approach",
     "highlights": ["Brand Positioning", "Thought Leadership", "Professional Visibility"],
-    "image": "/services/personal-branding-hero-art.webp",
-    "imageWidth": 1800,
-    "imageHeight": 837,
-    "mobileImage": { "src": "/services/personal-branding-hero-art-mobile.webp", "width": 900, "height": 653 },
-    "artTheme": "light"
+    "image": "/services/personal-branding-studio-hero.webp",
+    "imageWidth": 1536,
+    "imageHeight": 1024,
+    "mobileImage": { "src": "/services/personal-branding-studio-mobile.webp", "width": 840, "height": 919 }
   },
   "web-development": {
     "eyebrow": "Web Development Company in Chennai",

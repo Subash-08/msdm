@@ -5,6 +5,8 @@ export const insights = [
     "title": "A local SEO checklist for Chennai businesses",
     "description": "Start with the places customers check before they call.",
     "image": "/insight-1.webp",
+    "imageWidth": 1200,
+    "imageHeight": 900,
     "sections": [
       {
         "id": "step-1",
@@ -30,6 +32,8 @@ export const insights = [
     "title": "What to prepare before running social ads",
     "description": "Set up the offer, landing page and tracking before you spend.",
     "image": "/insight-2.webp",
+    "imageWidth": 1200,
+    "imageHeight": 900,
     "sections": [
       {
         "id": "step-1",
@@ -55,6 +59,8 @@ export const insights = [
     "title": "Turn customer questions into better website copy",
     "description": "Use real sales conversations to decide what each page should say.",
     "image": "/insight-3.webp",
+    "imageWidth": 1200,
+    "imageHeight": 900,
     "sections": [
       {
         "id": "step-1",
